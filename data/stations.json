@@ -1,0 +1,973 @@
+{
+ "updated": "2026-12-09T20:46:19+00:00",
+ "stations": [
+  {
+   "ref": "0311TH",
+   "label": "Rushey Platt",
+   "river": "River Ray",
+   "town": "Swindon",
+   "lat": 51.553565,
+   "lon": -1.803214,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4502,
+   "measures": [
+    "0311TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "0712TH",
+   "label": "Kestrel Drive",
+   "river": "Dorcan Brook",
+   "town": "Wanborough",
+   "lat": 51.563545,
+   "lon": -1.722961,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4678,
+   "measures": [
+    "0712TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "1756TH",
+   "label": "Wantage",
+   "river": "Letcombe Brook",
+   "town": "Wantage",
+   "lat": 51.588848,
+   "lon": -1.431205,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 3364,
+   "measures": [
+    "1756TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "1761TH",
+   "label": "Letcombe Bassett",
+   "river": "Letcombe Brook",
+   "town": "Letcombe Bassett",
+   "lat": 51.565511,
+   "lon": -1.460667,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1222,
+   "measures": [
+    "1761TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "1771TH",
+   "label": "Letcombe Regis",
+   "river": "Letcombe Brook",
+   "town": "Letcombe Regis",
+   "lat": 51.571482,
+   "lon": -1.449342,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1517,
+   "measures": [
+    "1771TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2140TH",
+   "label": "Frilsham",
+   "river": "River Pang",
+   "town": "Frilsham",
+   "lat": 51.453438,
+   "lon": -1.228555,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1853,
+   "measures": [
+    "2140TH-level-downstage-i-15_min-mASD",
+    "2140TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2149aTH",
+   "label": "Bucklebury river level",
+   "river": "River Pang",
+   "town": "Bucklebury",
+   "lat": 51.435307,
+   "lon": -1.207626,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2220,
+   "measures": [
+    "2149aTH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2150TH",
+   "label": "Bucklebury",
+   "river": "River Pang",
+   "town": "Bucklebury",
+   "lat": 51.435635,
+   "lon": -1.201665,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2287,
+   "measures": [
+    "2150TH-level-downstage-i-15_min-mASD",
+    "2150TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2180TH",
+   "label": "Tidmarsh",
+   "river": "River Pang",
+   "town": "Tidmarsh",
+   "lat": 51.468325,
+   "lon": -1.08539,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2606,
+   "measures": [
+    "2180TH-level-downstage-i-15_min-mASD",
+    "2180TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2190TH",
+   "label": "Pangbourne",
+   "river": "River Pang",
+   "town": "Pangbourne",
+   "lat": 51.484688,
+   "lon": -1.087539,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4177,
+   "measures": [
+    "2190TH-level-downstage-i-15_min-mASD",
+    "2190TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2195TH",
+   "label": "Sulham",
+   "river": "Sulham Brook",
+   "town": "Sulham",
+   "lat": 51.462237,
+   "lon": -1.077263,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1731,
+   "measures": [
+    "2195TH-level-downstage-i-15_min-mASD",
+    "2195TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2204TH",
+   "label": "Winterborne Monkton",
+   "river": "River Kennet",
+   "town": "Winterbourne Monkton",
+   "lat": 51.450901,
+   "lon": -1.859793,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2204TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2210TH",
+   "label": "Marlborough",
+   "river": "River Kennet",
+   "town": "Marlborough",
+   "lat": 51.416287,
+   "lon": -1.732479,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2210TH-flow--i-15_min-m3_s",
+    "2210TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2219TH",
+   "label": "Poulton Farm",
+   "river": "River Og",
+   "town": "Marlborough",
+   "lat": 51.427238,
+   "lon": -1.724504,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2219TH-level-downstage-i-15_min-mASD",
+    "2219TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2230TH",
+   "label": "Knighton Main",
+   "river": "River Kennet",
+   "town": "Whittonditch",
+   "lat": 51.437409,
+   "lon": -1.576981,
+   "status": "Suspended",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2230TH-level-downstage-i-15_min-mASD",
+    "2230TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2232TH",
+   "label": "Knighton Side",
+   "river": "River Kennet",
+   "town": "Whittonditch",
+   "lat": 51.436872,
+   "lon": -1.577706,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2232TH-level-downstage-i-15_min-mASD",
+    "2232TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2239TH",
+   "label": "Hungerford Dun",
+   "river": "River Dun",
+   "town": "Hungerford",
+   "lat": 51.414788,
+   "lon": -1.539372,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2239TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2241TH",
+   "label": "Hungerford Shalbourne",
+   "river": "River Shalbourne",
+   "town": "Hungerford",
+   "lat": 51.412847,
+   "lon": -1.526019,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2241TH-level-downstage-i-15_min-mASD",
+    "2241TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2249aTH",
+   "label": "Bucklebury TEMP RL",
+   "river": "",
+   "town": "",
+   "lat": 51.435686,
+   "lon": -1.202527,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2284,
+   "measures": [
+    "2249aTH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2250TH",
+   "label": "Newbury",
+   "river": "River Kennet",
+   "town": "Newbury",
+   "lat": 51.401605,
+   "lon": -1.323874,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2250TH-flow--Mean-15_min-m3_s",
+    "2250TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2251TH",
+   "label": "Lambourn",
+   "river": "River Lambourn",
+   "town": "Lambourn",
+   "lat": 51.508084,
+   "lon": -1.530219,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2251TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2254TH",
+   "label": "Eastbury Flood Control Structure",
+   "river": "River Lambourn",
+   "town": "Eastbury",
+   "lat": 51.497183,
+   "lon": -1.511619,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2254TH-level-downstage-i-15_min-mASD",
+    "2254TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2264TH",
+   "label": "Bagnor",
+   "river": "Winterbourne Stream",
+   "town": "Bagnor",
+   "lat": 51.422436,
+   "lon": -1.350461,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2264TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2270_w1TH",
+   "label": "Shaw",
+   "river": "River Lambourn",
+   "town": "Shaw",
+   "lat": 51.411884,
+   "lon": -1.321048,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2270_w1TH-flow--i-15_min----",
+    "2270_w1TH-flow--i-15_min-m3_s",
+    "2270_w1TH-flow-water-i-15_min-m3_s",
+    "2270_w1TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2275TH",
+   "label": "Kingsclere",
+   "river": "Kingsclere Brook",
+   "town": "Kingsclere",
+   "lat": 51.325621,
+   "lon": -1.249358,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2275TH-level-downstage-i-15_min-mASD",
+    "2275TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2279TH",
+   "label": "Brimpton",
+   "river": "River Enborne",
+   "town": "Wasing",
+   "lat": 51.379146,
+   "lon": -1.185549,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2279TH-level-downstage-i-15_min-mASD",
+    "2279TH-level-stage-i-15_min----",
+    "2279TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2290TH",
+   "label": "RIVER KENNET AT THEALE",
+   "river": "",
+   "town": "",
+   "lat": 51.432797,
+   "lon": -1.066995,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2290TH-flow--Mean-15_min-m3_s",
+    "2290TH-level-downstage-i-15_min-m",
+    "2290TH-level-downstage-i-15_min-mASD",
+    "2290TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2292BTH",
+   "label": "Reading Calcot Bridge",
+   "river": "River Kennet",
+   "town": "Calcot",
+   "lat": 51.434117,
+   "lon": -1.048842,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2292BTH-flow--i-15_min-m3_s",
+    "2292BTH-level-height-i-15_min-mAOD",
+    "2292BTH-level-stage-i-15_min-m",
+    "2292BTH-level-stage-i-15_min-mAOD",
+    "2292BTH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2293TH",
+   "label": "Beech Hill",
+   "river": "Foudry Brook",
+   "town": "Grazeley",
+   "lat": 51.385195,
+   "lon": -1.002649,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2293TH-level-stage-i-15_min----",
+    "2293TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2298TH",
+   "label": "Blakes Lock",
+   "river": "River Kennet",
+   "town": "Reading",
+   "lat": 51.456172,
+   "lon": -0.954614,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "2298TH-level-downstage-i-15_min-mASD",
+    "2298TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2406TH",
+   "label": "Chineham",
+   "river": "Petty's Brook",
+   "town": "Chineham",
+   "lat": 51.296962,
+   "lon": -1.056426,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 3618,
+   "measures": [
+    "2406TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2409TH",
+   "label": "Longbridge Mill",
+   "river": "River Loddon",
+   "town": "Sherfield On Loddon",
+   "lat": 51.3188,
+   "lon": -1.019874,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 3576,
+   "measures": [
+    "2409TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2420_TH",
+   "label": "RIVER LODDON AT SHEEPBRIDGE",
+   "river": "",
+   "town": "",
+   "lat": 51.38187,
+   "lon": -0.966582,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1246,
+   "measures": [
+    "2420_TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2420_w1TH",
+   "label": "Sheepbridge Weir Mill Stream",
+   "river": "River Loddon",
+   "town": "Swallowfield",
+   "lat": 51.381826,
+   "lon": -0.966655,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1242,
+   "measures": [
+    "2420_w1TH-flow--i-15_min-m3_s",
+    "2420_w1TH-level-stage-i-15_min----",
+    "2420_w1TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2420_w2TH",
+   "label": "Sheepbridge",
+   "river": "River Loddon",
+   "town": "Swallowfield",
+   "lat": 51.381826,
+   "lon": -0.966655,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1242,
+   "measures": [
+    "2420_w2TH-flow--i-15_min-m3_s",
+    "2420_w2TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2421TH",
+   "label": "RIVER LODDON AT SHEEPBRIDGE FLUME",
+   "river": "",
+   "town": "",
+   "lat": 51.38187,
+   "lon": -0.966582,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1246,
+   "measures": [
+    "2421TH-level-downstage-i-15_min-mASD",
+    "2421TH-level-height-i-15_min-mASD",
+    "2421TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2469_w1TH",
+   "label": "Swallowfield",
+   "river": "River Blackwater",
+   "town": "Swallowfield",
+   "lat": 51.377564,
+   "lon": -0.952526,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2191,
+   "measures": [
+    "2469_w1TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2469_w2TH",
+   "label": "Swallowfield Side Channel",
+   "river": "River Blackwater",
+   "town": "Swallowfield",
+   "lat": 51.377564,
+   "lon": -0.952526,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2191,
+   "measures": [
+    "2469_w2TH-level-crest_tapping-i-15_min-mASD",
+    "2469_w2TH-level-downstage-i-15_min----",
+    "2469_w2TH-level-downstage-i-15_min-mASD",
+    "2469_w2TH-level-radar-i-15_min-mASD",
+    "2469_w2TH-level-stage-i-15_min----",
+    "2469_w2TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2473TH",
+   "label": "Arborfield Bridge",
+   "river": "River Loddon",
+   "town": "Shinfield",
+   "lat": 51.403467,
+   "lon": -0.933245,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1490,
+   "measures": [
+    "2473TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2481TH",
+   "label": "Sindlesham Mill",
+   "river": "River Loddon",
+   "town": "Sindlesham",
+   "lat": 51.426522,
+   "lon": -0.898188,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2694,
+   "measures": [
+    "2481TH-level-downstage-i-15_min-mASD",
+    "2481TH-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "2482TH",
+   "label": "Sindlesham Mill FD",
+   "river": "",
+   "town": "",
+   "lat": 51.426566,
+   "lon": -0.898115,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2696,
+   "measures": [
+    "2482TH-level-downstage-i-15_min-mAOD",
+    "2482TH-level-stage-i-15_min-mAOD"
+   ]
+  },
+  {
+   "ref": "265038TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.543602,
+   "lon": -1.343114,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1377,
+   "measures": [
+    "265038TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "265415TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.465368,
+   "lon": -1.197403,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4331,
+   "measures": [
+    "265415TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "266474TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.412945,
+   "lon": -1.726028,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "266474TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "266474TP_TEMPNo",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.427328,
+   "lon": -1.724504,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "266474TP_TEMPNo-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "266523",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.427328,
+   "lon": -1.724504,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "266523-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "267661TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.388049,
+   "lon": -1.53073,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "267661TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "268103TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.53833,
+   "lon": -1.56235,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "268103TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "268851TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.462587,
+   "lon": -1.327004,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "268851TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "269627TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.345161,
+   "lon": -1.239706,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "269627TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "270397",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.44172,
+   "lon": -0.937391,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "270397-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "270400TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.44172,
+   "lon": -0.937391,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "270400TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "270669TP",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.292403,
+   "lon": -1.035495,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4752,
+   "measures": [
+    "270669TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "43105",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.358394,
+   "lon": -1.927417,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2892,
+   "measures": [
+    "43105-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "530810",
+   "label": "CALSTONE",
+   "river": "",
+   "town": "",
+   "lat": 51.416828,
+   "lon": -1.960873,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 1383,
+   "measures": [
+    "530810-level-stage-i-15_min-m"
+   ]
+  },
+  {
+   "ref": "53103",
+   "label": "Rainfall station",
+   "river": "",
+   "town": "",
+   "lat": 51.530109,
+   "lon": -1.896872,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 3916,
+   "measures": [
+    "53103-rainfall-tipping_bucket_raingauge-t-15_min-mm"
+   ]
+  },
+  {
+   "ref": "531112",
+   "label": "Calne",
+   "river": "River Marden",
+   "town": "Calne",
+   "lat": 51.438369,
+   "lon": -2.003555,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4750,
+   "measures": [
+    "531112-level-stage-i-15_min-m",
+    "531112-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "531187",
+   "label": "Hancocks Water Reservoir",
+   "river": "Brinkworth Brook",
+   "town": "Royal Wootton Bassett",
+   "lat": 51.535097,
+   "lon": -1.885111,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 3812,
+   "measures": [
+    "531187-level-1-i-15_min-m",
+    "531187-level-1-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "E18197",
+   "label": "Pewsey",
+   "river": "River Avon",
+   "town": "Pewsey",
+   "lat": 51.339928,
+   "lon": -1.765238,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 3834,
+   "measures": [
+    "E18197-level-stage-i-15_min-m",
+    "E18197-level-stage-i-15_min-mASD"
+   ]
+  },
+  {
+   "ref": "E6460",
+   "label": "CALNE PRINCE CHARLES DRIVE",
+   "river": "",
+   "town": "",
+   "lat": 51.439502,
+   "lon": -1.994851,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 4136,
+   "measures": [
+    "E6460-level-stage-i-15_min-m"
+   ]
+  },
+  {
+   "ref": "SU17_110",
+   "label": "Draycot Foliat",
+   "river": "Groundwater Level",
+   "town": "Ogbourne",
+   "lat": 51.504193,
+   "lon": -1.738794,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "SU17_110-level-groundwater-i-1_h-mAOD"
+   ]
+  },
+  {
+   "ref": "SU27_119",
+   "label": "Water Acre",
+   "river": "Groundwater Level",
+   "town": "Aldbourne",
+   "lat": 51.498368,
+   "lon": -1.629142,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "SU27_119-level-groundwater-i-1_h-mAOD"
+   ]
+  },
+  {
+   "ref": "SU37/63",
+   "label": "Northfield Farm",
+   "river": "Groundwater Level",
+   "town": "Lambourn (Great Shefford)",
+   "lat": 51.486813,
+   "lon": -1.436824,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "SU37_63-level-groundwater-i-1_h----",
+    "SU37_63-level-groundwater-i-1_h-mAOD"
+   ]
+  },
+  {
+   "ref": "SU38_46B",
+   "label": "Longacre",
+   "river": "Groundwater Level",
+   "town": "Upper Lambourn",
+   "lat": 51.543332,
+   "lon": -1.530578,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "SU38_46B-level-groundwater-i-1_h-mAOD"
+   ]
+  },
+  {
+   "ref": "SU47_28",
+   "label": "Chapel Wood",
+   "river": "Groundwater Level",
+   "town": "Winterbourne",
+   "lat": 51.476777,
+   "lon": -1.339898,
+   "status": "Active",
+   "in_catchment": true,
+   "edge_m": 0,
+   "measures": [
+    "SU47_28-level-groundwater-i-1_h-mAOD"
+   ]
+  },
+  {
+   "ref": "SU48_72B",
+   "label": "Hodcott",
+   "river": "Groundwater Level",
+   "town": "Upper Pang",
+   "lat": 51.535833,
+   "lon": -1.305596,
+   "status": "Active",
+   "in_catchment": false,
+   "edge_m": 2639,
+   "measures": [
+    "SU48_72B-level-groundwater-i-1_h----",
+    "SU48_72B-level-groundwater-i-1_h-mAOD"
+   ]
+  }
+ ]
+}

@@ -1,252 +1,393 @@
-#!/usr/bin/env python3
-"""Store Environment Agency archive readings for the Kennet catchment as daily CSV files.
-
-Uses only the Python standard library.
-  python collect.py --recent 7            fill any missing days in the last 7 days
-  python collect.py --backfill-days 365   fill any missing days going back a year
-"""
-import argparse
 import csv
-import datetime as dt
-import io
 import json
 import math
 import os
-import re
 import sys
 import time
-import urllib.error
-import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
 
-API = "https://environment.data.gov.uk/flood-monitoring"
-CENTRE = (51.43, -1.46)   # centre of the Kennet catchment
-SEARCH_KM = 45            # stations are searched within this radius
-MARGIN_M = 5000           # keep stations up to 5 km outside the boundary (e.g. the Pang)
-HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(HERE, "data")
-THAMES = re.compile(r"^(the )?(river )?thames$", re.I)
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+DAILY = DATA / "daily"
+CATCHMENT_FILE = ROOT / "catchment.json"
+STATIONS_FILE = DATA / "stations.json"
+UNAVAIL_FILE = DATA / "unavailable.json"
+
+FM_ARCHIVE_BASE = "https://environment.data.gov.uk/flood-monitoring/archive"
+FM_API_BASE = "https://environment.data.gov.uk/flood-monitoring"
+HYDRO_API_BASE = "https://environment.data.gov.uk/hydrology"
+
+# Centre roughly between Kennet & Pang catchments; 55 km covers outer edges + margin
+CENTRE_LAT, CENTRE_LON = 51.43, -1.46
+SEARCH_KM = 55
+MARGIN_M = 5000
+RECENT_ARCHIVE_DAYS = 25
 
 
-def fetch(url, timeout=120):
-    """Open a URL, retrying on temporary errors. A 404 is raised straight away."""
-    last = None
-    for attempt in range(4):
+def http_get_json(url: str, retries: int = 4, timeout: int = 60):
+    req = Request(
+        url,
+        headers={
+            "User-Agent": "kennet-pang-hydro-logger/1.0",
+            "Accept": "application/json",
+        },
+    )
+    for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "kennet-river-history (personal project)"})
-            return urllib.request.urlopen(req, timeout=timeout)
-        except urllib.error.HTTPError as e:
+            with urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except HTTPError as e:
             if e.code in (400, 404):
                 raise
-            last = e
-        except Exception as e:  # network trouble
-            last = e
-        time.sleep(5 * (attempt + 1))
-    raise last
+            if attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
+        except (URLError, TimeoutError, json.JSONDecodeError):
+            if attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
 
 
-def get_json(url):
-    with fetch(url) as r:
-        return json.load(r)
+def http_get_text(url: str, retries: int = 4, timeout: int = 60) -> str:
+    req = Request(url, headers={"User-Agent": "kennet-pang-hydro-logger/1.0"})
+    for attempt in range(retries):
+        try:
+            with urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except HTTPError as e:
+            if e.code in (400, 404):
+                raise
+            if attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
+        except (URLError, TimeoutError):
+            if attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
 
 
-def first(v):
-    return v[0] if isinstance(v, list) and v else v
+def load_catchment_rings(path: Path):
+    if not path.exists():
+        return []
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    rings = []
+
+    def extract_rings(geom):
+        if not geom:
+            return
+        gtype = geom.get("type")
+        coords = geom.get("coordinates")
+        if gtype == "Polygon" and coords:
+            rings.append(coords[0])
+        elif gtype == "MultiPolygon" and coords:
+            for poly in coords:
+                if poly:
+                    rings.append(poly[0])
+        elif gtype == "Feature":
+            extract_rings(geom.get("geometry"))
+        elif gtype == "FeatureCollection":
+            for feat in geom.get("features", []):
+                extract_rings(feat.get("geometry"))
+
+    extract_rings(raw)
+    return rings
 
 
-def num(v):
-    try:
-        return float(first(v))
-    except (TypeError, ValueError):
-        return None
+def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    r = 6371000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
 
 
-def tail(u):
-    return str(u).split("/measures/")[-1]
-
-
-# ---- geometry (same method as the dashboard) -------------------------------
-def ring_has(r, lat, lon):
-    inside, j = False, len(r) - 1
-    for i in range(len(r)):
-        yi, xi = r[i]
-        yj, xj = r[j]
-        if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi) + xi:
+def point_in_ring(lat: float, lon: float, ring) -> bool:
+    inside = False
+    n = len(ring)
+    if n < 3:
+        return False
+    j = n - 1
+    for i in range(n):
+        xi, yi = ring[i][0], ring[i][1]
+        xj, yj = ring[j][0], ring[j][1]
+        intersect = ((yi > lat) != (yj > lat)) and (
+            lon < (xj - xi) * (lat - yi) / ((yj - yi) or 1e-12) + xi
+        )
+        if intersect:
             inside = not inside
         j = i
     return inside
 
 
-def seg_m(lat, lon, a, b):
-    k = math.cos(math.radians(lat)) * 111320
-    x, y = (lon - a[1]) * k, (lat - a[0]) * 110574
-    dx, dy = (b[1] - a[1]) * k, (b[0] - a[0]) * 110574
-    l = dx * dx + dy * dy
-    t = max(0.0, min(1.0, (x * dx + y * dy) / l)) if l else 0.0
-    return math.hypot(x - t * dx, y - t * dy)
-
-
-def distance_m(cat, lat, lon):
-    """0 if the point is inside the catchment, otherwise metres to the nearest edge."""
-    for c in cat:
-        inside = False
-        for r in c["p"]:
-            if ring_has(r, lat, lon):
-                inside = not inside
-        if inside:
+def distance_to_catchment_m(lat: float, lon: float, rings) -> float:
+    if not rings:
+        return 0.0
+    for ring in rings:
+        if point_in_ring(lat, lon, ring):
             return 0.0
-    best = 1e12
-    for c in cat:
-        for r in c["p"]:
-            for i in range(1, len(r)):
-                best = min(best, seg_m(lat, lon, r[i - 1], r[i]))
+    best = float("inf")
+    for ring in rings:
+        for pt in ring:
+            d = haversine_m(lat, lon, pt[1], pt[0])
+            if d < best:
+                best = d
     return best
 
 
-# ---- stations --------------------------------------------------------------
-def build_stations(cat):
-    query = f"lat={CENTRE[0]}&long={CENTRE[1]}&dist={SEARCH_KM}&_limit=3000"
-    found = {}
-    for extra in ("", "&parameter=rainfall"):
-        for it in get_json(f"{API}/id/stations?{query}{extra}").get("items", []):
-            ref = first(it.get("stationReference")) or first(it.get("notation"))
-            lat, lon = num(it.get("lat")), num(it.get("long"))
-            river = first(it.get("riverName")) or ""
-            if not ref or ref in found or lat is None or lon is None or THAMES.match(river):
+def normalize_id(uri_or_id: str) -> str:
+    return uri_or_id.rstrip("/").split("/")[-1]
+
+
+def build_stations(rings):
+    """Fetch stations from Flood Monitoring + Hydrology APIs and filter to catchment."""
+    stations_by_ref = {}
+
+    # 1. Flood Monitoring stations (levels, flows, rainfall)
+    for query in [
+        f"{FM_API_BASE}/id/stations?lat={CENTRE_LAT}&long={CENTRE_LON}&dist={SEARCH_KM}&_limit=3000",
+        f"{FM_API_BASE}/id/stations?parameter=rainfall&lat={CENTRE_LAT}&long={CENTRE_LON}&dist={SEARCH_KM}&_limit=3000",
+    ]:
+        data = http_get_json(query)
+        for item in data.get("items", []):
+            lat = item.get("lat")
+            lon = item.get("long")
+            if lat is None or lon is None:
                 continue
-            d = distance_m(cat, lat, lon)
-            if d > MARGIN_M:
+            dist_m = distance_to_catchment_m(float(lat), float(lon), rings)
+            if rings and dist_m > MARGIN_M:
                 continue
-            ms = it.get("measures") or []
-            if isinstance(ms, dict):
-                ms = [ms]
-            found[ref] = {
+
+            ref = str(item.get("notation") or item.get("stationReference") or normalize_id(item.get("@id", "")))
+            if not ref:
+                continue
+
+            measures = item.get("measures", [])
+            if isinstance(measures, dict):
+                measures = [measures]
+            m_ids = [normalize_id(m.get("@id", "")) for m in measures if m.get("@id")]
+
+            entry = stations_by_ref.setdefault(
+                ref,
+                {
+                    "ref": ref,
+                    "label": item.get("label", ref),
+                    "river": item.get("riverName", ""),
+                    "catchment": item.get("catchmentName", ""),
+                    "lat": float(lat),
+                    "lon": float(lon),
+                    "edge_m": round(dist_m, 1),
+                    "fm_measures": [],
+                    "hydro_measures": [],
+                },
+            )
+            for mid in m_ids:
+                if mid and mid not in entry["fm_measures"]:
+                    entry["fm_measures"].append(mid)
+
+    # 2. Hydrology API stations (historic river level/flow, groundwater, rainfall)
+    hydro_url = f"{HYDRO_API_BASE}/id/stations?lat={CENTRE_LAT}&long={CENTRE_LON}&dist={SEARCH_KM}&_limit=3000"
+    hydro_data = http_get_json(hydro_url)
+    for item in hydro_data.get("items", []):
+        lat = item.get("lat")
+        lon = item.get("long")
+        if lat is None or lon is None:
+            continue
+        dist_m = distance_to_catchment_m(float(lat), float(lon), rings)
+        if rings and dist_m > MARGIN_M:
+            continue
+
+        ref = str(item.get("notation") or normalize_id(item.get("@id", "")))
+        if not ref:
+            continue
+
+        measures = item.get("measures", [])
+        if isinstance(measures, dict):
+            measures = [measures]
+        h_ids = []
+        for m in measures:
+            mid = normalize_id(m.get("@id", ""))
+            if mid:
+                h_ids.append(mid)
+
+        entry = stations_by_ref.setdefault(
+            ref,
+            {
                 "ref": ref,
-                "label": first(it.get("label")) or "",
-                "river": river,
-                "town": first(it.get("town")) or "",
-                "lat": lat,
-                "lon": lon,
-                "status": re.sub(r"^.*status", "", str(first(it.get("status")) or ""), flags=re.I) or "Active",
-                "in_catchment": d <= 150,
-                "edge_m": round(d),
-                "measures": sorted({tail(m["@id"]) for m in ms if m.get("@id")}),
-            }
-    return sorted(found.values(), key=lambda s: s["ref"])
+                "label": item.get("label", ref),
+                "river": item.get("riverName", ""),
+                "catchment": item.get("catchmentName", ""),
+                "lat": float(lat),
+                "lon": float(lon),
+                "edge_m": round(dist_m, 1),
+                "fm_measures": [],
+                "hydro_measures": [],
+            },
+        )
+        for hid in h_ids:
+            if hid and hid not in entry["hydro_measures"]:
+                entry["hydro_measures"].append(hid)
+
+    stations = sorted(stations_by_ref.values(), key=lambda s: s["label"].lower())
+    STATIONS_FILE.write_text(json.dumps(stations, indent=2), encoding="utf-8")
+    return stations
 
 
-def load_stations(cat, force):
-    path = os.path.join(DATA, "stations.json")
-    stale = not os.path.exists(path) or time.time() - os.path.getmtime(path) > 7 * 86400
-    if force or stale:
-        try:
-            stations = build_stations(cat)
-            if not stations:
-                raise RuntimeError("the station search returned nothing")
-            os.makedirs(DATA, exist_ok=True)
-            with open(path, "w") as f:
-                json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                           "stations": stations}, f, indent=1)
-            print(f"Station list refreshed: {len(stations)} stations")
-        except Exception as e:
-            if not os.path.exists(path):
-                raise
-            print(f"Could not refresh stations ({e}); using the saved list")
-    with open(path) as f:
-        return json.load(f)["stations"]
+def write_csv_atomic(out_path: Path, rows):
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = out_path.with_suffix(".csv.tmp")
+    rows_sorted = sorted(rows, key=lambda r: (r[0], r[1]))
+    with tmp_path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["dateTime", "measure", "value"])
+        writer.writerows(rows_sorted)
+    os.replace(tmp_path, out_path)
 
 
-# ---- archive days ----------------------------------------------------------
-def day_path(day):
-    return os.path.join(DATA, "readings", str(day.year), f"{day.isoformat()}.csv")
-
-
-def fetch_day(day, wanted):
-    url = f"{API}/data/readings.csv?date={day.isoformat()}"
+def fetch_recent_archive_day(day: date, target_measures: set):
+    """Fetch daily archive CSV from Flood Monitoring archive (~last 25-28 days)."""
+    url = f"{FM_ARCHIVE_BASE}/readings-{day.isoformat()}.csv"
+    text = http_get_text(url)
+    reader = csv.DictReader(text.splitlines())
     rows = []
-    with fetch(url, timeout=300) as resp:
-        reader = csv.reader(io.TextIOWrapper(resp, encoding="utf-8", newline=""))
-        header = [h.strip() for h in (next(reader, None) or [])]
+    for r in reader:
+        dt = (r.get("dateTime") or "").strip()
+        m_raw = (r.get("measure") or "").strip()
+        val = (r.get("value") or "").strip()
+        if not dt or not m_raw or val == "":
+            continue
+        m_id = normalize_id(m_raw)
+        if target_measures and m_id not in target_measures:
+            continue
+        rows.append((dt, m_id, val))
+    return rows
+
+
+def fetch_hydrology_day(day: date, hydro_measures):
+    """Fetch readings for a single date from EA Hydrology API for historic dates."""
+    day_str = day.isoformat()
+    rows = []
+    for m_id in hydro_measures:
+        qs = urlencode({"date": day_str, "_limit": 2000})
+        url = f"{HYDRO_API_BASE}/id/measures/{m_id}/readings?{qs}"
         try:
-            i_t, i_m, i_v = header.index("dateTime"), header.index("measure"), header.index("value")
+            payload = http_get_json(url)
+        except HTTPError as e:
+            if e.code == 404:
+                continue
+            raise
+        for item in payload.get("items", []):
+            dt = item.get("dateTime") or item.get("date")
+            val = item.get("value")
+            if dt is not None and val is not None:
+                rows.append((str(dt), m_id, str(val)))
+    return rows
+
+
+def clean_stale_404s_and_empty_csvs(unavail: set, today: date):
+    """Remove old unavailable markers and header-only CSVs so historic backfills can retry."""
+    cutoff = today - timedelta(days=RECENT_ARCHIVE_DAYS)
+    for d_str in list(unavail):
+        try:
+            d = date.fromisoformat(d_str)
+            if d < cutoff:
+                unavail.remove(d_str)
         except ValueError:
-            raise RuntimeError(f"unexpected archive columns: {header[:6]}")
-        for row in reader:
-            if len(row) > max(i_t, i_m, i_v):
-                m = tail(row[i_m])
-                if m in wanted:
-                    rows.append((m, row[i_t], row[i_v]))
-    rows.sort()
-    path = day_path(day)
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + ".tmp"
-    with open(tmp, "w", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["dateTime", "measure", "value"])
-        for m, t, v in rows:
-            w.writerow([t, m, v])
-    os.replace(tmp, path)
-    return len(rows)
+            unavail.remove(d_str)
+
+    if DAILY.exists():
+        for csv_file in DAILY.glob("*.csv"):
+            try:
+                lines = csv_file.read_text(encoding="utf-8").splitlines()
+                if len(lines) <= 1:
+                    csv_file.unlink()
+            except OSError:
+                pass
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--recent", type=int, default=7, help="check this many recent days")
-    ap.add_argument("--backfill-days", type=int, default=0, help="go back this many days")
-    ap.add_argument("--max-minutes", type=float, default=300, help="stop after this long")
-    ap.add_argument("--refresh-stations", action="store_true")
-    a = ap.parse_args()
-    started = time.time()
+    days_back = int(sys.argv[1]) if len(sys.argv) > 1 else 30
+    DATA.mkdir(parents=True, exist_ok=True)
+    DAILY.mkdir(parents=True, exist_ok=True)
 
-    with open(os.path.join(HERE, "catchment.json")) as f:
-        cat = json.load(f)
-    stations = load_stations(cat, a.refresh_stations)
-    wanted = {m for s in stations for m in s["measures"]}
-    print(f"{len(stations)} stations, {len(wanted)} measures")
+    today = datetime.now(timezone.utc).date()
+    newest = today - timedelta(days=1)
+    oldest = today - timedelta(days=max(1, days_back))
 
-    unavailable_path = os.path.join(DATA, "unavailable.json")
-    unavailable = set()
-    if os.path.exists(unavailable_path):
-        with open(unavailable_path) as f:
-            unavailable = set(json.load(f).get("dates", []))
-
-    today = dt.datetime.now(dt.timezone.utc).date()
-    newest = today - dt.timedelta(days=2)   # the archive for a day appears after 22:00 the next day
-    days = [newest - dt.timedelta(days=i) for i in range(max(a.recent, a.backfill_days))]
-
-    done = failed = skipped = 0
-    for day in days:
-        if os.path.exists(day_path(day)):
-            continue
-        old = (today - day).days > 10
-        if old and day.isoformat() in unavailable:
-            skipped += 1
-            continue
-        if (time.time() - started) / 60 > a.max_minutes:
-            print("Time limit reached; run again to carry on.")
-            break
+    unavail = set()
+    if UNAVAIL_FILE.exists():
         try:
-            n = fetch_day(day, wanted)
-            done += 1
-            print(f"{day}: {n} readings")
-        except urllib.error.HTTPError as e:
-            if e.code == 404 and old:
-                unavailable.add(day.isoformat())
-                print(f"{day}: not in the archive")
-            else:
-                failed += 1
-                print(f"{day}: HTTP {e.code}, will retry next run")
-        except Exception as e:
-            failed += 1
-            print(f"{day}: failed ({e}), will retry next run")
-        time.sleep(1)
+            unavail = set(json.loads(UNAVAIL_FILE.read_text(encoding="utf-8")))
+        except json.JSONDecodeError:
+            unavail = set()
 
-    if unavailable:
-        os.makedirs(DATA, exist_ok=True)
-        with open(unavailable_path, "w") as f:
-            json.dump({"dates": sorted(unavailable)}, f, indent=1)
-    print(f"Finished: {done} days added, {skipped} known gaps skipped, {failed} failed")
-    if failed and not done:
-        sys.exit(1)
+    clean_stale_404s_and_empty_csvs(unavail, today)
+
+    rings = load_catchment_rings(CATCHMENT_FILE)
+    stations = build_stations(rings)
+
+    fm_measures = set()
+    hydro_measures = []
+    for st in stations:
+        fm_measures.update(st.get("fm_measures", []))
+        for hm in st.get("hydro_measures", []):
+            if hm not in hydro_measures:
+                hydro_measures.append(hm)
+
+    print(f"Stations matched: {len(stations)} | FM measures: {len(fm_measures)} | Hydrology measures: {len(hydro_measures)}")
+    print(f"Date range: {oldest.isoformat()} to {newest.isoformat()}")
+
+    recent_cutoff = today - timedelta(days=RECENT_ARCHIVE_DAYS)
+    cur = oldest
+    fetched_count = 0
+    skipped_count = 0
+
+    while cur <= newest:
+        d_str = cur.isoformat()
+        out_csv = DAILY / f"{d_str}.csv"
+
+        if out_csv.exists() and len(out_csv.read_text(encoding="utf-8").splitlines()) > 1:
+            skipped_count += 1
+            cur += timedelta(days=1)
+            continue
+
+        if d_str in unavail:
+            skipped_count += 1
+            cur += timedelta(days=1)
+            continue
+
+        try:
+            if cur >= recent_cutoff:
+                rows = fetch_recent_archive_day(cur, fm_measures)
+            else:
+                rows = fetch_hydrology_day(cur, hydro_measures)
+
+            if rows:
+                write_csv_atomic(out_csv, rows)
+                fetched_count += 1
+                print(f"[{d_str}] saved {len(rows)} rows")
+            else:
+                if (today - cur).days > 10:
+                    unavail.add(d_str)
+                print(f"[{d_str}] no data returned")
+        except HTTPError as e:
+            if e.code == 404:
+                if (today - cur).days > 10:
+                    unavail.add(d_str)
+                print(f"[{d_str}] 404 not found")
+            else:
+                print(f"[{d_str}] HTTP error {e.code}")
+        except Exception as e:
+            print(f"[{d_str}] error: {e}")
+
+        cur += timedelta(days=1)
+
+    UNAVAIL_FILE.write_text(json.dumps(sorted(unavail), indent=2), encoding="utf-8")
+    print(f"Done. Fetched {fetched_count} new day(s), skipped {skipped_count} existing/unavailable day(s).")
 
 
 if __name__ == "__main__":

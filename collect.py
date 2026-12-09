@@ -28,6 +28,32 @@ MARGIN_M = 5000
 RECENT_ARCHIVE_DAYS = 25
 
 
+def parse_cli_args(argv):
+    days_back = 30
+    max_minutes = 300
+    i = 0
+    while i < len(argv):
+        arg = argv[i]
+        if arg == "--backfill-days" and i + 1 < len(argv):
+            days_back = int(argv[i + 1])
+            i += 2
+        elif arg.startswith("--backfill-days="):
+            days_back = int(arg.split("=", 1)[1])
+            i += 1
+        elif arg == "--max-minutes" and i + 1 < len(argv):
+            max_minutes = int(argv[i + 1])
+            i += 2
+        elif arg.startswith("--max-minutes="):
+            max_minutes = int(arg.split("=", 1)[1])
+            i += 1
+        elif arg.isdigit():
+            days_back = int(arg)
+            i += 1
+        else:
+            i += 1
+    return days_back, max_minutes
+
+
 def http_get_json(url: str, retries: int = 4, timeout: int = 60):
     req = Request(
         url,
@@ -147,7 +173,6 @@ def build_stations(rings):
     """Fetch stations from Flood Monitoring + Hydrology APIs and filter to catchment."""
     stations_by_ref = {}
 
-    # 1. Flood Monitoring stations (levels, flows, rainfall)
     for query in [
         f"{FM_API_BASE}/id/stations?lat={CENTRE_LAT}&long={CENTRE_LON}&dist={SEARCH_KM}&_limit=3000",
         f"{FM_API_BASE}/id/stations?parameter=rainfall&lat={CENTRE_LAT}&long={CENTRE_LON}&dist={SEARCH_KM}&_limit=3000",
@@ -162,7 +187,11 @@ def build_stations(rings):
             if rings and dist_m > MARGIN_M:
                 continue
 
-            ref = str(item.get("notation") or item.get("stationReference") or normalize_id(item.get("@id", "")))
+            ref = str(
+                item.get("notation")
+                or item.get("stationReference")
+                or normalize_id(item.get("@id", ""))
+            )
             if not ref:
                 continue
 
@@ -189,8 +218,10 @@ def build_stations(rings):
                 if mid and mid not in entry["fm_measures"]:
                     entry["fm_measures"].append(mid)
 
-    # 2. Hydrology API stations (historic river level/flow, groundwater, rainfall)
-    hydro_url = f"{HYDRO_API_BASE}/id/stations?lat={CENTRE_LAT}&long={CENTRE_LON}&dist={SEARCH_KM}&_limit=3000"
+    hydro_url = (
+        f"{HYDRO_API_BASE}/id/stations?lat={CENTRE_LAT}&long={CENTRE_LON}"
+        f"&dist={SEARCH_KM}&_limit=3000"
+    )
     hydro_data = http_get_json(hydro_url)
     for item in hydro_data.get("items", []):
         lat = item.get("lat")
@@ -208,11 +239,7 @@ def build_stations(rings):
         measures = item.get("measures", [])
         if isinstance(measures, dict):
             measures = [measures]
-        h_ids = []
-        for m in measures:
-            mid = normalize_id(m.get("@id", ""))
-            if mid:
-                h_ids.append(mid)
+        h_ids = [normalize_id(m.get("@id", "")) for m in measures if m.get("@id")]
 
         entry = stations_by_ref.setdefault(
             ref,
@@ -249,7 +276,6 @@ def write_csv_atomic(out_path: Path, rows):
 
 
 def fetch_recent_archive_day(day: date, target_measures: set):
-    """Fetch daily archive CSV from Flood Monitoring archive (~last 25-28 days)."""
     url = f"{FM_ARCHIVE_BASE}/readings-{day.isoformat()}.csv"
     text = http_get_text(url)
     reader = csv.DictReader(text.splitlines())
@@ -268,7 +294,6 @@ def fetch_recent_archive_day(day: date, target_measures: set):
 
 
 def fetch_hydrology_day(day: date, hydro_measures):
-    """Fetch readings for a single date from EA Hydrology API for historic dates."""
     day_str = day.isoformat()
     rows = []
     for m_id in hydro_measures:
@@ -289,7 +314,6 @@ def fetch_hydrology_day(day: date, hydro_measures):
 
 
 def clean_stale_404s_and_empty_csvs(unavail: set, today: date):
-    """Remove old unavailable markers and header-only CSVs so historic backfills can retry."""
     cutoff = today - timedelta(days=RECENT_ARCHIVE_DAYS)
     for d_str in list(unavail):
         try:
@@ -310,7 +334,9 @@ def clean_stale_404s_and_empty_csvs(unavail: set, today: date):
 
 
 def main():
-    days_back = int(sys.argv[1]) if len(sys.argv) > 1 else 30
+    days_back, max_minutes = parse_cli_args(sys.argv[1:])
+    deadline = time.monotonic() + max_minutes * 60
+
     DATA.mkdir(parents=True, exist_ok=True)
     DAILY.mkdir(parents=True, exist_ok=True)
 
@@ -338,7 +364,10 @@ def main():
             if hm not in hydro_measures:
                 hydro_measures.append(hm)
 
-    print(f"Stations matched: {len(stations)} | FM measures: {len(fm_measures)} | Hydrology measures: {len(hydro_measures)}")
+    print(
+        f"Stations matched: {len(stations)} | FM measures: {len(fm_measures)} "
+        f"| Hydrology measures: {len(hydro_measures)}"
+    )
     print(f"Date range: {oldest.isoformat()} to {newest.isoformat()}")
 
     recent_cutoff = today - timedelta(days=RECENT_ARCHIVE_DAYS)
@@ -347,6 +376,10 @@ def main():
     skipped_count = 0
 
     while cur <= newest:
+        if time.monotonic() >= deadline:
+            print(f"Reached max runtime ({max_minutes}m); saving progress and exiting.")
+            break
+
         d_str = cur.isoformat()
         out_csv = DAILY / f"{d_str}.csv"
 
@@ -387,7 +420,10 @@ def main():
         cur += timedelta(days=1)
 
     UNAVAIL_FILE.write_text(json.dumps(sorted(unavail), indent=2), encoding="utf-8")
-    print(f"Done. Fetched {fetched_count} new day(s), skipped {skipped_count} existing/unavailable day(s).")
+    print(
+        f"Done. Fetched {fetched_count} new day(s), "
+        f"skipped {skipped_count} existing/unavailable day(s)."
+    )
 
 
 if __name__ == "__main__":

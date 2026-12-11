@@ -9,8 +9,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "1d01cce1-8159-4882-a5de-f91298484e12-gw-dipped-i-mAOD-qualified",
-      "1d01cce1-8159-4882-a5de-f91298484e12-gw-logged-i-subdaily-mAOD-qualified"
+      "1d01cce1-8159-4882-a5de-f91298484e12-gw-logged-i-subdaily-mAOD-qualified",
+      "1d01cce1-8159-4882-a5de-f91298484e12-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -23,13 +23,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E06057A-ph-i-subdaily",
-      "E06057A-cond-i-subdaily-uS",
-      "E06057A-temp-i-subdaily-C",
       "E06057A-amm-i-subdaily-mgL",
+      "E06057A-cond-i-subdaily-uS",
       "E06057A-turb-i-subdaily-ntu",
       "E06057A-do-i-subdaily-pct",
-      "E06057A-do-i-subdaily-mgL"
+      "E06057A-do-i-subdaily-mgL",
+      "E06057A-ph-i-subdaily",
+      "E06057A-temp-i-subdaily-C"
     ]
   },
   {
@@ -68,9 +68,9 @@
     "edge_m": 1491.8,
     "fm_measures": [],
     "hydro_measures": [
+      "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-i-900-m-qualified",
       "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-max-86400-m-qualified",
-      "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-min-86400-m-qualified",
-      "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-i-900-m-qualified"
+      "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-min-86400-m-qualified"
     ]
   },
   {
@@ -97,8 +97,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "2b1257fe-e195-4726-b43b-81b48cbfc22e_SU28_65A-gw-dipped-i-mAOD-qualified",
-      "2b1257fe-e195-4726-b43b-81b48cbfc22e_SU28_65A-gw-logged-i-subdaily-mAOD-qualified"
+      "2b1257fe-e195-4726-b43b-81b48cbfc22e_SU28_65A-gw-logged-i-subdaily-mAOD-qualified",
+      "2b1257fe-e195-4726-b43b-81b48cbfc22e_SU28_65A-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -138,8 +138,8 @@
     "edge_m": 959.5,
     "fm_measures": [],
     "hydro_measures": [
-      "a6a97d2a-7e19-4367-badd-774580a72de9-gw-dipped-i-mAOD-qualified",
-      "a6a97d2a-7e19-4367-badd-774580a72de9-gw-logged-i-subdaily-mAOD-qualified"
+      "a6a97d2a-7e19-4367-badd-774580a72de9-gw-logged-i-subdaily-mAOD-qualified",
+      "a6a97d2a-7e19-4367-badd-774580a72de9-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -179,12 +179,12 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
+      "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-level-max-86400-m-qualified",
       "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-level-min-86400-m-qualified",
+      "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-flow-min-86400-m3s-qualified",
+      "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-flow-max-86400-m3s-qualified",
       "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-flow-m-86400-m3s-qualified",
       "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-flow-i-900-m3s-qualified",
-      "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-level-max-86400-m-qualified",
-      "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-flow-max-86400-m3s-qualified",
-      "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-flow-min-86400-m3s-qualified",
       "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-level-i-900-m-qualified"
     ]
   },
@@ -198,8 +198,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "746e666e-6641-43d8-96b6-d8a760fb705c-gw-dipped-i-mAOD-qualified",
-      "746e666e-6641-43d8-96b6-d8a760fb705c-gw-logged-i-subdaily-mAOD-qualified"
+      "746e666e-6641-43d8-96b6-d8a760fb705c-gw-logged-i-subdaily-mAOD-qualified",
+      "746e666e-6641-43d8-96b6-d8a760fb705c-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -212,8 +212,8 @@
     "edge_m": 102.6,
     "fm_measures": [],
     "hydro_measures": [
-      "4079ae95-b8b1-4f7e-b351-eb4de2df0f36-gw-dipped-i-mAOD-qualified",
-      "4079ae95-b8b1-4f7e-b351-eb4de2df0f36-gw-logged-i-subdaily-mAOD-qualified"
+      "4079ae95-b8b1-4f7e-b351-eb4de2df0f36-gw-logged-i-subdaily-mAOD-qualified",
+      "4079ae95-b8b1-4f7e-b351-eb4de2df0f36-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -226,8 +226,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "3f0c423c-7527-40c7-a27f-a86475836972-gw-dipped-i-mAOD-qualified",
-      "3f0c423c-7527-40c7-a27f-a86475836972-gw-logged-i-subdaily-mAOD-qualified"
+      "3f0c423c-7527-40c7-a27f-a86475836972-gw-logged-i-subdaily-mAOD-qualified",
+      "3f0c423c-7527-40c7-a27f-a86475836972-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -266,8 +266,8 @@
     "edge_m": 4949.3,
     "fm_measures": [],
     "hydro_measures": [
-      "68bce64a-5efe-4018-87fb-88b37423a83e-rainfall-t-86400-mm-qualified",
-      "68bce64a-5efe-4018-87fb-88b37423a83e-rainfall-t-900-mm-qualified"
+      "68bce64a-5efe-4018-87fb-88b37423a83e-rainfall-t-900-mm-qualified",
+      "68bce64a-5efe-4018-87fb-88b37423a83e-rainfall-t-86400-mm-qualified"
     ]
   },
   {
@@ -309,8 +309,8 @@
     "fm_measures": [],
     "hydro_measures": [
       "9dba2515-ea94-42c1-bf25-4a9530d2ce70-level-max-86400-m-qualified",
-      "9dba2515-ea94-42c1-bf25-4a9530d2ce70-level-i-900-m-qualified",
-      "9dba2515-ea94-42c1-bf25-4a9530d2ce70-level-min-86400-m-qualified"
+      "9dba2515-ea94-42c1-bf25-4a9530d2ce70-level-min-86400-m-qualified",
+      "9dba2515-ea94-42c1-bf25-4a9530d2ce70-level-i-900-m-qualified"
     ]
   },
   {
@@ -378,14 +378,14 @@
     "edge_m": 2540.3,
     "fm_measures": [],
     "hydro_measures": [
-      "E13028A-temp-i-subdaily-C",
-      "E13028A-do-i-subdaily-pct",
-      "E13028A-amm-i-subdaily-mgL",
-      "E13028A-ph-i-subdaily",
-      "E13028A-do-i-subdaily-mgL",
       "E13028A-cond-i-subdaily-uS",
+      "E13028A-do-i-subdaily-mgL",
+      "E13028A-temp-i-subdaily-C",
       "E13028A-turb-i-subdaily-ntu",
-      "E13028A-cphyll-i-subdaily-ugpL"
+      "E13028A-ph-i-subdaily",
+      "E13028A-do-i-subdaily-pct",
+      "E13028A-cphyll-i-subdaily-ugpL",
+      "E13028A-amm-i-subdaily-mgL"
     ]
   },
   {
@@ -398,14 +398,14 @@
     "edge_m": 2325.6,
     "fm_measures": [],
     "hydro_measures": [
-      "E00278A-cphyll-i-subdaily-ugpL",
-      "E00278A-do-i-subdaily-mgL",
-      "E00278A-do-i-subdaily-pct",
-      "E00278A-temp-i-subdaily-C",
-      "E00278A-ph-i-subdaily",
       "E00278A-turb-i-subdaily-ntu",
+      "E00278A-ph-i-subdaily",
+      "E00278A-do-i-subdaily-pct",
+      "E00278A-do-i-subdaily-mgL",
       "E00278A-cond-i-subdaily-uS",
-      "E00278A-amm-i-subdaily-mgL"
+      "E00278A-amm-i-subdaily-mgL",
+      "E00278A-temp-i-subdaily-C",
+      "E00278A-cphyll-i-subdaily-ugpL"
     ]
   },
   {
@@ -586,8 +586,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "953eded2-1fc0-45ed-aa47-db041fab6bd4-gw-logged-i-subdaily-mAOD-qualified",
-      "953eded2-1fc0-45ed-aa47-db041fab6bd4-gw-dipped-i-mAOD-qualified"
+      "953eded2-1fc0-45ed-aa47-db041fab6bd4-gw-dipped-i-mAOD-qualified",
+      "953eded2-1fc0-45ed-aa47-db041fab6bd4-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -615,13 +615,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "e18394ec-4cb0-4fd6-b078-f2686bdac694-flow-max-86400-m3s-qualified",
       "e18394ec-4cb0-4fd6-b078-f2686bdac694-level-i-900-m-qualified",
+      "e18394ec-4cb0-4fd6-b078-f2686bdac694-level-max-86400-m-qualified",
       "e18394ec-4cb0-4fd6-b078-f2686bdac694-level-min-86400-m-qualified",
       "e18394ec-4cb0-4fd6-b078-f2686bdac694-flow-min-86400-m3s-qualified",
-      "e18394ec-4cb0-4fd6-b078-f2686bdac694-flow-i-900-m3s-qualified",
+      "e18394ec-4cb0-4fd6-b078-f2686bdac694-flow-max-86400-m3s-qualified",
       "e18394ec-4cb0-4fd6-b078-f2686bdac694-flow-m-86400-m3s-qualified",
-      "e18394ec-4cb0-4fd6-b078-f2686bdac694-level-max-86400-m-qualified"
+      "e18394ec-4cb0-4fd6-b078-f2686bdac694-flow-i-900-m3s-qualified"
     ]
   },
   {
@@ -661,13 +661,13 @@
     "edge_m": 2305.2,
     "fm_measures": [],
     "hydro_measures": [
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-min-86400-m3s-qualified",
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-max-86400-m3s-qualified",
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-m-86400-m3s-qualified",
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e-level-min-86400-m-qualified",
       "05aa242f-2f89-497f-9ea3-60e7028ec36e-level-max-86400-m-qualified",
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-max-86400-m3s-qualified",
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-min-86400-m3s-qualified",
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-i-900-m3s-qualified",
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e-level-min-86400-m-qualified",
       "05aa242f-2f89-497f-9ea3-60e7028ec36e-level-i-900-m-qualified",
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-i-900-m3s-qualified"
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-m-86400-m3s-qualified"
     ]
   },
   {
@@ -680,8 +680,8 @@
     "edge_m": 2328.1,
     "fm_measures": [],
     "hydro_measures": [
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e_SU57_222-gw-logged-i-subdaily-mAOD-qualified",
-      "05aa242f-2f89-497f-9ea3-60e7028ec36e_SU57_222-gw-dipped-i-mAOD-qualified"
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e_SU57_222-gw-dipped-i-mAOD-qualified",
+      "05aa242f-2f89-497f-9ea3-60e7028ec36e_SU57_222-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -761,9 +761,9 @@
     "edge_m": 4744.5,
     "fm_measures": [],
     "hydro_measures": [
-      "fbb19349-00d7-4044-afa7-e3af53b92927-level-max-86400-m-qualified",
+      "fbb19349-00d7-4044-afa7-e3af53b92927-level-min-86400-m-qualified",
       "fbb19349-00d7-4044-afa7-e3af53b92927-level-i-900-m-qualified",
-      "fbb19349-00d7-4044-afa7-e3af53b92927-level-min-86400-m-qualified"
+      "fbb19349-00d7-4044-afa7-e3af53b92927-level-max-86400-m-qualified"
     ]
   },
   {
@@ -789,9 +789,9 @@
     "edge_m": 4133.6,
     "fm_measures": [],
     "hydro_measures": [
+      "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-i-900-m-qualified",
       "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-max-86400-m-qualified",
-      "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-min-86400-m-qualified",
-      "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-i-900-m-qualified"
+      "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-min-86400-m-qualified"
     ]
   },
   {
@@ -817,8 +817,8 @@
     "edge_m": 1388.2,
     "fm_measures": [],
     "hydro_measures": [
-      "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-i-900-m3s-qualified",
       "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-m-86400-m3s-qualified",
+      "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-i-900-m3s-qualified",
       "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-max-86400-m3s-qualified",
       "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-min-86400-m3s-qualified"
     ]
@@ -861,9 +861,9 @@
     "edge_m": 405.9,
     "fm_measures": [],
     "hydro_measures": [
-      "92e77c59-d975-4700-ac3e-844a9f22a8af-level-max-86400-m-qualified",
+      "92e77c59-d975-4700-ac3e-844a9f22a8af-level-min-86400-m-qualified",
       "92e77c59-d975-4700-ac3e-844a9f22a8af-level-i-900-m-qualified",
-      "92e77c59-d975-4700-ac3e-844a9f22a8af-level-min-86400-m-qualified"
+      "92e77c59-d975-4700-ac3e-844a9f22a8af-level-max-86400-m-qualified"
     ]
   },
   {
@@ -876,8 +876,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "157381db-63b0-4588-99d7-46ed50209cae-gw-logged-i-subdaily-mAOD-qualified",
-      "157381db-63b0-4588-99d7-46ed50209cae-gw-dipped-i-mAOD-qualified"
+      "157381db-63b0-4588-99d7-46ed50209cae-gw-dipped-i-mAOD-qualified",
+      "157381db-63b0-4588-99d7-46ed50209cae-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -917,8 +917,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "e3e29994-311f-4cbc-8d5f-e35d2937e334-rainfall-t-86400-mm-qualified",
-      "e3e29994-311f-4cbc-8d5f-e35d2937e334-rainfall-t-900-mm-qualified"
+      "e3e29994-311f-4cbc-8d5f-e35d2937e334-rainfall-t-900-mm-qualified",
+      "e3e29994-311f-4cbc-8d5f-e35d2937e334-rainfall-t-86400-mm-qualified"
     ]
   },
   {
@@ -1105,8 +1105,8 @@
     "fm_measures": [],
     "hydro_measures": [
       "2144d105-b5f2-476d-ba52-994d0fdc0429-level-max-86400-m-qualified",
-      "2144d105-b5f2-476d-ba52-994d0fdc0429-level-min-86400-m-qualified",
-      "2144d105-b5f2-476d-ba52-994d0fdc0429-level-i-900-m-qualified"
+      "2144d105-b5f2-476d-ba52-994d0fdc0429-level-i-900-m-qualified",
+      "2144d105-b5f2-476d-ba52-994d0fdc0429-level-min-86400-m-qualified"
     ]
   },
   {
@@ -1133,8 +1133,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "0d7808d3-4a5b-4dfd-b71d-07dfa12e70a2-gw-logged-i-subdaily-mAOD-qualified",
-      "0d7808d3-4a5b-4dfd-b71d-07dfa12e70a2-gw-dipped-i-mAOD-qualified"
+      "0d7808d3-4a5b-4dfd-b71d-07dfa12e70a2-gw-dipped-i-mAOD-qualified",
+      "0d7808d3-4a5b-4dfd-b71d-07dfa12e70a2-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -1160,14 +1160,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E15096A-do-i-subdaily-mgL",
-      "E15096A-cond-i-subdaily-uS",
-      "E15096A-cphyll-i-subdaily-ugpL",
-      "E15096A-ph-i-subdaily",
-      "E15096A-amm-i-subdaily-mgL",
+      "E15096A-turb-i-subdaily-ntu",
       "E15096A-temp-i-subdaily-C",
-      "E15096A-do-i-subdaily-pct",
-      "E15096A-turb-i-subdaily-ntu"
+      "E15096A-cphyll-i-subdaily-ugpL",
+      "E15096A-amm-i-subdaily-mgL",
+      "E15096A-cond-i-subdaily-uS",
+      "E15096A-ph-i-subdaily",
+      "E15096A-do-i-subdaily-mgL",
+      "E15096A-do-i-subdaily-pct"
     ]
   },
   {
@@ -1180,14 +1180,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E09013A-amm-i-subdaily-mgL",
-      "E09013A-temp-i-subdaily-C",
-      "E09013A-cphyll-i-subdaily-ugpL",
-      "E09013A-do-i-subdaily-mgL",
-      "E09013A-ph-i-subdaily",
-      "E09013A-turb-i-subdaily-ntu",
+      "E09013A-cond-i-subdaily-uS",
       "E09013A-do-i-subdaily-pct",
-      "E09013A-cond-i-subdaily-uS"
+      "E09013A-cphyll-i-subdaily-ugpL",
+      "E09013A-temp-i-subdaily-C",
+      "E09013A-ph-i-subdaily",
+      "E09013A-amm-i-subdaily-mgL",
+      "E09013A-do-i-subdaily-mgL",
+      "E09013A-turb-i-subdaily-ntu"
     ]
   },
   {
@@ -1202,12 +1202,12 @@
     "hydro_measures": [
       "E03363A-temp-i-subdaily-C",
       "E03363A-cphyll-i-subdaily-ugpL",
-      "E03363A-turb-i-subdaily-ntu",
+      "E03363A-cond-i-subdaily-uS",
       "E03363A-ph-i-subdaily",
-      "E03363A-amm-i-subdaily-mgL",
-      "E03363A-do-i-subdaily-pct",
       "E03363A-do-i-subdaily-mgL",
-      "E03363A-cond-i-subdaily-uS"
+      "E03363A-turb-i-subdaily-ntu",
+      "E03363A-amm-i-subdaily-mgL",
+      "E03363A-do-i-subdaily-pct"
     ]
   },
   {
@@ -1220,13 +1220,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E03329A-cphyll-i-subdaily-ugpL",
-      "E03329A-amm-i-subdaily-mgL",
-      "E03329A-do-i-subdaily-mgL",
       "E03329A-ph-i-subdaily",
       "E03329A-do-i-subdaily-pct",
-      "E03329A-temp-i-subdaily-C",
+      "E03329A-do-i-subdaily-mgL",
       "E03329A-cond-i-subdaily-uS",
+      "E03329A-temp-i-subdaily-C",
+      "E03329A-amm-i-subdaily-mgL",
+      "E03329A-cphyll-i-subdaily-ugpL",
       "E03329A-turb-i-subdaily-ntu"
     ]
   },
@@ -1240,14 +1240,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E01647A-turb-i-subdaily-ntu",
-      "E01647A-ph-i-subdaily",
-      "E01647A-nitrate-i-subdaily-mgL",
       "E01647A-amm-i-subdaily-mgL",
       "E01647A-do-i-subdaily-mgL",
-      "E01647A-cond-i-subdaily-uS",
+      "E01647A-temp-i-subdaily-C",
       "E01647A-do-i-subdaily-pct",
-      "E01647A-temp-i-subdaily-C"
+      "E01647A-ph-i-subdaily",
+      "E01647A-cond-i-subdaily-uS",
+      "E01647A-turb-i-subdaily-ntu",
+      "E01647A-nitrate-i-subdaily-mgL"
     ]
   },
   {
@@ -1260,14 +1260,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E02363A-temp-i-subdaily-C",
-      "E02363A-turb-i-subdaily-ntu",
-      "E02363A-cphyll-i-subdaily-ugpL",
-      "E02363A-do-i-subdaily-mgL",
       "E02363A-do-i-subdaily-pct",
       "E02363A-ph-i-subdaily",
+      "E02363A-do-i-subdaily-mgL",
+      "E02363A-amm-i-subdaily-mgL",
+      "E02363A-cphyll-i-subdaily-ugpL",
+      "E02363A-turb-i-subdaily-ntu",
       "E02363A-cond-i-subdaily-uS",
-      "E02363A-amm-i-subdaily-mgL"
+      "E02363A-temp-i-subdaily-C"
     ]
   },
   {
@@ -1280,14 +1280,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E02329A-do-i-subdaily-pct",
-      "E02329A-cphyll-i-subdaily-ugpL",
+      "E02329A-cond-i-subdaily-uS",
       "E02329A-temp-i-subdaily-C",
-      "E02329A-do-i-subdaily-mgL",
       "E02329A-amm-i-subdaily-mgL",
-      "E02329A-turb-i-subdaily-ntu",
+      "E02329A-do-i-subdaily-mgL",
+      "E02329A-cphyll-i-subdaily-ugpL",
       "E02329A-ph-i-subdaily",
-      "E02329A-cond-i-subdaily-uS"
+      "E02329A-do-i-subdaily-pct",
+      "E02329A-turb-i-subdaily-ntu"
     ]
   },
   {
@@ -1300,8 +1300,8 @@
     "edge_m": 2238.7,
     "fm_measures": [],
     "hydro_measures": [
-      "7702839a-3d10-4f48-8c2b-eb99c5b48cd1-gw-dipped-i-mAOD-qualified",
-      "7702839a-3d10-4f48-8c2b-eb99c5b48cd1-gw-logged-i-subdaily-mAOD-qualified"
+      "7702839a-3d10-4f48-8c2b-eb99c5b48cd1-gw-logged-i-subdaily-mAOD-qualified",
+      "7702839a-3d10-4f48-8c2b-eb99c5b48cd1-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -1328,8 +1328,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd_SU37_59B-gw-logged-i-subdaily-mAOD-qualified",
-      "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd_SU37_59B-gw-dipped-i-mAOD-qualified"
+      "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd_SU37_59B-gw-dipped-i-mAOD-qualified",
+      "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd_SU37_59B-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -1369,8 +1369,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76B-gw-logged-i-subdaily-mAOD-qualified",
-      "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76B-gw-dipped-i-mAOD-qualified"
+      "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76B-gw-dipped-i-mAOD-qualified",
+      "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76B-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -1410,8 +1410,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "0b753bfa-9c92-4b12-b2ed-a31fd96a249f-gw-logged-i-subdaily-mAOD-qualified",
-      "0b753bfa-9c92-4b12-b2ed-a31fd96a249f-gw-dipped-i-mAOD-qualified"
+      "0b753bfa-9c92-4b12-b2ed-a31fd96a249f-gw-dipped-i-mAOD-qualified",
+      "0b753bfa-9c92-4b12-b2ed-a31fd96a249f-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -1424,14 +1424,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E02058A-do-i-subdaily-mgL",
-      "E02058A-ph-i-subdaily",
-      "E02058A-cond-i-subdaily-uS",
-      "E02058A-cphyll-i-subdaily-ugpL",
-      "E02058A-turb-i-subdaily-ntu",
-      "E02058A-do-i-subdaily-pct",
+      "E02058A-amm-i-subdaily-mgL",
       "E02058A-temp-i-subdaily-C",
-      "E02058A-amm-i-subdaily-mgL"
+      "E02058A-do-i-subdaily-mgL",
+      "E02058A-cphyll-i-subdaily-ugpL",
+      "E02058A-cond-i-subdaily-uS",
+      "E02058A-do-i-subdaily-pct",
+      "E02058A-ph-i-subdaily",
+      "E02058A-turb-i-subdaily-ntu"
     ]
   },
   {
@@ -1458,11 +1458,11 @@
     "edge_m": 1919.6,
     "fm_measures": [],
     "hydro_measures": [
-      "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-flow-max-86400-m3s-qualified",
-      "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-level-min-86400-m-qualified",
-      "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-level-max-86400-m-qualified",
       "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-flow-min-86400-m3s-qualified",
+      "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-level-min-86400-m-qualified",
       "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-flow-m-86400-m3s-qualified",
+      "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-flow-max-86400-m3s-qualified",
+      "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-level-max-86400-m-qualified",
       "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-flow-i-900-m3s-qualified",
       "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff-level-i-900-m-qualified"
     ]
@@ -1518,8 +1518,8 @@
     "edge_m": 3437.5,
     "fm_measures": [],
     "hydro_measures": [
-      "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70A-gw-logged-i-subdaily-mAOD-qualified",
-      "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70A-gw-dipped-i-mAOD-qualified"
+      "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70A-gw-dipped-i-mAOD-qualified",
+      "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70A-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -1546,8 +1546,8 @@
     "edge_m": 54.8,
     "fm_measures": [],
     "hydro_measures": [
-      "9e2be152-496d-4262-86a3-03c4c8e7f08e-gw-logged-i-subdaily-mAOD-qualified",
-      "9e2be152-496d-4262-86a3-03c4c8e7f08e-gw-dipped-i-mAOD-qualified"
+      "9e2be152-496d-4262-86a3-03c4c8e7f08e-gw-dipped-i-mAOD-qualified",
+      "9e2be152-496d-4262-86a3-03c4c8e7f08e-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -1573,8 +1573,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "1b8694a4-e246-49bd-91ca-267cc7b0372c-gw-dipped-i-mAOD-qualified",
-      "1b8694a4-e246-49bd-91ca-267cc7b0372c-gw-logged-i-subdaily-mAOD-qualified"
+      "1b8694a4-e246-49bd-91ca-267cc7b0372c-gw-logged-i-subdaily-mAOD-qualified",
+      "1b8694a4-e246-49bd-91ca-267cc7b0372c-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -1614,9 +1614,9 @@
     "edge_m": 3721.7,
     "fm_measures": [],
     "hydro_measures": [
+      "507197e1-c605-46e5-9ea8-f8f053faa744-level-min-86400-m-qualified",
       "507197e1-c605-46e5-9ea8-f8f053faa744-level-max-86400-m-qualified",
-      "507197e1-c605-46e5-9ea8-f8f053faa744-level-i-900-m-qualified",
-      "507197e1-c605-46e5-9ea8-f8f053faa744-level-min-86400-m-qualified"
+      "507197e1-c605-46e5-9ea8-f8f053faa744-level-i-900-m-qualified"
     ]
   },
   {
@@ -1629,9 +1629,9 @@
     "edge_m": 3698.3,
     "fm_measures": [],
     "hydro_measures": [
-      "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-i-900-m-qualified",
+      "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-min-86400-m-qualified",
       "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-max-86400-m-qualified",
-      "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-min-86400-m-qualified"
+      "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-i-900-m-qualified"
     ]
   },
   {
@@ -1795,8 +1795,8 @@
     "edge_m": 2647.0,
     "fm_measures": [],
     "hydro_measures": [
-      "a32ee2db-7d02-40de-a161-2ba03f7d51bc-gw-dipped-i-mAOD-qualified",
-      "a32ee2db-7d02-40de-a161-2ba03f7d51bc-gw-logged-i-subdaily-mAOD-qualified"
+      "a32ee2db-7d02-40de-a161-2ba03f7d51bc-gw-logged-i-subdaily-mAOD-qualified",
+      "a32ee2db-7d02-40de-a161-2ba03f7d51bc-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -1849,13 +1849,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "78df8fd0-4075-4296-8187-b25f3c53de52-flow-max-86400-m3s-qualified",
-      "78df8fd0-4075-4296-8187-b25f3c53de52-level-min-86400-m-qualified",
       "78df8fd0-4075-4296-8187-b25f3c53de52-flow-m-86400-m3s-qualified",
+      "78df8fd0-4075-4296-8187-b25f3c53de52-level-min-86400-m-qualified",
+      "78df8fd0-4075-4296-8187-b25f3c53de52-flow-i-900-m3s-qualified",
       "78df8fd0-4075-4296-8187-b25f3c53de52-level-i-900-m-qualified",
       "78df8fd0-4075-4296-8187-b25f3c53de52-level-max-86400-m-qualified",
-      "78df8fd0-4075-4296-8187-b25f3c53de52-flow-min-86400-m3s-qualified",
-      "78df8fd0-4075-4296-8187-b25f3c53de52-flow-i-900-m3s-qualified"
+      "78df8fd0-4075-4296-8187-b25f3c53de52-flow-max-86400-m3s-qualified",
+      "78df8fd0-4075-4296-8187-b25f3c53de52-flow-min-86400-m3s-qualified"
     ]
   },
   {
@@ -1895,9 +1895,9 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "2431f2a4-596f-4943-915f-c91fb099a269-level-min-86400-m-qualified",
       "2431f2a4-596f-4943-915f-c91fb099a269-level-max-86400-m-qualified",
-      "2431f2a4-596f-4943-915f-c91fb099a269-level-i-900-m-qualified"
+      "2431f2a4-596f-4943-915f-c91fb099a269-level-i-900-m-qualified",
+      "2431f2a4-596f-4943-915f-c91fb099a269-level-min-86400-m-qualified"
     ]
   },
   {
@@ -1977,13 +1977,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E07152A-do-i-subdaily-mgL",
-      "E07152A-turb-i-subdaily-ntu",
       "E07152A-do-i-subdaily-pct",
-      "E07152A-amm-i-subdaily-mgL",
+      "E07152A-cond-i-subdaily-uS",
+      "E07152A-do-i-subdaily-mgL",
       "E07152A-ph-i-subdaily",
-      "E07152A-temp-i-subdaily-C",
-      "E07152A-cond-i-subdaily-uS"
+      "E07152A-turb-i-subdaily-ntu",
+      "E07152A-amm-i-subdaily-mgL",
+      "E07152A-temp-i-subdaily-C"
     ]
   },
   {
@@ -1996,13 +1996,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E15148A-cond-i-subdaily-uS",
-      "E15148A-turb-i-subdaily-ntu",
+      "E15148A-temp-i-subdaily-C",
+      "E15148A-do-i-subdaily-mgL",
       "E15148A-do-i-subdaily-pct",
       "E15148A-ph-i-subdaily",
+      "E15148A-turb-i-subdaily-ntu",
       "E15148A-amm-i-subdaily-mgL",
-      "E15148A-do-i-subdaily-mgL",
-      "E15148A-temp-i-subdaily-C"
+      "E15148A-cond-i-subdaily-uS"
     ]
   },
   {
@@ -2083,8 +2083,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "ea097ddb-5756-4881-b43c-f11972b137b9-rainfall-t-900-mm-qualified",
-      "ea097ddb-5756-4881-b43c-f11972b137b9-rainfall-t-86400-mm-qualified"
+      "ea097ddb-5756-4881-b43c-f11972b137b9-rainfall-t-86400-mm-qualified",
+      "ea097ddb-5756-4881-b43c-f11972b137b9-rainfall-t-900-mm-qualified"
     ]
   },
   {
@@ -2111,12 +2111,12 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-flow-min-86400-m3s-qualified",
       "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-flow-max-86400-m3s-qualified",
-      "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-level-i-900-m-qualified",
       "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-flow-m-86400-m3s-qualified",
       "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-flow-i-900-m3s-qualified",
       "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-level-max-86400-m-qualified",
+      "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-level-i-900-m-qualified",
+      "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-flow-min-86400-m3s-qualified",
       "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-level-min-86400-m-qualified"
     ]
   },
@@ -2159,8 +2159,8 @@
     "fm_measures": [],
     "hydro_measures": [
       "7bcdc0f5-6970-4c9f-a9d7-c5ea25a6f629-level-max-86400-m-qualified",
-      "7bcdc0f5-6970-4c9f-a9d7-c5ea25a6f629-level-min-86400-m-qualified",
-      "7bcdc0f5-6970-4c9f-a9d7-c5ea25a6f629-level-i-900-m-qualified"
+      "7bcdc0f5-6970-4c9f-a9d7-c5ea25a6f629-level-i-900-m-qualified",
+      "7bcdc0f5-6970-4c9f-a9d7-c5ea25a6f629-level-min-86400-m-qualified"
     ]
   },
   {
@@ -2187,9 +2187,9 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
+      "c032a21d-f6bb-4a51-aa38-8364b654b1ae-level-i-900-m-qualified",
       "c032a21d-f6bb-4a51-aa38-8364b654b1ae-level-max-86400-m-qualified",
-      "c032a21d-f6bb-4a51-aa38-8364b654b1ae-level-min-86400-m-qualified",
-      "c032a21d-f6bb-4a51-aa38-8364b654b1ae-level-i-900-m-qualified"
+      "c032a21d-f6bb-4a51-aa38-8364b654b1ae-level-min-86400-m-qualified"
     ]
   },
   {
@@ -2243,8 +2243,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "a8b72f89-0d37-4024-9739-956e8f204a0f-level-max-86400-m-qualified",
       "a8b72f89-0d37-4024-9739-956e8f204a0f-level-i-900-m-qualified",
+      "a8b72f89-0d37-4024-9739-956e8f204a0f-level-max-86400-m-qualified",
       "a8b72f89-0d37-4024-9739-956e8f204a0f-level-min-86400-m-qualified"
     ]
   },
@@ -2258,12 +2258,12 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "EN0046A-turb-i-subdaily-ntu",
-      "EN0046A-ph-i-subdaily",
       "EN0046A-cond-i-subdaily-uS",
+      "EN0046A-ph-i-subdaily",
       "EN0046A-do-i-subdaily-mgL",
-      "EN0046A-amm-i-subdaily-mgL",
+      "EN0046A-turb-i-subdaily-ntu",
       "EN0046A-do-i-subdaily-pct",
+      "EN0046A-amm-i-subdaily-mgL",
       "EN0046A-temp-i-subdaily-C"
     ]
   },
@@ -2277,13 +2277,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E00127A-cond-i-subdaily-uS",
-      "E00127A-do-i-subdaily-pct",
       "E00127A-amm-i-subdaily-mgL",
       "E00127A-turb-i-subdaily-ntu",
       "E00127A-temp-i-subdaily-C",
+      "E00127A-cond-i-subdaily-uS",
+      "E00127A-ph-i-subdaily",
       "E00127A-do-i-subdaily-mgL",
-      "E00127A-ph-i-subdaily"
+      "E00127A-do-i-subdaily-pct"
     ]
   },
   {
@@ -2297,11 +2297,11 @@
     "fm_measures": [],
     "hydro_measures": [
       "E02278A-amm-i-subdaily-mgL",
+      "E02278A-turb-i-subdaily-ntu",
+      "E02278A-do-i-subdaily-mgL",
+      "E02278A-temp-i-subdaily-C",
       "E02278A-cond-i-subdaily-uS",
       "E02278A-ph-i-subdaily",
-      "E02278A-turb-i-subdaily-ntu",
-      "E02278A-temp-i-subdaily-C",
-      "E02278A-do-i-subdaily-mgL",
       "E02278A-do-i-subdaily-pct"
     ]
   },
@@ -2315,13 +2315,13 @@
     "edge_m": 1227.5,
     "fm_measures": [],
     "hydro_measures": [
-      "94374942-acad-4197-87d8-ab4315077b08-level-max-86400-m-qualified",
       "94374942-acad-4197-87d8-ab4315077b08-flow-i-900-m3s-qualified",
       "94374942-acad-4197-87d8-ab4315077b08-flow-max-86400-m3s-qualified",
       "94374942-acad-4197-87d8-ab4315077b08-flow-m-86400-m3s-qualified",
+      "94374942-acad-4197-87d8-ab4315077b08-level-i-900-m-qualified",
       "94374942-acad-4197-87d8-ab4315077b08-level-min-86400-m-qualified",
-      "94374942-acad-4197-87d8-ab4315077b08-flow-min-86400-m3s-qualified",
-      "94374942-acad-4197-87d8-ab4315077b08-level-i-900-m-qualified"
+      "94374942-acad-4197-87d8-ab4315077b08-level-max-86400-m-qualified",
+      "94374942-acad-4197-87d8-ab4315077b08-flow-min-86400-m3s-qualified"
     ]
   },
   {
@@ -2414,8 +2414,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46A-gw-logged-i-subdaily-mAOD-qualified",
-      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46A-gw-dipped-i-mAOD-qualified"
+      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46A-gw-dipped-i-mAOD-qualified",
+      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46A-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -2428,8 +2428,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46B-gw-dipped-i-mAOD-qualified",
-      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46B-gw-logged-i-subdaily-mAOD-qualified"
+      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46B-gw-logged-i-subdaily-mAOD-qualified",
+      "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46B-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2455,9 +2455,9 @@
     "edge_m": 3540.6,
     "fm_measures": [],
     "hydro_measures": [
-      "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-max-86400-m-qualified",
       "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-min-86400-m-qualified",
-      "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-i-900-m-qualified"
+      "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-i-900-m-qualified",
+      "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-max-86400-m-qualified"
     ]
   },
   {
@@ -2470,8 +2470,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "66e426cb-6007-4b63-88ad-e8aedd933366-rainfall-t-86400-mm-qualified",
-      "66e426cb-6007-4b63-88ad-e8aedd933366-rainfall-t-900-mm-qualified"
+      "66e426cb-6007-4b63-88ad-e8aedd933366-rainfall-t-900-mm-qualified",
+      "66e426cb-6007-4b63-88ad-e8aedd933366-rainfall-t-86400-mm-qualified"
     ]
   },
   {
@@ -2540,9 +2540,9 @@
     "edge_m": 3606.2,
     "fm_measures": [],
     "hydro_measures": [
-      "4b932c6f-cafa-47fd-99c1-1600d5a832e5-level-max-86400-m-qualified",
       "4b932c6f-cafa-47fd-99c1-1600d5a832e5-level-i-900-m-qualified",
-      "4b932c6f-cafa-47fd-99c1-1600d5a832e5-level-min-86400-m-qualified"
+      "4b932c6f-cafa-47fd-99c1-1600d5a832e5-level-min-86400-m-qualified",
+      "4b932c6f-cafa-47fd-99c1-1600d5a832e5-level-max-86400-m-qualified"
     ]
   },
   {
@@ -2583,13 +2583,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-max-86400-m3s-qualified",
-      "f04ca4c9-40b2-431c-a944-863443457ac0-level-max-86400-m-qualified",
-      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-m-86400-m3s-qualified",
-      "f04ca4c9-40b2-431c-a944-863443457ac0-level-i-900-m-qualified",
-      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-i-900-m3s-qualified",
       "f04ca4c9-40b2-431c-a944-863443457ac0-level-min-86400-m-qualified",
-      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-min-86400-m3s-qualified"
+      "f04ca4c9-40b2-431c-a944-863443457ac0-level-max-86400-m-qualified",
+      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-i-900-m3s-qualified",
+      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-min-86400-m3s-qualified",
+      "f04ca4c9-40b2-431c-a944-863443457ac0-level-i-900-m-qualified",
+      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-max-86400-m3s-qualified",
+      "f04ca4c9-40b2-431c-a944-863443457ac0-flow-m-86400-m3s-qualified"
     ]
   },
   {
@@ -2602,8 +2602,8 @@
     "edge_m": 1081.8,
     "fm_measures": [],
     "hydro_measures": [
-      "98e79ed7-ff97-4fdc-b51e-fede9c58d3bd-gw-dipped-i-mAOD-qualified",
-      "98e79ed7-ff97-4fdc-b51e-fede9c58d3bd-gw-logged-i-subdaily-mAOD-qualified"
+      "98e79ed7-ff97-4fdc-b51e-fede9c58d3bd-gw-logged-i-subdaily-mAOD-qualified",
+      "98e79ed7-ff97-4fdc-b51e-fede9c58d3bd-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2616,8 +2616,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "d3e05235-64a2-4722-87cb-c600d7b745a6-gw-dipped-i-mAOD-qualified",
-      "d3e05235-64a2-4722-87cb-c600d7b745a6-gw-logged-i-subdaily-mAOD-qualified"
+      "d3e05235-64a2-4722-87cb-c600d7b745a6-gw-logged-i-subdaily-mAOD-qualified",
+      "d3e05235-64a2-4722-87cb-c600d7b745a6-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2630,8 +2630,8 @@
     "edge_m": 3262.2,
     "fm_measures": [],
     "hydro_measures": [
-      "d5c23833-2fa2-487c-a7ed-4a13137f5764-gw-logged-i-subdaily-mAOD-qualified",
-      "d5c23833-2fa2-487c-a7ed-4a13137f5764-gw-dipped-i-mAOD-qualified"
+      "d5c23833-2fa2-487c-a7ed-4a13137f5764-gw-dipped-i-mAOD-qualified",
+      "d5c23833-2fa2-487c-a7ed-4a13137f5764-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -2644,8 +2644,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "94aba516-9d33-4429-af8c-d28542708f5a_SU38_72B-gw-dipped-i-mAOD-qualified",
-      "94aba516-9d33-4429-af8c-d28542708f5a_SU38_72B-gw-logged-i-subdaily-mAOD-qualified"
+      "94aba516-9d33-4429-af8c-d28542708f5a_SU38_72B-gw-logged-i-subdaily-mAOD-qualified",
+      "94aba516-9d33-4429-af8c-d28542708f5a_SU38_72B-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2725,8 +2725,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a-gw-dipped-i-mAOD-qualified",
-      "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a-gw-logged-i-subdaily-mAOD-qualified"
+      "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a-gw-logged-i-subdaily-mAOD-qualified",
+      "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2753,8 +2753,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "603ec6e7-83fe-403c-a534-b06118e4ecc5_SU37_62B-gw-logged-i-subdaily-mAOD-qualified",
-      "603ec6e7-83fe-403c-a534-b06118e4ecc5_SU37_62B-gw-dipped-i-mAOD-qualified"
+      "603ec6e7-83fe-403c-a534-b06118e4ecc5_SU37_62B-gw-dipped-i-mAOD-qualified",
+      "603ec6e7-83fe-403c-a534-b06118e4ecc5_SU37_62B-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -2781,8 +2781,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67A-gw-dipped-i-mAOD-qualified",
-      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67A-gw-logged-i-subdaily-mAOD-qualified"
+      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67A-gw-logged-i-subdaily-mAOD-qualified",
+      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67A-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2795,8 +2795,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67B-gw-logged-i-subdaily-mAOD-qualified",
-      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67B-gw-dipped-i-mAOD-qualified"
+      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67B-gw-dipped-i-mAOD-qualified",
+      "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67B-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -2919,8 +2919,8 @@
     "edge_m": 4689.2,
     "fm_measures": [],
     "hydro_measures": [
-      "235ba806-c525-433a-b72c-1945d924b24e-gw-dipped-i-mAOD-qualified",
-      "235ba806-c525-433a-b72c-1945d924b24e-gw-logged-i-subdaily-mAOD-qualified"
+      "235ba806-c525-433a-b72c-1945d924b24e-gw-logged-i-subdaily-mAOD-qualified",
+      "235ba806-c525-433a-b72c-1945d924b24e-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -2935,11 +2935,11 @@
     "hydro_measures": [
       "E01646A-temp-i-subdaily-C",
       "E01646A-ph-i-subdaily",
-      "E01646A-do-i-subdaily-mgL",
+      "E01646A-turb-i-subdaily-ntu",
+      "E01646A-nitrate-i-subdaily-mgL",
       "E01646A-do-i-subdaily-pct",
       "E01646A-amm-i-subdaily-mgL",
-      "E01646A-nitrate-i-subdaily-mgL",
-      "E01646A-turb-i-subdaily-ntu",
+      "E01646A-do-i-subdaily-mgL",
       "E01646A-cond-i-subdaily-uS"
     ]
   },
@@ -2953,13 +2953,13 @@
     "edge_m": 3008.8,
     "fm_measures": [],
     "hydro_measures": [
-      "E02572A-do-i-subdaily-pct",
-      "E02572A-amm-i-subdaily-mgL",
+      "E02572A-temp-i-subdaily-C",
+      "E02572A-ph-i-subdaily",
       "E02572A-turb-i-subdaily-ntu",
       "E02572A-cond-i-subdaily-uS",
-      "E02572A-ph-i-subdaily",
-      "E02572A-do-i-subdaily-mgL",
-      "E02572A-temp-i-subdaily-C"
+      "E02572A-do-i-subdaily-pct",
+      "E02572A-amm-i-subdaily-mgL",
+      "E02572A-do-i-subdaily-mgL"
     ]
   },
   {
@@ -2986,11 +2986,11 @@
     "edge_m": 4190.5,
     "fm_measures": [],
     "hydro_measures": [
+      "d65f7681-89ab-4aff-9c42-59da80eb5120-level-i-900-m-qualified",
       "d65f7681-89ab-4aff-9c42-59da80eb5120-level-min-86400-m-qualified",
+      "d65f7681-89ab-4aff-9c42-59da80eb5120-level-max-86400-m-qualified",
       "d65f7681-89ab-4aff-9c42-59da80eb5120-flow-m-86400-m3s-qualified",
       "d65f7681-89ab-4aff-9c42-59da80eb5120-flow-i-900-m3s-qualified",
-      "d65f7681-89ab-4aff-9c42-59da80eb5120-level-max-86400-m-qualified",
-      "d65f7681-89ab-4aff-9c42-59da80eb5120-level-i-900-m-qualified",
       "d65f7681-89ab-4aff-9c42-59da80eb5120-flow-max-86400-m3s-qualified",
       "d65f7681-89ab-4aff-9c42-59da80eb5120-flow-min-86400-m3s-qualified"
     ]
@@ -3018,8 +3018,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "76ce5f36-7840-488a-a7ee-1cebf5f6f157-gw-logged-i-subdaily-mAOD-qualified",
-      "76ce5f36-7840-488a-a7ee-1cebf5f6f157-gw-dipped-i-mAOD-qualified"
+      "76ce5f36-7840-488a-a7ee-1cebf5f6f157-gw-dipped-i-mAOD-qualified",
+      "76ce5f36-7840-488a-a7ee-1cebf5f6f157-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -3087,8 +3087,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61A-gw-logged-i-subdaily-mAOD-qualified",
-      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61A-gw-dipped-i-mAOD-qualified"
+      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61A-gw-dipped-i-mAOD-qualified",
+      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61A-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -3101,8 +3101,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61B-gw-dipped-i-mAOD-qualified",
-      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61B-gw-logged-i-subdaily-mAOD-qualified"
+      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61B-gw-logged-i-subdaily-mAOD-qualified",
+      "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61B-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -3129,13 +3129,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
+      "54a2c462-fc61-49fb-affb-9d80607588c5-level-min-86400-m-qualified",
+      "54a2c462-fc61-49fb-affb-9d80607588c5-flow-i-900-m3s-qualified",
+      "54a2c462-fc61-49fb-affb-9d80607588c5-level-max-86400-m-qualified",
       "54a2c462-fc61-49fb-affb-9d80607588c5-level-i-900-m-qualified",
       "54a2c462-fc61-49fb-affb-9d80607588c5-flow-m-86400-m3s-qualified",
       "54a2c462-fc61-49fb-affb-9d80607588c5-flow-min-86400-m3s-qualified",
-      "54a2c462-fc61-49fb-affb-9d80607588c5-flow-max-86400-m3s-qualified",
-      "54a2c462-fc61-49fb-affb-9d80607588c5-level-max-86400-m-qualified",
-      "54a2c462-fc61-49fb-affb-9d80607588c5-level-min-86400-m-qualified",
-      "54a2c462-fc61-49fb-affb-9d80607588c5-flow-i-900-m3s-qualified"
+      "54a2c462-fc61-49fb-affb-9d80607588c5-flow-max-86400-m3s-qualified"
     ]
   },
   {
@@ -3386,13 +3386,13 @@
     "edge_m": 490.3,
     "fm_measures": [],
     "hydro_measures": [
+      "f44bf96d-3953-4fec-88bd-30ef4e12e523-level-i-900-m-qualified",
       "f44bf96d-3953-4fec-88bd-30ef4e12e523-flow-min-86400-m3s-qualified",
       "f44bf96d-3953-4fec-88bd-30ef4e12e523-flow-m-86400-m3s-qualified",
-      "f44bf96d-3953-4fec-88bd-30ef4e12e523-level-i-900-m-qualified",
-      "f44bf96d-3953-4fec-88bd-30ef4e12e523-flow-max-86400-m3s-qualified",
-      "f44bf96d-3953-4fec-88bd-30ef4e12e523-flow-i-900-m3s-qualified",
+      "f44bf96d-3953-4fec-88bd-30ef4e12e523-level-min-86400-m-qualified",
       "f44bf96d-3953-4fec-88bd-30ef4e12e523-level-max-86400-m-qualified",
-      "f44bf96d-3953-4fec-88bd-30ef4e12e523-level-min-86400-m-qualified"
+      "f44bf96d-3953-4fec-88bd-30ef4e12e523-flow-i-900-m3s-qualified",
+      "f44bf96d-3953-4fec-88bd-30ef4e12e523-flow-max-86400-m3s-qualified"
     ]
   },
   {
@@ -3422,8 +3422,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "0a37c7cf-0c60-4024-a5ef-b9c6c7c14600-rainfall-t-900-mm-qualified",
-      "0a37c7cf-0c60-4024-a5ef-b9c6c7c14600-rainfall-t-86400-mm-qualified"
+      "0a37c7cf-0c60-4024-a5ef-b9c6c7c14600-rainfall-t-86400-mm-qualified",
+      "0a37c7cf-0c60-4024-a5ef-b9c6c7c14600-rainfall-t-900-mm-qualified"
     ]
   },
   {
@@ -3449,8 +3449,8 @@
     "edge_m": 1286.6,
     "fm_measures": [],
     "hydro_measures": [
-      "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73A-gw-dipped-i-mAOD-qualified",
-      "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73A-gw-logged-i-subdaily-mAOD-qualified"
+      "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73A-gw-logged-i-subdaily-mAOD-qualified",
+      "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73A-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -3621,39 +3621,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
+      "a7709ed1-2912-4369-b70e-b9e78568408e-level-min-86400-m-qualified",
+      "a7709ed1-2912-4369-b70e-b9e78568408e-level-max-86400-m-qualified",
       "a7709ed1-2912-4369-b70e-b9e78568408e-flow-min-86400-m3s-qualified",
       "a7709ed1-2912-4369-b70e-b9e78568408e-flow-i-900-m3s-qualified",
-      "a7709ed1-2912-4369-b70e-b9e78568408e-flow-m-86400-m3s-qualified",
-      "a7709ed1-2912-4369-b70e-b9e78568408e-level-min-86400-m-qualified",
       "a7709ed1-2912-4369-b70e-b9e78568408e-flow-max-86400-m3s-qualified",
       "a7709ed1-2912-4369-b70e-b9e78568408e-level-i-900-m-qualified",
-      "a7709ed1-2912-4369-b70e-b9e78568408e-level-max-86400-m-qualified"
-    ]
-  },
-  {
-    "ref": "a5792aee-e04b-4ebe-9123-285ab444a3c2_SU16_84B",
-    "label": "SHAW HOUSE CK OBH",
-    "river": "",
-    "catchment": "",
-    "lat": 51.381524,
-    "lon": -1.821984,
-    "edge_m": 0.0,
-    "fm_measures": [],
-    "hydro_measures": [
-      "a5792aee-e04b-4ebe-9123-285ab444a3c2_SU16_84B-gw-logged-i-subdaily-mAOD-qualified"
-    ]
-  },
-  {
-    "ref": "f38ea26f-de15-43f9-9224-7dae2088e10d_SU16_84A",
-    "label": "SHAW HOUSE GS OBH",
-    "river": "",
-    "catchment": "",
-    "lat": 51.381794,
-    "lon": -1.82184,
-    "edge_m": 0.0,
-    "fm_measures": [],
-    "hydro_measures": [
-      "f38ea26f-de15-43f9-9224-7dae2088e10d_SU16_84A-gw-logged-i-subdaily-mAOD-qualified"
+      "a7709ed1-2912-4369-b70e-b9e78568408e-flow-m-86400-m3s-qualified"
     ]
   },
   {
@@ -3671,22 +3645,6 @@
     "hydro_measures": []
   },
   {
-    "ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH",
-    "label": "Sheepbridge",
-    "river": "River Loddon",
-    "catchment": "",
-    "lat": 51.381826,
-    "lon": -0.966655,
-    "edge_m": 1240.5,
-    "fm_measures": [],
-    "hydro_measures": [
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-i-900-m3s-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-min-86400-m3s-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-max-86400-m3s-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-m-86400-m3s-qualified"
-    ]
-  },
-  {
     "ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w2TH",
     "label": "Sheepbridge",
     "river": "River Loddon",
@@ -3702,6 +3660,22 @@
     ]
   },
   {
+    "ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH",
+    "label": "Sheepbridge",
+    "river": "River Loddon",
+    "catchment": "",
+    "lat": 51.381826,
+    "lon": -0.966655,
+    "edge_m": 1240.5,
+    "fm_measures": [],
+    "hydro_measures": [
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-min-86400-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-m-86400-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-i-900-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-max-86400-m3s-qualified"
+    ]
+  },
+  {
     "ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH",
     "label": "Sheepbridge Weir",
     "river": "River Loddon",
@@ -3711,9 +3685,9 @@
     "edge_m": 1240.5,
     "fm_measures": [],
     "hydro_measures": [
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-min-86400-m-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-max-86400-m-qualified",
       "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-i-900-m-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-max-86400-m-qualified"
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-min-86400-m-qualified"
     ]
   },
   {
@@ -3726,9 +3700,9 @@
     "edge_m": 1241.5,
     "fm_measures": [],
     "hydro_measures": [
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-max-86400-m3s-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-i-900-m3s-qualified",
       "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-m-86400-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-i-900-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-max-86400-m3s-qualified",
       "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-min-86400-m3s-qualified"
     ]
   },
@@ -3742,10 +3716,10 @@
     "edge_m": 1222.8,
     "fm_measures": [],
     "hydro_measures": [
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-m-86400-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-min-86400-m3s-qualified",
       "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-i-900-m3s-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-max-86400-m3s-qualified",
-      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-min-86400-m3s-qualified"
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-m-86400-m3s-qualified",
+      "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-max-86400-m3s-qualified"
     ]
   },
   {
@@ -3800,13 +3774,13 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E16089A-do-i-subdaily-mgL",
-      "E16089A-cond-i-subdaily-uS",
       "E16089A-do-i-subdaily-pct",
-      "E16089A-ph-i-subdaily",
+      "E16089A-cond-i-subdaily-uS",
+      "E16089A-amm-i-subdaily-mgL",
+      "E16089A-do-i-subdaily-mgL",
       "E16089A-temp-i-subdaily-C",
       "E16089A-cphyll-i-subdaily-ugpL",
-      "E16089A-amm-i-subdaily-mgL",
+      "E16089A-ph-i-subdaily",
       "E16089A-turb-i-subdaily-ntu"
     ]
   },
@@ -3820,14 +3794,14 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "E09066A-cond-i-subdaily-uS",
-      "E09066A-cphyll-i-subdaily-ugpL",
-      "E09066A-do-i-subdaily-pct",
       "E09066A-ph-i-subdaily",
-      "E09066A-amm-i-subdaily-mgL",
       "E09066A-turb-i-subdaily-ntu",
+      "E09066A-temp-i-subdaily-C",
+      "E09066A-cphyll-i-subdaily-ugpL",
+      "E09066A-cond-i-subdaily-uS",
       "E09066A-do-i-subdaily-mgL",
-      "E09066A-temp-i-subdaily-C"
+      "E09066A-amm-i-subdaily-mgL",
+      "E09066A-do-i-subdaily-pct"
     ]
   },
   {
@@ -3911,9 +3885,9 @@
     "edge_m": 2491.9,
     "fm_measures": [],
     "hydro_measures": [
-      "aaa84d37-79a6-4df7-bad5-08852d9f57b3-level-i-900-m-qualified",
+      "aaa84d37-79a6-4df7-bad5-08852d9f57b3-level-min-86400-m-qualified",
       "aaa84d37-79a6-4df7-bad5-08852d9f57b3-level-max-86400-m-qualified",
-      "aaa84d37-79a6-4df7-bad5-08852d9f57b3-level-min-86400-m-qualified"
+      "aaa84d37-79a6-4df7-bad5-08852d9f57b3-level-i-900-m-qualified"
     ]
   },
   {
@@ -3954,8 +3928,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_38A-gw-logged-i-subdaily-mAOD-qualified",
-      "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_38A-gw-dipped-i-mAOD-qualified"
+      "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_38A-gw-dipped-i-mAOD-qualified",
+      "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_38A-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4021,8 +3995,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "d3146eff-f5f7-4bc5-b6d4-488b39e837f4-gw-logged-i-subdaily-mAOD-qualified",
-      "d3146eff-f5f7-4bc5-b6d4-488b39e837f4-gw-dipped-i-mAOD-qualified"
+      "d3146eff-f5f7-4bc5-b6d4-488b39e837f4-gw-dipped-i-mAOD-qualified",
+      "d3146eff-f5f7-4bc5-b6d4-488b39e837f4-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4048,8 +4022,8 @@
     "edge_m": 260.2,
     "fm_measures": [],
     "hydro_measures": [
-      "3b604eeb-b8d4-4ceb-bb09-659806a4085c-gw-logged-i-subdaily-mAOD-qualified",
-      "3b604eeb-b8d4-4ceb-bb09-659806a4085c-gw-dipped-i-mAOD-qualified"
+      "3b604eeb-b8d4-4ceb-bb09-659806a4085c-gw-dipped-i-mAOD-qualified",
+      "3b604eeb-b8d4-4ceb-bb09-659806a4085c-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4076,8 +4050,8 @@
     "edge_m": 1711.0,
     "fm_measures": [],
     "hydro_measures": [
-      "39be536f-3a1e-4e0f-ae87-afb319334700-level-min-86400-m-qualified",
       "39be536f-3a1e-4e0f-ae87-afb319334700-level-i-900-m-qualified",
+      "39be536f-3a1e-4e0f-ae87-afb319334700-level-min-86400-m-qualified",
       "39be536f-3a1e-4e0f-ae87-afb319334700-level-max-86400-m-qualified"
     ]
   },
@@ -4104,8 +4078,8 @@
     "edge_m": 1856.5,
     "fm_measures": [],
     "hydro_measures": [
-      "4b92059c-195c-43bc-b22d-804281059921-gw-dipped-i-mAOD-qualified",
-      "4b92059c-195c-43bc-b22d-804281059921-gw-logged-i-subdaily-mAOD-qualified"
+      "4b92059c-195c-43bc-b22d-804281059921-gw-logged-i-subdaily-mAOD-qualified",
+      "4b92059c-195c-43bc-b22d-804281059921-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4118,9 +4092,9 @@
     "edge_m": 2271.3,
     "fm_measures": [],
     "hydro_measures": [
-      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-max-86400-m-qualified",
       "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-min-86400-m-qualified",
-      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-i-900-m-qualified"
+      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-i-900-m-qualified",
+      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-max-86400-m-qualified"
     ]
   },
   {
@@ -4133,10 +4107,10 @@
     "edge_m": 2271.6,
     "fm_measures": [],
     "hydro_measures": [
-      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-i-900-m3s-qualified",
       "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-min-86400-m3s-qualified",
       "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-max-86400-m3s-qualified",
-      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-m-86400-m3s-qualified"
+      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-m-86400-m3s-qualified",
+      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-i-900-m3s-qualified"
     ]
   },
   {
@@ -4167,8 +4141,8 @@
     "edge_m": 2620.4,
     "fm_measures": [],
     "hydro_measures": [
-      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH-level-i-900-m-qualified",
       "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH-level-min-86400-m-qualified",
+      "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH-level-i-900-m-qualified",
       "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH-level-max-86400-m-qualified"
     ]
   },
@@ -4182,8 +4156,8 @@
     "edge_m": 1002.1,
     "fm_measures": [],
     "hydro_measures": [
-      "722018ba-3640-48ae-bc63-e44aa5b2b99f-gw-dipped-i-mAOD-qualified",
-      "722018ba-3640-48ae-bc63-e44aa5b2b99f-gw-logged-i-subdaily-mAOD-qualified"
+      "722018ba-3640-48ae-bc63-e44aa5b2b99f-gw-logged-i-subdaily-mAOD-qualified",
+      "722018ba-3640-48ae-bc63-e44aa5b2b99f-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4209,9 +4183,9 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
+      "0d1806ff-4d8e-4617-a76d-41b22546401c-level-i-900-m-qualified",
       "0d1806ff-4d8e-4617-a76d-41b22546401c-level-max-86400-m-qualified",
-      "0d1806ff-4d8e-4617-a76d-41b22546401c-level-min-86400-m-qualified",
-      "0d1806ff-4d8e-4617-a76d-41b22546401c-level-i-900-m-qualified"
+      "0d1806ff-4d8e-4617-a76d-41b22546401c-level-min-86400-m-qualified"
     ]
   },
   {
@@ -4252,9 +4226,9 @@
     "edge_m": 2618.5,
     "fm_measures": [],
     "hydro_measures": [
+      "5f011b48-4b3c-47eb-bcd7-e4425cdc3985-level-max-86400-m-qualified",
       "5f011b48-4b3c-47eb-bcd7-e4425cdc3985-level-i-900-m-qualified",
-      "5f011b48-4b3c-47eb-bcd7-e4425cdc3985-level-min-86400-m-qualified",
-      "5f011b48-4b3c-47eb-bcd7-e4425cdc3985-level-max-86400-m-qualified"
+      "5f011b48-4b3c-47eb-bcd7-e4425cdc3985-level-min-86400-m-qualified"
     ]
   },
   {
@@ -4280,8 +4254,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "56eb0d2b-741f-4809-a549-238842eb6dbd-gw-dipped-i-mAOD-qualified",
-      "56eb0d2b-741f-4809-a549-238842eb6dbd-gw-logged-i-subdaily-mAOD-qualified"
+      "56eb0d2b-741f-4809-a549-238842eb6dbd-gw-logged-i-subdaily-mAOD-qualified",
+      "56eb0d2b-741f-4809-a549-238842eb6dbd-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4294,8 +4268,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "e75ef433-d73b-4a10-b501-01d380549c9c_SU38_73B-gw-logged-i-subdaily-mAOD-qualified",
-      "e75ef433-d73b-4a10-b501-01d380549c9c_SU38_73B-gw-dipped-i-mAOD-qualified"
+      "e75ef433-d73b-4a10-b501-01d380549c9c_SU38_73B-gw-dipped-i-mAOD-qualified",
+      "e75ef433-d73b-4a10-b501-01d380549c9c_SU38_73B-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4308,8 +4282,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "e75ef433-d73b-4a10-b501-01d380549c9c-gw-dipped-i-mAOD-qualified",
-      "e75ef433-d73b-4a10-b501-01d380549c9c-gw-logged-i-subdaily-mAOD-qualified"
+      "e75ef433-d73b-4a10-b501-01d380549c9c-gw-logged-i-subdaily-mAOD-qualified",
+      "e75ef433-d73b-4a10-b501-01d380549c9c-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4375,9 +4349,9 @@
     "edge_m": 3383.6,
     "fm_measures": [],
     "hydro_measures": [
-      "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-max-86400-m-qualified",
+      "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-i-900-m-qualified",
       "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-min-86400-m-qualified",
-      "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-i-900-m-qualified"
+      "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-max-86400-m-qualified"
     ]
   },
   {
@@ -4390,8 +4364,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75B-gw-dipped-i-mAOD-qualified",
-      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75B-gw-logged-i-subdaily-mAOD-qualified"
+      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75B-gw-logged-i-subdaily-mAOD-qualified",
+      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75B-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4404,8 +4378,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75A-gw-logged-i-subdaily-mAOD-qualified",
-      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75A-gw-dipped-i-mAOD-qualified"
+      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75A-gw-dipped-i-mAOD-qualified",
+      "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75A-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4459,9 +4433,9 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "274563e1-9a34-42b0-8722-4518c40dee10-flow-max-86400-m3s-qualified",
-      "274563e1-9a34-42b0-8722-4518c40dee10-flow-i-900-m3s-qualified",
       "274563e1-9a34-42b0-8722-4518c40dee10-flow-min-86400-m3s-qualified",
+      "274563e1-9a34-42b0-8722-4518c40dee10-flow-i-900-m3s-qualified",
+      "274563e1-9a34-42b0-8722-4518c40dee10-flow-max-86400-m3s-qualified",
       "274563e1-9a34-42b0-8722-4518c40dee10-flow-m-86400-m3s-qualified"
     ]
   },
@@ -4531,8 +4505,8 @@
     "edge_m": 4407.8,
     "fm_measures": [],
     "hydro_measures": [
-      "e430c8ab-1bee-42d6-92b6-906681c00d76-level-max-86400-m-qualified",
       "e430c8ab-1bee-42d6-92b6-906681c00d76-level-min-86400-m-qualified",
+      "e430c8ab-1bee-42d6-92b6-906681c00d76-level-max-86400-m-qualified",
       "e430c8ab-1bee-42d6-92b6-906681c00d76-level-i-900-m-qualified"
     ]
   },
@@ -4640,8 +4614,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "66862060-81b4-43ec-a3ad-b3983a652112-gw-logged-i-subdaily-mAOD-qualified",
-      "66862060-81b4-43ec-a3ad-b3983a652112-gw-dipped-i-mAOD-qualified"
+      "66862060-81b4-43ec-a3ad-b3983a652112-gw-dipped-i-mAOD-qualified",
+      "66862060-81b4-43ec-a3ad-b3983a652112-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4668,8 +4642,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "56cff09e-0435-4347-b8d2-5dfaa8ccb861-gw-dipped-i-mAOD-qualified",
-      "56cff09e-0435-4347-b8d2-5dfaa8ccb861-gw-logged-i-subdaily-mAOD-qualified"
+      "56cff09e-0435-4347-b8d2-5dfaa8ccb861-gw-logged-i-subdaily-mAOD-qualified",
+      "56cff09e-0435-4347-b8d2-5dfaa8ccb861-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4682,8 +4656,8 @@
     "edge_m": 4253.7,
     "fm_measures": [],
     "hydro_measures": [
-      "622e4238-a419-11ea-bb37-0242ac130002-gw-logged-i-subdaily-mAOD-qualified",
-      "622e4238-a419-11ea-bb37-0242ac130002-gw-dipped-i-mAOD-qualified"
+      "622e4238-a419-11ea-bb37-0242ac130002-gw-dipped-i-mAOD-qualified",
+      "622e4238-a419-11ea-bb37-0242ac130002-gw-logged-i-subdaily-mAOD-qualified"
     ]
   },
   {
@@ -4723,8 +4697,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "2a660ce4-5609-4e6f-bdad-b1899ef9413a-gw-dipped-i-mAOD-qualified",
-      "2a660ce4-5609-4e6f-bdad-b1899ef9413a-gw-logged-i-subdaily-mAOD-qualified"
+      "2a660ce4-5609-4e6f-bdad-b1899ef9413a-gw-logged-i-subdaily-mAOD-qualified",
+      "2a660ce4-5609-4e6f-bdad-b1899ef9413a-gw-dipped-i-mAOD-qualified"
     ]
   },
   {
@@ -4737,8 +4711,8 @@
     "edge_m": 0.0,
     "fm_measures": [],
     "hydro_measures": [
-      "127f1d91-079f-4b7a-9999-3b6e46d404b6-gw-dipped-i-mAOD-qualified",
-      "127f1d91-079f-4b7a-9999-3b6e46d404b6-gw-logged-i-subdaily-mAOD-qualified"
+      "127f1d91-079f-4b7a-9999-3b6e46d404b6-gw-logged-i-subdaily-mAOD-qualified",
+      "127f1d91-079f-4b7a-9999-3b6e46d404b6-gw-dipped-i-mAOD-qualified"
     ]
   },
   {

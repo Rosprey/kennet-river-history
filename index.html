@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kennet and Pang hydro dashboard</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#0a1114;--card:#111b20;--card2:#16232a;--line:#22333b;--ink:#e3edf0;--mut:#8aa1a9;--acc:#3fc1c9;--warn:#f2b84b;--bad:#ff6b5e;--good:#4ad295;--rain:#5aa2ff;--pang:#c79bff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 500px at 70% -10%,#13262d 0,var(--bg) 60%);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:18px 22px 6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end}
+h1{margin:0;font-size:1.5rem;letter-spacing:.2px}h2{margin:0 0 8px;font-size:1rem}
+.sub{color:var(--mut);font-size:.8rem}
+main{padding:8px 22px 28px;display:grid;gap:14px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.kpi .n{font-size:2.3rem;font-weight:700;line-height:1.05}.kpi .l{font-weight:600}
+.top{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px}
+@media(max-width:1000px){.top{grid-template-columns:1fr}}
+#map{height:560px;border-radius:10px;background:#0d1519}
+.tools{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.side{max-height:640px;overflow:auto}
+input,select,button{font:inherit;color:var(--ink);background:#0d1519;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+input[type=search]{width:min(440px,100%)}
+button{cursor:pointer}button:hover{border-color:var(--acc)}button.on,button.go{background:var(--acc);color:#05181b;border-color:var(--acc);font-weight:600}
+.pill{display:inline-block;padding:1px 9px;border-radius:99px;font-size:.72rem;font-weight:700;color:#06161a;background:var(--mut)}
+.s1{background:var(--bad)}.s2{background:#ff9a5e}.s3{background:var(--warn)}
+.tag{font-size:.68rem;border:1px solid var(--line);color:var(--mut);border-radius:5px;padding:0 5px}.tag.in{border-color:var(--acc);color:var(--acc)}
+details.fl{border-top:1px solid var(--line);padding:7px 0}summary{cursor:pointer}
+.pin{transform:translate(-50%,-50%);background:#0c171bcc;border:1px solid var(--acc);border-radius:8px;padding:1px 6px;font-size:11px;line-height:1.25;white-space:nowrap;color:var(--ink);text-align:center;backdrop-filter:blur(2px)}
+.pin b{font-weight:700;color:var(--acc)}.pin span{color:var(--mut);margin:0 3px 0 1px}.pin .f{color:var(--rain)}
+.pin.off{border-color:#55656b;opacity:.7}.pin.off b{color:var(--mut)}
+.dot{transform:translate(-50%,-50%);width:10px;height:10px;border:2px solid var(--acc);background:#0c171b}
+.dot.gw{border-radius:2px;border-color:#9ad07a}.dot.rain{transform:translate(-50%,-50%) rotate(45deg);border-color:var(--rain)}
+.dot.off{border-color:#55656b;opacity:.65}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#111b20;color:var(--ink);border:1px solid var(--line)}
+.leaflet-container a{color:var(--acc)}
+#res{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;max-height:130px;overflow:auto}
+#tabs,.bar{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;align-items:center}
+#cw{position:relative}canvas{display:block;width:100%;cursor:crosshair}
+#tip{position:absolute;pointer-events:none;background:#0d1519;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:.8rem;display:none;white-space:nowrap}
+#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:10px}.s b{display:block;font-size:1.1rem}
+.err{color:var(--bad)}footer{padding:0 22px 26px;color:var(--mut);font-size:.76rem}
+.bd{display:grid;grid-template-columns:1fr auto auto;gap:4px 12px;font-size:.85rem}.bd i{font-style:normal;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div><h1>Kennet and Pang hydro dashboard</h1><div class="sub" id="meta">Loading…</div></div><div class="sub" id="live"></div></header>
+<main>
+<section class="card" id="setup" hidden><b>Connect to your data</b>
+  <p class="sub">Enter your GitHub repository (for example <code>yourname/kennet-river-history</code>). It must be public.</p>
+  <input id="repo" placeholder="owner/repository"> <input id="branch" value="main" style="width:6em"> <button class="go" id="save">Save and load</button><p class="err" id="serr"></p></section>
+<section class="kpis" id="kpis"></section>
+<section class="top">
+  <div class="card"><div class="tools">
+    <label><input type="checkbox" id="l_river" checked> River gauges</label><label><input type="checkbox" id="l_rain" checked> Rainfall</label>
+    <label><input type="checkbox" id="l_gw" checked> Groundwater</label><label><input type="checkbox" id="l_off" checked> Inactive</label><label><input type="checkbox" id="l_fa" checked> Flood areas</label>
+    <span class="sub" id="mapnote"></span></div><div id="map"></div></div>
+  <div class="card side"><h2>Flood warnings and alerts</h2><div id="floods" class="sub">Loading…</div><h2 style="margin-top:16px">Gauges</h2><div id="breakdown" class="bd"></div></div>
+</section>
+<section class="card" id="hydro">
+  <h2>Historic hydrograph</h2>
+  <input type="search" id="q" placeholder="Search a gauge, river or sub-catchment" autocomplete="off"> <label class="sub"><input type="checkbox" id="pangonly"> Pang only</label>
+  <div id="res"></div>
+  <div id="view" hidden>
+    <h2 id="st" style="margin-top:14px"></h2><div class="sub" id="stsub"></div><div id="tabs"></div>
+    <div class="bar"><span class="sub">Range</span><span id="presets"></span><select id="rn" title="Overlay rainfall"></select>
+      <button id="reset">Reset zoom</button><button id="csv">Download CSV</button><span class="sub">Drag or scroll to zoom, double-click to reset</span></div>
+    <div id="cw"><canvas id="cv"></canvas><div id="tip"></div></div><div class="sub" id="msg"></div><div id="stats"></div>
+  </div>
+</section>
+</main>
+<footer>Stored history: Environment Agency Hydrology service (validated readings), logged daily to this repository. Live values, flood warnings and typical ranges: Environment Agency real-time flood monitoring API. Contains Environment Agency data &copy; Environment Agency and database right, under the Open Government Licence. Map: Leaflet, tiles &copy; Esri and contributors. Not for safety-critical use and not a substitute for official flood warnings. Active means a reading within the past 30 days.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $=id=>document.getElementById(id),D=864e5,FM='https://environment.data.gov.uk/flood-monitoring';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=m=>m.replace(/[^A-Za-z0-9._-]/g,'_');
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const REPO=ls.get('rh_repo')||'',BR=ls.get('rh_branch')||'main',WEB=/^https?:/.test(location.protocol);
+const base=()=>WEB&&!REPO?'':`https://raw.githubusercontent.com/${REPO}/${BR}/`;
+async function txt(p){const r=await fetch(base()+p);if(!r.ok)throw new Error(r.status+' for '+p);return r.text()}
+async function jget(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
+const tail=u=>String(u||'').split('/').pop(),num=v=>{v=Array.isArray(v)?v[0]:v;const n=parseFloat(v);return isFinite(n)?n:null};
+const ago=ms=>{const h=ms/36e5;return h<1?Math.max(1,Math.round(h*60))+' min ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' d ago'};
+const fdt=t=>new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const fv=v=>v==null?'–':String(+v.toFixed(Math.abs(v)<10?3:2));
+let ST=[],MONTHS=[],BND=null,RD={},FL=[],map,layers={},cur=null,C=null,RN=null,SC=null,view=[0,1],hover=null,drag=null,token=0;
+
+/* ---------- geometry ---------- */
+const ringHas=(r,lat,lon)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const[yi,xi]=r[i],[yj,xj]=r[j];if((yi>lat)!==(yj>lat)&&lon<(xj-xi)*(lat-yi)/(yj-yi)+xi)c=!c}return c};
+const inCat=(lat,lon)=>BND.catchments.some(c=>c.p.reduce((a,r)=>a!==ringHas(r,lat,lon),false));
+function floodRings(gj){const o=[];(gj.features||[gj]).forEach(f=>{const g=f.geometry||f;if(g.type==='Polygon')o.push(g.coordinates[0]);else if(g.type==='MultiPolygon')g.coordinates.forEach(p=>o.push(p[0]))});return o.map(r=>r.map(p=>[p[1],p[0]]))}
+function touches(rs){let a=[Infinity,Infinity,-Infinity,-Infinity];rs.forEach(r=>r.forEach(([y,x])=>{a=[Math.min(a[0],y),Math.min(a[1],x),Math.max(a[2],y),Math.max(a[3],x)]}));
+  if(a[2]<51.28||a[0]>51.58||a[3]<-2.0||a[1]>-0.92)return false;
+  for(const r of rs){const k=Math.max(1,Math.floor(r.length/200));for(let i=0;i<r.length;i+=k)if(inCat(r[i][0],r[i][1]))return true}
+  for(const c of BND.catchments){const r=c.p[0],k=Math.max(1,Math.floor(r.length/60));for(let i=0;i<r.length;i+=k)if(rs.some(f=>ringHas(f,r[i][0],r[i][1])))return true}
+  return false}
+
+/* ---------- start-up ---------- */
+async function init(){
+  if(!WEB&&!REPO){setup('Enter your repository below to load your data.');return}
+  try{const[a,b,c]=await Promise.all([txt('data/stations.json'),txt('data/series/index.json'),txt('boundaries.json')]);
+    ST=JSON.parse(a).stations;MONTHS=JSON.parse(b).months||[];BND=JSON.parse(c);$('setup').hidden=true}
+  catch(e){setup('Could not load the data ('+e.message+'). Check the repository name, that it is public, and that the daily job has run.');return}
+  txt('data/manifest.json').then(t=>{const m=JSON.parse(t).measures;for(const k in m)if(m[k].last)MANIFEST_LAST[k]=m[k].last}).catch(()=>{});prep();initMap();render();search();loadLive().then(loadFloods);setInterval(()=>{loadLive().then(loadFloods)},9e5);fromHash()}
+function setup(m){$('setup').hidden=false;$('serr').textContent=m;$('meta').textContent='Not connected';$('repo').value=REPO;$('branch').value=BR}
+$('save').onclick=()=>{ls.set('rh_repo',$('repo').value.trim());ls.set('rh_branch',$('branch').value.trim()||'main');location.reload()};
+function prep(){ST.forEach(s=>{const k=new Set(s.measures.map(m=>m.kind)),fm=s.fm_measures||[];
+  s.fmLevel=fm.find(m=>/-level-stage-/.test(m))||fm.find(m=>m.includes('-level-')&&!/groundwater|tidal|downstage/.test(m));
+  s.fmFlow=fm.find(m=>m.includes('-flow-'));s.fmRain=fm.find(m=>m.includes('-rainfall-'));
+  s.type=(k.has('level')||k.has('flow')||s.fmLevel||s.fmFlow)?'river':(k.has('rain')||s.fmRain)?'rain':(k.has('gw')||fm.length)?'gw':null});
+  ST=ST.filter(s=>s.type)}
+function status(){const t=Date.now();ST.forEach(s=>{const lv=[s.fmLevel,s.fmFlow,s.fmRain].map(m=>RD[m]).filter(Boolean).map(x=>Date.parse(x.dt));
+  s.lastMs=Math.max(s.last?Date.parse(s.last):0,...lv);s.active=s.lastMs>0&&t-s.lastMs<=30*D})}
+
+/* ---------- map ---------- */
+function initMap(){if(typeof L==='undefined'){$('map').innerHTML='<p class="sub" style="padding:14px">The map library could not load. Everything else still works.</p>';return}
+  map=L.map('map').setView([51.43,-1.4],10);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:16,maxZoom:18,attribution:'Tiles &copy; Esri'}).addTo(map);
+  map.fitBounds(L.latLngBounds(BND.catchments.flatMap(c=>c.p[0])),{padding:[12,12]});
+  BND.catchments.forEach(c=>L.polygon(c.p,{color:c.g==='pang'?'#c79bff':'#5f7b84',weight:1,dashArray:'4 4',fillOpacity:c.g==='pang'?.08:.03}).bindTooltip(c.n+(c.g==='pang'?' (Pang)':'')).addTo(map));
+  L.polyline(BND.rivers,{color:'#3a78a8',weight:1.4,opacity:.8,interactive:false}).addTo(map);
+  ['river','rain','gw','fa'].forEach(k=>layers[k]=L.layerGroup().addTo(map));
+  ['river','rain','gw','off','fa'].forEach(k=>$('l_'+k).onchange=drawMarkers);
+  $('map').addEventListener('click',e=>{const b=e.target.closest('button[data-open]');if(b)openStn(b.dataset.open)})}
+function pinIcon(s){const off=s.active?'':' off';
+  if(s.type==='river'){const lv=RD[s.fmLevel],fl=RD[s.fmFlow];return L.divIcon({className:'',iconSize:null,html:`<div class="pin${off}"><b>${lv?fv(+lv.v):'–'}</b><span>m</span>${fl?`<b class="f">${fv(+fl.v)}</b><span>m³/s</span>`:''}</div>`})}
+  return L.divIcon({className:'',iconSize:[0,0],html:`<div class="dot ${s.type}${off}"></div>`})}
+function popup(s){const g=(m,u,l)=>{const x=RD[m];return x?`<div>${l}: <b>${fv(+x.v)}</b> ${u} <span class="sub">${ago(Date.now()-Date.parse(x.dt))}</span></div>`:''};
+  const kind={river:'River gauge',rain:'Rain gauge',gw:'Groundwater'}[s.type];
+  return `<b>${esc(s.label)}</b><div class="sub">${kind} · ${esc(s.sub||'')}${s.river?' · '+esc(s.river):''}</div>`+g(s.fmLevel,'m','Level')+g(s.fmFlow,'m³/s','Flow')+g(s.fmRain,'mm','Rain (15 min)')+
+   `<div class="sub" id="pp_${esc(s.key)}">${s.last?'Stored record to '+fdt(Date.parse(s.last)):'No stored record'}${s.active?'':' · <b>inactive</b>'}</div><button class="go" data-open="${esc(s.key)}" style="margin-top:6px">Open hydrograph</button>`}
+async function latestStored(s){const el=()=>document.getElementById('pp_'+s.key);if(!s.last)return;
+  const want=s.type==='river'?[['level',s.fmLevel,'Level','m'],['flow',s.fmFlow,'Flow','m³/s']]:[[s.type==='rain'?'rain':'gw',s.type==='rain'?s.fmRain:null,s.type==='rain'?'Rain (15 min)':'Groundwater level','']];
+  for(const [kind,fm,label,unit] of want){if(fm&&RD[fm])continue;const m=s.measures.find(x=>x.kind===kind&&!x.id.includes('gw-dipped'))||s.measures.find(x=>x.kind===kind);if(!m)continue;
+    const mi=info(m),me=MANIFEST_LAST[m.id]||s.last;
+    try{const t=await txt(`data/series/${safe(m.id)}/${me.slice(0,7)}.csv`),l=t.trim().split('\n').pop().split(','),e=el();
+      if(e&&l.length>1)e.insertAdjacentHTML('beforebegin',`<div>${label}: <b>${fv(parseFloat(l[1]))}</b> ${unit||esc(mi.unit)} <span class="sub">stored, ${ago(Date.now()-Date.parse(l[0]))}</span></div>`)}catch(e){}}}
+const MANIFEST_LAST={};
+function drawMarkers(){if(!map)return;['river','rain','gw'].forEach(k=>layers[k].clearLayers());
+  ST.forEach(s=>{if(!$('l_'+s.type).checked||(!s.active&&!$('l_off').checked))return;
+    L.marker([s.lat,s.lon],{icon:pinIcon(s),keyboard:false,zIndexOffset:s.type==='river'?500:0}).bindPopup(()=>popup(s),{maxWidth:280}).on('popupopen',()=>latestStored(s)).addTo(layers[s.type])});
+  if(map.hasLayer(layers.fa)!==$('l_fa').checked)$('l_fa').checked?layers.fa.addTo(map):map.removeLayer(layers.fa)}
+
+/* ---------- KPIs, live data, floods ---------- */
+function render(){status();drawMarkers();kpis()}
+function kpis(){const a=ST.filter(s=>s.active),i=ST.filter(s=>!s.active),cnt=(x,t)=>x.filter(s=>s.type===t).length;
+  const sev=(n)=>FL.filter(f=>f.sev===n&&f.in).length,near=FL.filter(f=>!f.in&&f.sev<=3).length,ld=FL.length||window.__floodsOk;
+  const c=(n,l,s,col)=>`<div class="card kpi"><div class="n" style="color:${col||'var(--ink)'}">${n}</div><div class="l">${l}</div><div class="sub">${s}</div></div>`;
+  $('kpis').innerHTML=c(a.length,'Active gauges',`river ${cnt(a,'river')} · groundwater ${cnt(a,'gw')} · rainfall ${cnt(a,'rain')}`,'var(--good)')+
+   c(i.length,'Inactive gauges',`no reading in 30 days · river ${cnt(i,'river')} · groundwater ${cnt(i,'gw')} · rainfall ${cnt(i,'rain')}`,i.length?'var(--warn)':'')+
+   c(window.__floodsOk?sev(1)+sev(2):'–','Flood warnings',window.__floodsOk?`in the Kennet or Pang catchment${near?' · '+near+' more within 45 km':''}`:'checking…',window.__floodsOk&&sev(1)+sev(2)?'var(--bad)':'')+
+   c(window.__floodsOk?sev(3):'–','Flood alerts',window.__floodsOk?'in the Kennet or Pang catchment':'checking…',window.__floodsOk&&sev(3)?'var(--warn)':'');
+  const rows=[['River level/flow','river'],['Groundwater','gw'],['Rainfall','rain']].map(([l,t])=>`<span>${l}</span><i>${cnt(a,t)} active</i><i>${cnt(i,t)} inactive</i>`).join('');
+  const k=ST.filter(s=>s.area==='kennet').length,p=ST.filter(s=>s.area==='pang').length;
+  $('breakdown').innerHTML=rows+`<span>Kennet</span><i>${k} gauges</i><i></i><span>Pang and Sulham Brook</span><i>${p} gauges</i><i></i>`;
+  $('meta').textContent=`${ST.length} gauges · stored readings to ${MONTHS.length?MONTHS[MONTHS.length-1]:'–'} · ${a.length} active, ${i.length} inactive`}
+async function loadLive(){
+  try{const j=await jget(FM+'/data/readings?latest');RD={};(j.items||[]).forEach(x=>{const m=tail(Array.isArray(x.measure)?x.measure[0]:x.measure),t=x.dateTime;if(!RD[m]||t>RD[m].dt)RD[m]={v:Array.isArray(x.value)?x.value[0]:x.value,dt:t}});
+    $('live').textContent='Live values updated '+new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}
+  catch(e){$('live').textContent='Live values unavailable: showing stored data only'}
+  render()}
+async function loadFloods(){
+  try{const j=await jget(FM+'/id/floods?lat=51.43&long=-1.4&dist=45');
+    const items=(j.items||[]).filter(f=>f.severityLevel<=3);
+    FL=await Promise.all(items.map(async f=>{const u=(f.floodArea&&f.floodArea.polygon)||(f.floodAreaID?`${FM}/id/floodAreas/${f.floodAreaID}/polygon`:null);let gj=null,inside=false;
+      if(u){try{gj=await jget(u.replace(/^http:/,'https:'));inside=touches(floodRings(gj))}catch(e){}}
+      return{sev:f.severityLevel,name:f.severity,desc:f.description,area:f.floodArea&&f.floodArea.riverOrSea||'',county:f.floodArea&&f.floodArea.county||'',msg:f.message||'',t:f.timeRaised,gj,in:inside}}));
+    window.__floodsOk=true;FL.sort((a,b)=>b.in-a.in||a.sev-b.sev);
+    $('floods').innerHTML=FL.length?FL.map(f=>`<details class="fl"><summary><span class="pill s${f.sev}">${esc(f.name)}</span> ${f.in?'<span class="tag in">in catchment</span>':'<span class="tag">nearby</span>'} ${esc(f.desc)}</summary><div class="sub">${esc(f.area)}${f.county?' · '+esc(f.county):''} · raised ${fdt(Date.parse(f.t))}</div><p class="sub">${esc(f.msg)}</p></details>`).join(''):'<p>No flood warnings or alerts currently in force within 45 km.</p>';
+    if(map){layers.fa.clearLayers();FL.forEach(f=>{if(f.gj)L.geoJSON(f.gj,{style:{color:f.sev===3?'#f2b84b':'#ff6b5e',weight:1.5,fillOpacity:.2},interactive:false}).addTo(layers.fa)})}
+  }catch(e){$('floods').textContent='Could not load flood warnings.'}
+  kpis()}
+
+/* ---------- hydrograph ---------- */
+function info(m){const p=m.id.split('-'),u=p[p.length-2],dip=m.id.includes('gw-dipped');
+  return{id:m.id,kind:m.kind,dip,unit:{m:'m',m3s:'m³/s',mm:'mm',mAOD:'mAOD'}[u]||u,name:m.kind==='level'?'River level':m.kind==='flow'?'Flow':m.kind==='rain'?'Rainfall':dip?'Groundwater (manual dips)':'Groundwater (logger)'}}
+const km=(a,b,c,d)=>{const t=x=>x*Math.PI/180,h=Math.sin(t(c-a)/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(t(d-b)/2)**2;return 12742*Math.asin(Math.sqrt(h))};
+function search(){const q=$('q').value.trim().toLowerCase(),po=$('pangonly').checked;
+  const r=ST.filter(s=>s.measures.length&&(!po||s.area==='pang')&&(!q||[s.label,s.river,s.sub,s.key].join(' ').toLowerCase().includes(q))).sort((a,b)=>a.label.localeCompare(b.label)).slice(0,60);
+  $('res').innerHTML=r.length?r.map(s=>`<button data-k="${esc(s.key)}"><b>${esc(s.label)}</b> <span class="sub">${{river:'river',rain:'rain',gw:'groundwater'}[s.type]} · ${esc(s.sub||'')}</span></button>`).join(''):'<span class="sub">No gauges match.</span>'}
+$('q').oninput=search;$('pangonly').onchange=search;$('res').onclick=e=>{const b=e.target.closest('button');if(b)openStn(b.dataset.k)};
+function openStn(key){const s=ST.find(x=>x.key===key);if(!s||!s.measures.length)return;cur={s};history.replaceState(null,'','#'+encodeURIComponent(key));
+  $('view').hidden=false;$('st').textContent=s.label;
+  $('stsub').textContent=[s.sub,s.river,s.area==='pang'?'Pang catchment':'Kennet catchment',s.last?'stored record to '+fdt(Date.parse(s.last)):'',s.active?'active':'inactive'].filter(Boolean).join(' · ');
+  const ms=s.measures.map(info);$('tabs').innerHTML=ms.map(m=>`<button data-m="${esc(m.id)}">${esc(m.name)} <span class="sub">${esc(m.unit)}</span></button>`).join('');
+  const rg=ST.filter(x=>x!==s&&x.measures.some(m=>m.kind==='rain')).map(x=>({m:x.measures.find(m=>m.kind==='rain').id,x,d:km(s.lat,s.lon,x.lat,x.lon)})).sort((a,b)=>a.d-b.d).slice(0,5);
+  $('rn').innerHTML='<option value="">No rainfall overlay</option>'+rg.map(o=>`<option value="${esc(o.m)}">Rain: ${esc(o.x.label)} (${o.d.toFixed(1)} km)</option>`).join('');
+  SC=null;if(s.fm_ref)jget(FM+'/id/stations/'+encodeURIComponent(s.fm_ref)+'?_view=full').then(j=>{const it=Array.isArray(j.items)?j.items[0]:j.items;if(cur.s===s&&it){cur.it=it;scale();draw()}}).catch(()=>{});
+  load((ms.find(m=>m.kind==='level')||ms[0]).id);document.getElementById('hydro').scrollIntoView({behavior:'smooth',block:'start'})}
+function scale(){SC=null;const o=cur.it&&cur.m&&cur.m.kind==='level'?cur.it.stageScale:null;if(!o||typeof o!=='object')return;
+  const lo=parseFloat(o.typicalRangeLow),hi=parseFloat(o.typicalRangeHigh),r=o.highestRecent,rv=parseFloat(r&&typeof r==='object'?r.value:r);if(isFinite(lo)&&isFinite(hi))SC={lo,hi,rec:isFinite(rv)?rv:null}}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)load(b.dataset.m)};$('rn').onchange=()=>load(cur.m.id);
+function parse(rs){const T=[],V=[];rs.forEach(x=>{if(x.status!=='fulfilled')return;const L=x.value.split('\n');for(let i=1;i<L.length;i++){const c=L[i].indexOf(',');if(c<0)continue;const t=Date.parse(L[i].slice(0,c)),v=parseFloat(L[i].slice(c+1));if(t===t&&v===v){T.push(t);V.push(v)}}});
+  const d=[];for(let i=1;i<Math.min(T.length,2000);i++)d.push(T[i]-T[i-1]);d.sort((a,b)=>a-b);return{T:Float64Array.from(T),V:Float64Array.from(V),step:d.length?Math.max(d[d.length>>1],6e4):9e5}}
+const series=id=>Promise.allSettled(MONTHS.map(m=>txt(`data/series/${safe(id)}/${m}.csv`))).then(parse);
+async function liveRows(m){const fm={level:cur.s.fmLevel,flow:cur.s.fmFlow,rain:cur.s.fmRain}[m.kind];if(!fm)return null;
+  try{const j=await jget(`${FM}/id/measures/${fm}/readings?_sorted&since=${new Date(Date.now()-28*D).toISOString().replace(/\.\d+Z$/,'Z')}&_limit=10000`);
+    const a=(j.items||[]).map(x=>[Date.parse(x.dateTime),num(x.value)]).filter(x=>x[0]===x[0]&&x[1]!=null).sort((p,q)=>p[0]-q[0]);return a.length?a:null}catch(e){return null}}
+function join(t,live,m){const n=t.T.length;if(!live||!n)return{note:''};const last=t.T[n-1],idx=new Map();for(let i=Math.max(0,n-4000);i<n;i++)idx.set(t.T[i],t.V[i]);
+  const dif=live.filter(x=>idx.has(x[0])).map(x=>Math.abs(x[1]-idx.get(x[0]))).sort((a,b)=>a-b),rg=Math.max(...t.V.slice(-4000))-Math.min(...t.V.slice(-4000));
+  if(dif.length>=20&&dif[dif.length>>1]>Math.max(.05,.05*rg))return{note:'Live readings use a different datum or scale to the stored record, so they are not joined.'};
+  const add=live.filter(x=>x[0]>last);if(!add.length)return{note:''};
+  const T=new Float64Array(n+add.length),V=new Float64Array(n+add.length);T.set(t.T);V.set(t.V);add.forEach((x,i)=>{T[n+i]=x[0];V[n+i]=x[1]});
+  t.T=T;t.V=V;t.liveFrom=n;return{note:`Amber: live readings from the real-time service for the last ${Math.max(1,Math.round((add[add.length-1][0]-last)/D))} day(s), added to the stored record.`}}
+async function load(id){const my=++token,s=cur.s;cur.m=info(s.measures.find(x=>x.id===id));scale();
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===id));$('msg').textContent='Loading…';C=null;RN=null;hover=null;draw();stats();
+  const m=cur.m,[t,r,lv]=await Promise.all([series(id),$('rn').value&&m.kind!=='rain'?series($('rn').value):null,liveRows(m)]);if(my!==token)return;
+  if(!t.T.length){$('msg').textContent='No stored readings for this measure yet.';return}
+  t.liveFrom=t.T.length;const j=m.dip?{note:''}:join(t,lv,m);C=t;RN=r&&r.T.length?r:null;$('msg').textContent=j.note;presets();setView(0)}
+function presets(){$('presets').innerHTML=[[7,'7 d'],[30,'30 d'],[90,'90 d'],[365,'1 y'],[0,'All']].map(([d,l])=>`<button data-d="${d}">${l}</button>`).join('')}
+$('presets').onclick=e=>{const b=e.target.closest('button');if(b&&C)setView(+b.dataset.d)};$('reset').onclick=()=>{if(C)setView(0)};
+function setView(d){const e=C.T[C.T.length-1];view=[d?Math.max(C.T[0],e-d*D):C.T[0],e];if(view[1]<=view[0])view=[view[0]-36e5,view[1]];draw();stats()}
+const G={ML:58,MR:12,MT:10,MB:26},cv=$('cv'),ctx=cv.getContext('2d'),lb=(T,x)=>{let a=0,b=T.length;while(a<b){const m=(a+b)>>1;if(T[m]<x)a=m+1;else b=m}return a},tOf=x=>view[0]+(x-G.ML)/(cv.clientWidth-G.ML-G.MR)*(view[1]-view[0]);
+function ticks(lo,hi,n){const raw=(hi-lo)/n,p=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/p,st=(f<1.5?1:f<3?2:f<7?5:10)*p,o=[];for(let v=Math.ceil(lo/st)*st;v<=hi+1e-9;v+=st)o.push(+v.toFixed(10));return o}
+function xticks(a,b){const H=36e5,span=b-a,o=[];if(span>120*D){const k=Math.ceil(span/D/30/9),d=new Date(a);d.setDate(1);d.setHours(0,0,0,0);while(d.getTime()<a)d.setMonth(d.getMonth()+1);for(;d.getTime()<=b;d.setMonth(d.getMonth()+k))o.push([d.getTime(),d.toLocaleDateString('en-GB',{month:'short',year:'2-digit'})]);return o}
+  const st=[H,3*H,6*H,12*H,D,2*D,7*D,14*D,30*D].find(s=>span/s<=9)||30*D,off=new Date(a).getTimezoneOffset()*6e4;for(let t=Math.ceil((a-off)/st)*st+off;t<=b;t+=st){const d=new Date(t);o.push([t,span<=3*D?d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}):d.toLocaleDateString('en-GB',{day:'numeric',month:'short'})])}return o}
+function bins(S,x0,x1){const st=(x1-x0)>14*D?D:36e5,m=new Map();for(let i=lb(S.T,x0),e=lb(S.T,x1+1);i<e;i++){const k=Math.floor(S.T[i]/st)*st;m.set(k,(m.get(k)||0)+S.V[i])}return{st,b:[...m]}}
+function draw(){const w=$('cw').clientWidth,h=Math.max(320,Math.min(520,innerHeight*.55)),d=devicePixelRatio||1;cv.width=w*d;cv.height=h*d;cv.style.height=h+'px';ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);
+  if(!C||!cur||!cur.m)return;const cs=getComputedStyle(document.documentElement),col=n=>cs.getPropertyValue(n).trim(),{ML,MR,MT,MB}=G,pw=w-ML-MR,ph=h-MT-MB,[x0,x1]=view,{T,V}=C,m=cur.m,isR=m.kind==='rain',i0=lb(T,x0),i1=lb(T,x1+1);
+  let lo,hi,rb=null;if(isR){rb=bins(C,x0,x1);lo=0;hi=Math.max(.1,...rb.b.map(b=>b[1]))*1.08}else{lo=Infinity;hi=-Infinity;for(let i=i0;i<i1;i++){if(V[i]<lo)lo=V[i];if(V[i]>hi)hi=V[i]}if(!isFinite(lo)){lo=0;hi=1}const pad=(hi-lo||1)*.08;lo-=pad;hi+=pad}
+  const X=t=>ML+(t-x0)/(x1-x0)*pw,Y=v=>MT+(hi-v)/(hi-lo)*ph;ctx.font='11px system-ui,sans-serif';ctx.lineWidth=1;ctx.strokeStyle=col('--line');ctx.fillStyle=col('--mut');
+  ticks(lo,hi,6).forEach(v=>{const y=Math.round(Y(v))+.5;ctx.beginPath();ctx.moveTo(ML,y);ctx.lineTo(w-MR,y);ctx.stroke();ctx.textAlign='right';ctx.fillText(String(+v.toFixed(3)),ML-6,y+4)});
+  xticks(x0,x1).forEach(([t,l])=>{const x=Math.round(X(t))+.5;ctx.beginPath();ctx.moveTo(x,MT);ctx.lineTo(x,h-MB);ctx.stroke();ctx.textAlign='center';ctx.fillText(l,x,h-8)});
+  ctx.save();ctx.beginPath();ctx.rect(ML,MT,pw,ph);ctx.clip();
+  if(SC&&!isR){ctx.globalAlpha=.14;ctx.fillStyle=col('--good');ctx.fillRect(ML,Y(SC.hi),pw,Y(SC.lo)-Y(SC.hi));ctx.globalAlpha=1;if(SC.rec!=null){ctx.strokeStyle=col('--bad');ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(ML,Y(SC.rec));ctx.lineTo(w-MR,Y(SC.rec));ctx.stroke();ctx.setLineDash([])}}
+  const bar=(rows,st,max,frac,top,c)=>{ctx.fillStyle=c;const bw=Math.max(1,st/(x1-x0)*pw-1);rows.forEach(([t,v])=>{const bh=v/max*ph*frac;ctx.fillRect(X(t),top?MT:MT+ph-bh,bw,bh)})};
+  if(isR)bar(rb.b,rb.st,hi,1,false,col('--rain'));
+  else{if(RN){const q=bins(RN,x0,x1),mx=Math.max(.1,...q.b.map(b=>b[1]));ctx.globalAlpha=.55;bar(q.b,q.st,mx,.35,true,col('--rain'));ctx.globalAlpha=1;ctx.fillStyle=col('--mut');ctx.textAlign='right';ctx.fillText('rain max '+mx.toFixed(1)+' mm per '+(q.st>36e5?'day':'hour'),w-MR-4,MT+12)}
+    if(m.dip){ctx.fillStyle=col('--acc');for(let i=i0;i<i1;i++){ctx.beginPath();ctx.arc(X(T[i]),Y(V[i]),3,0,7);ctx.fill()}}
+    else{const gap=Math.max(6*36e5,8*C.step),lf=C.liveFrom??T.length;
+      const line=(a,b,c)=>{if(b<=a)return;ctx.strokeStyle=c;ctx.lineWidth=1.6;ctx.beginPath();let pt=null;const put=k=>{const x=X(T[k]),y=Y(V[k]);if(pt===null||T[k]-pt>gap)ctx.moveTo(x,y);else ctx.lineTo(x,y);pt=T[k]};
+        if(b-a<=pw*2){for(let k=a;k<b;k++)put(k)}else for(let c2=0;c2<pw;c2++){const p=Math.max(a,lb(T,x0+c2/pw*(x1-x0))),q=Math.min(b,lb(T,x0+(c2+1)/pw*(x1-x0)));if(q<=p)continue;let mn=p,mx=p;for(let k=p;k<q;k++){if(V[k]<V[mn])mn=k;if(V[k]>V[mx])mx=k}[...new Set([p,mn,mx,q-1])].sort((u,v)=>u-v).forEach(put)}ctx.stroke();ctx.lineWidth=1};
+      line(i0,Math.min(i1,lf),col('--acc'));if(lf<i1)line(Math.max(i0,lf-1),i1,col('--warn'))}}
+  ctx.restore();
+  if(hover!=null&&hover>=i0&&hover<i1&&!isR){const x=X(T[hover]),y=Y(V[hover]);ctx.strokeStyle=col('--mut');ctx.setLineDash([3,3]);ctx.beginPath();ctx.moveTo(x,MT);ctx.lineTo(x,h-MB);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=col('--acc');ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.fill()}
+  if(drag&&Math.abs(drag.x1-drag.x0)>3){ctx.fillStyle=col('--acc');ctx.globalAlpha=.18;ctx.fillRect(Math.min(drag.x0,drag.x1),MT,Math.abs(drag.x1-drag.x0),ph);ctx.globalAlpha=1}}
+cv.addEventListener('mousemove',e=>{if(!C)return;const r=cv.getBoundingClientRect(),x=e.clientX-r.left;if(drag){drag.x1=x;draw();return}
+  const t=tOf(x),i=Math.min(C.T.length-1,lb(C.T,t)),j=i>0&&Math.abs(C.T[i-1]-t)<Math.abs(C.T[i]-t)?i-1:i;
+  if(x<G.ML||x>r.width-G.MR||C.T[j]<view[0]||C.T[j]>view[1]){hover=null;$('tip').style.display='none';draw();return}
+  hover=j;draw();const tp=$('tip');tp.style.display='block';tp.innerHTML=`${fdt(C.T[j])}<br><b>${fv(C.V[j])} ${esc(cur.m.unit)}</b>${j>=(C.liveFrom??1e12)?' <span class="sub">live</span>':''}`;tp.style.left=Math.min(x+12,r.width-170)+'px';tp.style.top=(e.clientY-r.top+12)+'px'});
+cv.addEventListener('mouseleave',()=>{hover=null;$('tip').style.display='none';draw()});cv.addEventListener('mousedown',e=>{if(C){const x=e.clientX-cv.getBoundingClientRect().left;drag={x0:x,x1:x}}});
+addEventListener('mouseup',()=>{if(!drag)return;const a=Math.min(drag.x0,drag.x1),b=Math.max(drag.x0,drag.x1);if(b-a>6){view=[Math.max(C.T[0],tOf(a)),Math.min(C.T[C.T.length-1],tOf(b))]}drag=null;draw();stats()});
+cv.addEventListener('dblclick',()=>{if(C)setView(0)});
+cv.addEventListener('wheel',e=>{if(!C)return;e.preventDefault();const x=e.clientX-cv.getBoundingClientRect().left,t=tOf(x),f=e.deltaY<0?.8:1.25,T0=C.T[0],T1=C.T[C.T.length-1];let a=t-(t-view[0])*f,b=t+(view[1]-t)*f;if(b-a>=T1-T0){a=T0;b=T1}else if(b-a<36e5)return;view=[Math.max(T0,a),Math.min(T1,b)];draw();stats()},{passive:false});
+addEventListener('resize',()=>draw());
+function stats(){const el=$('stats');if(!C||!cur||!cur.m){el.innerHTML='';return}const{T,V}=C,[a,b]=view,i0=lb(T,a),i1=lb(T,b+1),n=i1-i0;if(n<1){el.innerHTML='';return}
+  let mn=Infinity,mx=-Infinity,s=0;for(let i=i0;i<i1;i++){if(V[i]<mn)mn=V[i];if(V[i]>mx)mx=V[i];s+=V[i]}const u=esc(cur.m.unit),f=v=>fv(v)+' '+u,isR=cur.m.kind==='rain',c=(l,v)=>`<div class="s"><span class="sub">${l}</span><b>${v}</b></div>`;
+  el.innerHTML=c('Latest in view',f(V[i1-1])+`<span class="sub"> · ${fdt(T[i1-1])}</span>`)+c('Lowest',f(mn))+c('Highest',f(mx))+(isR?c('Total rain',fv(s)+' mm'):c('Mean',f(s/n)))+c('Readings',n.toLocaleString('en-GB'))}
+$('csv').onclick=()=>{if(!C)return;const[a,b]=view;let o='dateTime,value,source\n';for(let i=lb(C.T,a),e=lb(C.T,b+1);i<e;i++)o+=new Date(C.T[i]).toISOString().replace('.000Z','Z')+','+C.V[i]+','+(i>=(C.liveFrom??1e12)?'live':'stored')+'\n';
+  const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([o],{type:'text/csv'}));l.download=safe(cur.s.label+'-'+cur.m.name)+'.csv';l.click();setTimeout(()=>URL.revokeObjectURL(l.href),1e3)};
+function fromHash(){const k=decodeURIComponent(location.hash.slice(1));if(k&&ST.some(s=>s.key===k))openStn(k)}
+init();
+</script>
+</body>
+</html>

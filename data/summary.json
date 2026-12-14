@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-14T00:34:10+00:00",
+ "gauges_with_history": 317,
+ "active_30d": 223,
+ "inactive_30d": 94,
+ "by_area": {
+  "kennet": 140,
+  "pang": 5,
+  "margin": 186
+ },
+ "live_only": 14
+}

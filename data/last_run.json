@@ -1,0 +1,11 @@
+{
+ "started": "2026-12-14T00:21:01+00:00",
+ "mode": "backfill 365 days",
+ "ok": 462,
+ "failed": 0,
+ "rows_added": 4610616,
+ "errors": [],
+ "stopped_early": false,
+ "csv_header": "measure,dateTime,date,value,completeness,quality,qcode",
+ "minutes": 13.2
+}

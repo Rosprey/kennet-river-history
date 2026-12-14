@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Kennet and Pang river history logger (Environment Agency Hydrology API).
 
+Only gauges inside the Kennet catchment, or the Pang and Sulham Brook catchments, are kept (see boundaries.json).
+
   python collect.py                          daily update (also the default)
   python collect.py --backfill-days 365      fetch a year of history, then keep updating
   python collect.py --backfill-days 365 --clean-legacy   also delete the old data/readings and data/daily folders
+  python collect.py --prune                  also delete stored files for gauges that are no longer in scope
 
 Readings are stored once, as small monthly files per gauge measure:
   data/series/<measure id>/<YYYY-MM>.csv       dateTime,value   (UTC)
@@ -18,9 +21,8 @@ import urllib.error, urllib.parse, urllib.request
 FM = "https://environment.data.gov.uk/flood-monitoring"
 HY = "https://environment.data.gov.uk/hydrology"
 CENTRE = (51.43, -1.46)      # between the Kennet and Pang catchments
-SEARCH_KM = 55
-MARGIN_M = 10000             # keep gauges up to 10 km outside the Kennet boundary, so the whole Pang is included
-INSIDE_M = 150               # within this distance of the boundary counts as inside
+SEARCH_KM = 45
+INSIDE_M = 300               # a gauge within this distance of a boundary counts as inside it
 OVERLAP_DAYS = 7             # re-fetch this much each run, to pick up late or corrected readings
 DEAD_LOOKBACK_DAYS = 90      # never re-fetch further back than this for a silent measure
 NEW_MEASURE_DAYS = 30
@@ -88,24 +90,11 @@ def kind_of(mid):
     return None
 
 
-# ---- catchment boundary (accepts the raw GeoJSON or the simplified list) -----
-def load_polygons(path):
+# ---- catchment boundaries (boundaries.json) ---------------------------------
+def load_boundaries(path):
     with open(path) as f:
         raw = json.load(f)
-    polys = []
-    if isinstance(raw, list):
-        for c in raw:
-            polys.append([[(p[0], p[1]) for p in ring] for ring in c["p"]])
-        return polys
-    feats = raw.get("features", []) if raw.get("type") == "FeatureCollection" else [raw]
-    for ft in feats:
-        g = ft.get("geometry") or ft
-        if g.get("type") == "Polygon":
-            polys.append([[(p[1], p[0]) for p in ring] for ring in g["coordinates"]])
-        elif g.get("type") == "MultiPolygon":
-            for poly in g["coordinates"]:
-                polys.append([[(p[1], p[0]) for p in ring] for ring in poly])
-    return polys
+    return [(c["g"], c["n"], [[(p[0], p[1]) for p in ring] for ring in c["p"]]) for c in raw["catchments"]]
 
 
 def ring_has(r, lat, lon):
@@ -128,20 +117,23 @@ def seg_m(lat, lon, a, b):
     return math.hypot(x - t * dx, y - t * dy)
 
 
-def distance_m(polys, lat, lon):
-    for poly in polys:
+def classify(bounds, lat, lon):
+    """(group, water body name, distance in metres) for a point, or (None, None, distance) if outside everything."""
+    for group, name, poly in bounds:
         inside = False
         for ring in poly:
             if ring_has(ring, lat, lon):
                 inside = not inside
         if inside:
-            return 0.0
-    best = 1e12
-    for poly in polys:
+            return group, name, 0.0
+    best, hit = 1e12, None
+    for group, name, poly in bounds:
         for ring in poly:
             for i in range(1, len(ring)):
-                best = min(best, seg_m(lat, lon, ring[i - 1], ring[i]))
-    return best
+                d = seg_m(lat, lon, ring[i - 1], ring[i])
+                if d < best:
+                    best, hit = d, (group, name)
+    return (hit[0], hit[1], best) if hit and best <= INSIDE_M else (None, None, best)
 
 
 def hav_m(a, b, c, d):
@@ -202,7 +194,7 @@ def match_stations(hs, fs):
     return pair
 
 
-def build_inventory(polys):
+def build_inventory(bounds):
     q = f"lat={CENTRE[0]}&long={CENTRE[1]}&dist={SEARCH_KM}&_limit=3000"
     hs = [h for h in station_items(f"{HY}/id/stations?{q}")]
     fs, seen = [], set()
@@ -212,9 +204,9 @@ def build_inventory(polys):
                 seen.add(f["key"])
                 fs.append(f)
     for s in hs + fs:
-        s["edge"] = distance_m(polys, s["lat"], s["lon"])
-    hs = [h for h in hs if h["edge"] <= MARGIN_M and any(WANTED.search(m) for m in h["measures"])]
-    fs = [f for f in fs if f["edge"] <= MARGIN_M]
+        s["group"], s["sub"], s["edge"] = classify(bounds, s["lat"], s["lon"])
+    hs = [h for h in hs if h["group"] and any(WANTED.search(m) for m in h["measures"])]
+    fs = [f for f in fs if f["group"]]
     pair = match_stations(hs, fs)
     stations, matched_fm = [], set()
     for h in hs:
@@ -235,12 +227,10 @@ def build_inventory(polys):
 
 def make_station(h, f, how, river):
     base = h or f
-    text = " ".join([river, base["catchment"], (f or base)["catchment"]]).lower()
-    area = "kennet" if base["edge"] <= INSIDE_M else "pang" if "pang" in text else "margin"
     ms = [{"id": m, "kind": kind_of(m)} for m in (h["measures"] if h else []) if WANTED.search(m)]
     ms.sort(key=lambda m: (KIND_ORDER.get(m["kind"], 9), m["id"]))
     return {"key": base["key"], "label": base["label"] or (f or base)["label"], "river": river, "lat": base["lat"], "lon": base["lon"],
-            "edge_m": round(base["edge"]), "area": area, "hydro_ref": h["key"] if h else None, "fm_ref": f["key"] if f else None,
+            "edge_m": round(base["edge"]), "area": base["group"], "sub": base["sub"], "hydro_ref": h["key"] if h else None, "fm_ref": f["key"] if f else None,
             "fm_measures": f["measures"] if f else [], "match": how, "measures": ms}
 
 
@@ -357,6 +347,7 @@ def main(argv=None):
     ap.add_argument("--recent", type=int, default=0, help="old option, now just runs the normal update")
     ap.add_argument("--max-minutes", type=float, default=300)
     ap.add_argument("--clean-legacy", action="store_true")
+    ap.add_argument("--prune", action="store_true")
     a = ap.parse_args(argv)
     started, now = time.time(), utcnow()
     today = now.date()
@@ -368,8 +359,8 @@ def main(argv=None):
             shutil.rmtree(os.path.join(DATA, p), ignore_errors=True)
         if os.path.exists(os.path.join(DATA, "unavailable.json")):
             os.remove(os.path.join(DATA, "unavailable.json"))
-    polys = load_polygons(os.path.join(HERE, "catchment.json"))
-    stations = build_inventory(polys)
+    bounds = load_boundaries(os.path.join(HERE, "boundaries.json"))
+    stations = build_inventory(bounds)
     print(f"{len(stations)} gauges, {sum(len(s['measures']) for s in stations)} stored measures")
     mpath = os.path.join(DATA, "manifest.json")
     manifest = {"measures": {}}
@@ -377,6 +368,13 @@ def main(argv=None):
         with open(mpath) as f:
             manifest = json.load(f)
     measures = sorted(((m["id"], s["key"], m["kind"]) for s in stations for m in s["measures"]), key=lambda x: (KIND_ORDER.get(x[2], 9), x[0]))
+    if a.prune:
+        ids = {m[0] for m in measures}
+        for name in os.listdir(SERIES) if os.path.isdir(SERIES) else []:
+            if os.path.isdir(os.path.join(SERIES, name)) and name not in {safe(i) for i in ids}:
+                shutil.rmtree(os.path.join(SERIES, name))
+                run["pruned"] = run.get("pruned", 0) + 1
+        manifest["measures"] = {k: v for k, v in manifest["measures"].items() if k in ids}
     tasks = plan(measures, manifest, today, a.backfill_days)
     kinds = {m[0]: m[2] for m in measures}
     owner = {m[0]: m[1] for m in measures}
@@ -424,7 +422,7 @@ def main(argv=None):
     months = sorted({f[:-4] for r, _, fs in os.walk(SERIES) for f in fs if re.match(r"^\d{4}-\d{2}\.csv$", f)})
     save(os.path.join(SERIES, "index.json"), {"months": months, "updated": manifest["updated"]})
     save(os.path.join(DATA, "summary.json"), {"updated": manifest["updated"], "gauges_with_history": active + inactive, "active_30d": active, "inactive_30d": inactive,
-         "by_area": {k: sum(1 for s in stations if s["area"] == k) for k in ("kennet", "pang", "margin")}, "live_only": sum(1 for s in stations if not s["measures"])})
+         "by_area": {k: {"gauges": sum(1 for s in stations if s["area"] == k and s["measures"]), "active_30d": sum(1 for s in stations if s["area"] == k and s["measures"] and s["active"])} for k in ("kennet", "pang")}, "live_only": sum(1 for s in stations if not s["measures"])})
     run.update(csv_header=SEEN["header"], minutes=round((time.time() - started) / 60, 1))
     save(os.path.join(DATA, "last_run.json"), run)
     print(f"Done: {run['ok']} requests ok, {run['failed']} failed, {run['rows_added']} readings added")

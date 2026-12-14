@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:52:51+00:00",
+ "updated": "2026-12-14T23:00:28+00:00",
  "stations": [
   {
    "key": "1d01cce1-8159-4882-a5de-f91298484e12",
@@ -9,6 +9,7 @@
    "lon": -1.195339,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Enborne",
    "hydro_ref": "1d01cce1-8159-4882-a5de-f91298484e12",
    "fm_ref": null,
    "fm_measures": [],
@@ -34,6 +35,7 @@
    "lon": -1.895248,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "a3bceb52-e3bb-4656-9c24-44fba9b62d51",
    "fm_ref": null,
    "fm_measures": [],
@@ -48,82 +50,14 @@
    "active": false
   },
   {
-   "key": "09ced2a9-19d5-4045-9718-6cb62d13c4d4",
-   "label": "Allnuts Hospital",
-   "river": "",
-   "lat": 51.510027,
-   "lon": -1.054611,
-   "edge_m": 6397,
-   "area": "margin",
-   "hydro_ref": "09ced2a9-19d5-4045-9718-6cb62d13c4d4",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "09ced2a9-19d5-4045-9718-6cb62d13c4d4-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-17T10:43:40Z",
-   "active": true
-  },
-  {
-   "key": "5f84b6a1-b578-4c32-8f87-2bd34de7782b",
-   "label": "Appleshaw",
-   "river": "",
-   "lat": 51.236776,
-   "lon": -1.564527,
-   "edge_m": 8641,
-   "area": "margin",
-   "hydro_ref": "5f84b6a1-b578-4c32-8f87-2bd34de7782b",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "5f84b6a1-b578-4c32-8f87-2bd34de7782b-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "5f84b6a1-b578-4c32-8f87-2bd34de7782b-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T08:10:26Z",
-   "active": true
-  },
-  {
-   "key": "cb0ea938-908b-44f2-8044-2cd4977f60b6",
-   "label": "Arborfield Bridge",
-   "river": "River Loddon",
-   "lat": 51.403511,
-   "lon": -0.933173,
-   "edge_m": 1492,
-   "area": "margin",
-   "hydro_ref": "cb0ea938-908b-44f2-8044-2cd4977f60b6",
-   "fm_ref": "2473TH",
-   "fm_measures": [
-    "2473TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "15faf807-8926-4aec-b024-1229c5bbb31b",
    "label": "Ashbury Hill",
    "river": "",
    "lat": 51.561691,
    "lon": -1.608432,
    "edge_m": 249,
-   "area": "margin",
+   "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "15faf807-8926-4aec-b024-1229c5bbb31b",
    "fm_ref": null,
    "fm_measures": [],
@@ -149,6 +83,7 @@
    "lon": -1.597002,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2b1257fe-e195-4726-b43b-81b48cbfc22e_SU28_65A",
    "fm_ref": null,
    "fm_measures": [],
@@ -174,6 +109,7 @@
    "lon": -1.597002,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2b1257fe-e195-4726-b43b-81b48cbfc22e_SU28_65B",
    "fm_ref": null,
    "fm_measures": [],
@@ -192,34 +128,14 @@
    "active": true
   },
   {
-   "key": "b565a674-0fcc-4427-a315-e34961bfa97a",
-   "label": "Ashe Warren Cottages",
-   "river": "",
-   "lat": 51.257019,
-   "lon": -1.229624,
-   "edge_m": 4316,
-   "area": "margin",
-   "hydro_ref": "b565a674-0fcc-4427-a315-e34961bfa97a",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "b565a674-0fcc-4427-a315-e34961bfa97a-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T10:00:37Z",
-   "active": false
-  },
-  {
    "key": "a6a97d2a-7e19-4367-badd-774580a72de9",
    "label": "Ashridge Wood",
    "river": "",
    "lat": 51.498108,
    "lon": -1.289674,
-   "edge_m": 959,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "a6a97d2a-7e19-4367-badd-774580a72de9",
    "fm_ref": null,
    "fm_measures": [],
@@ -245,6 +161,7 @@
    "lon": -1.873183,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "dfbb1080-070d-4f3a-8b0d-831d30b9d925",
    "fm_ref": null,
    "fm_measures": [],
@@ -270,6 +187,7 @@
    "lon": -1.350374,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "fc8999c2-d9ad-4a1a-887b-2f9c10f11689",
    "fm_ref": "2264TH",
    "fm_measures": [
@@ -297,6 +215,7 @@
    "lon": -1.355865,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "746e666e-6641-43d8-96b6-d8a760fb705c",
    "fm_ref": null,
    "fm_measures": [],
@@ -320,8 +239,9 @@
    "river": "",
    "lat": 51.289482,
    "lon": -1.192528,
-   "edge_m": 91,
+   "edge_m": 90,
    "area": "kennet",
+   "sub": "Baughurst Brook",
    "hydro_ref": "4079ae95-b8b1-4f7e-b351-eb4de2df0f36",
    "fm_ref": null,
    "fm_measures": [],
@@ -347,6 +267,7 @@
    "lon": -1.393316,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Enborne (Source to downstream A34)",
    "hydro_ref": "3f0c423c-7527-40c7-a27f-a86475836972",
    "fm_ref": null,
    "fm_measures": [],
@@ -370,8 +291,9 @@
    "river": "",
    "lat": 51.494699,
    "lon": -1.261782,
-   "edge_m": 2552,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "bf146067-0cc4-436d-88f4-19f487a7af2c",
    "fm_ref": null,
    "fm_measures": [],
@@ -393,6 +315,7 @@
    "lon": -1.791907,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "c932d6b6-15b9-46d1-93d5-0bf6b9da7a25",
    "fm_ref": null,
    "fm_measures": [],
@@ -407,29 +330,6 @@
    "active": false
   },
   {
-   "key": "68bce64a-5efe-4018-87fb-88b37423a83e",
-   "label": "Basingstoke",
-   "river": "",
-   "lat": 51.291625,
-   "lon": -1.032714,
-   "edge_m": 4934,
-   "area": "margin",
-   "hydro_ref": "68bce64a-5efe-4018-87fb-88b37423a83e",
-   "fm_ref": "270669TP",
-   "fm_measures": [
-    "270669TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "68bce64a-5efe-4018-87fb-88b37423a83e-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "1b80651b-539a-42e5-aee2-b876dde28789",
    "label": "Baydon Hole",
    "river": "",
@@ -437,6 +337,7 @@
    "lon": -1.575319,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "1b80651b-539a-42e5-aee2-b876dde28789",
    "fm_ref": null,
    "fm_measures": [],
@@ -462,6 +363,7 @@
    "lon": -1.001388,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Foudry Brook (West End Brook to M4)",
    "hydro_ref": "9dba2515-ea94-42c1-bf25-4a9530d2ce70",
    "fm_ref": "2293TH",
    "fm_measures": [
@@ -484,8 +386,9 @@
    "river": "",
    "lat": 51.420017,
    "lon": -1.148079,
-   "edge_m": 312,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "814c9091-9ccc-4512-93ab-5fd08df8d2a0",
    "fm_ref": null,
    "fm_measures": [],
@@ -509,8 +412,9 @@
    "river": "",
    "lat": 51.470045,
    "lon": -1.116194,
-   "edge_m": 3745,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "ff1a7b99-2d70-40a3-9751-f776d893545b",
    "fm_ref": null,
    "fm_measures": [],
@@ -532,6 +436,7 @@
    "lon": -1.845486,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "5296be5a-dc82-40ba-8c58-71e01f485298",
    "fm_ref": null,
    "fm_measures": [],
@@ -550,73 +455,6 @@
    "active": true
   },
   {
-   "key": "c9ba1419-fc8d-4916-bb77-ac2fd09434b9",
-   "label": "Betterton",
-   "river": "",
-   "lat": 51.576513,
-   "lon": -1.36811,
-   "edge_m": 3602,
-   "area": "margin",
-   "hydro_ref": "c9ba1419-fc8d-4916-bb77-ac2fd09434b9",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "c9ba1419-fc8d-4916-bb77-ac2fd09434b9-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "c9ba1419-fc8d-4916-bb77-ac2fd09434b9-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T10:00:00Z",
-   "active": true
-  },
-  {
-   "key": "ac9bbe66-81db-4de1-9b59-2ec629fe18a7",
-   "label": "Biddesden Park Ludgershall",
-   "river": "",
-   "lat": 51.256365,
-   "lon": -1.578099,
-   "edge_m": 6386,
-   "area": "margin",
-   "hydro_ref": "ac9bbe66-81db-4de1-9b59-2ec629fe18a7",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "ac9bbe66-81db-4de1-9b59-2ec629fe18a7-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T12:42:43Z",
-   "active": false
-  },
-  {
-   "key": "47950d9b-0e6e-49bd-b91b-314465833a80",
-   "label": "Blackmore Farm",
-   "river": "",
-   "lat": 51.26522,
-   "lon": -1.61676,
-   "edge_m": 5874,
-   "area": "margin",
-   "hydro_ref": "47950d9b-0e6e-49bd-b91b-314465833a80",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "47950d9b-0e6e-49bd-b91b-314465833a80-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T12:54:52Z",
-   "active": false
-  },
-  {
    "key": "0e3a6573-ca57-42f9-b5ce-aaf684fe860d",
    "label": "Blakes Lock",
    "river": "River Kennet",
@@ -624,6 +462,7 @@
    "lon": -0.954559,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Kennet (Sheffield Bottom to Reading)",
    "hydro_ref": "0e3a6573-ca57-42f9-b5ce-aaf684fe860d",
    "fm_ref": "2298TH",
    "fm_measures": [
@@ -648,6 +487,7 @@
    "lon": -0.952437,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Kennet (Sheffield Bottom to Reading)",
    "hydro_ref": "0e3a6573-ca57-42f9-b5ce-aaf684fe860d_2299TH",
    "fm_ref": null,
    "fm_measures": [],
@@ -662,56 +502,6 @@
    "active": false
   },
   {
-   "key": "fa3cbdd3-7f4c-4ead-9cc7-b48f28076c19",
-   "label": "Blewbury",
-   "river": "",
-   "lat": 51.56843,
-   "lon": -1.233753,
-   "edge_m": 8620,
-   "area": "margin",
-   "hydro_ref": "fa3cbdd3-7f4c-4ead-9cc7-b48f28076c19",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "fa3cbdd3-7f4c-4ead-9cc7-b48f28076c19-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-03T09:00:00Z",
-   "active": true
-  },
-  {
-   "key": "41e8d62c-acc8-43a2-96ab-d9c90422df69",
-   "label": "Blewbury",
-   "river": "Mill Brook",
-   "lat": 51.574707,
-   "lon": -1.23395,
-   "edge_m": 9112,
-   "area": "margin",
-   "hydro_ref": "41e8d62c-acc8-43a2-96ab-d9c90422df69",
-   "fm_ref": "2020TH",
-   "fm_measures": [
-    "2020TH-level-downstage-i-15_min-mASD",
-    "2020TH-level-stage-i-15_min----",
-    "2020TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "41e8d62c-acc8-43a2-96ab-d9c90422df69-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "41e8d62c-acc8-43a2-96ab-d9c90422df69-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "76b90ad3-ffa8-4857-b920-cd69f6c9e5f4",
    "label": "Blind Mans Gate",
    "river": "",
@@ -719,6 +509,7 @@
    "lon": -1.372259,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Penwood Stream",
    "hydro_ref": "76b90ad3-ffa8-4857-b920-cd69f6c9e5f4",
    "fm_ref": null,
    "fm_measures": [],
@@ -737,27 +528,6 @@
    "active": true
   },
   {
-   "key": "614b0d21-b4c6-4640-8814-7d200002debb",
-   "label": "Blowing Stone Cottage",
-   "river": "",
-   "lat": 51.585969,
-   "lon": -1.534902,
-   "edge_m": 1189,
-   "area": "margin",
-   "hydro_ref": "614b0d21-b4c6-4640-8814-7d200002debb",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "614b0d21-b4c6-4640-8814-7d200002debb-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-18T11:03:21Z",
-   "active": true
-  },
-  {
    "key": "4209eb01-67b2-4d42-a4dc-be842adfba90",
    "label": "Bockhampton",
    "river": "",
@@ -765,6 +535,7 @@
    "lon": -1.517401,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "4209eb01-67b2-4d42-a4dc-be842adfba90",
    "fm_ref": null,
    "fm_measures": [],
@@ -788,8 +559,9 @@
    "river": "",
    "lat": 51.470241,
    "lon": -1.261601,
-   "edge_m": 1046,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "7c37768e-7a6b-44f1-b037-a65441614017",
    "fm_ref": null,
    "fm_measures": [],
@@ -815,6 +587,7 @@
    "lon": -1.376432,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "781e8a47-54dd-4d0d-96c9-bcf0629a449d",
    "fm_ref": null,
    "fm_measures": [],
@@ -833,34 +606,6 @@
    "active": true
   },
   {
-   "key": "a9d74547-58ba-498f-9fe0-6d95901507ed",
-   "label": "Bramshill",
-   "river": "River Hart",
-   "lat": 51.326719,
-   "lon": -0.917373,
-   "edge_m": 7425,
-   "area": "margin",
-   "hydro_ref": "a9d74547-58ba-498f-9fe0-6d95901507ed",
-   "fm_ref": "2458TH",
-   "fm_measures": [
-    "2458TH-level-downstage-i-15_min-mASD",
-    "2458TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "a9d74547-58ba-498f-9fe0-6d95901507ed-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "a9d74547-58ba-498f-9fe0-6d95901507ed-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "64e788c1-aa2f-4812-80ea-625857b6f80a",
    "label": "Braydon Hook",
    "river": "",
@@ -868,6 +613,7 @@
    "lon": -1.690783,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Froxfield Stream",
    "hydro_ref": "64e788c1-aa2f-4812-80ea-625857b6f80a",
    "fm_ref": null,
    "fm_measures": [],
@@ -893,6 +639,7 @@
    "lon": -1.073553,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Clayhill Brook",
    "hydro_ref": "8867ce18-d022-4d73-a37a-1ff88fcde402",
    "fm_ref": null,
    "fm_measures": [],
@@ -912,8 +659,9 @@
    "river": "",
    "lat": 51.425522,
    "lon": -1.215433,
-   "edge_m": 1162,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "0ad9d50d-d153-4f3d-bfb5-b9eec6f05a97",
    "fm_ref": null,
    "fm_measures": [],
@@ -939,6 +687,7 @@
    "lon": -1.387298,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "cf1a505b-7924-44ab-9ba6-b792851a5383",
    "fm_ref": null,
    "fm_measures": [],
@@ -964,6 +713,7 @@
    "lon": -1.367842,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "953eded2-1fc0-45ed-aa47-db041fab6bd4",
    "fm_ref": null,
    "fm_measures": [],
@@ -989,6 +739,7 @@
    "lon": -1.185506,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Enborne",
    "hydro_ref": "e18394ec-4cb0-4fd6-b078-f2686bdac694",
    "fm_ref": "2279TH",
    "fm_measures": [
@@ -1011,51 +762,6 @@
    "active": true
   },
   {
-   "key": "e5a1d1e3-e5ea-4cc0-aeec-dcb5c9b8786d",
-   "label": "Brinkworth Brook",
-   "river": "Brinkworth Brook",
-   "lat": 51.546208,
-   "lon": -1.944367,
-   "edge_m": 7395,
-   "area": "margin",
-   "hydro_ref": "e5a1d1e3-e5ea-4cc0-aeec-dcb5c9b8786d",
-   "fm_ref": "531183",
-   "fm_measures": [
-    "531183-level-stage-i-15_min-m",
-    "531183-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "e5a1d1e3-e5ea-4cc0-aeec-dcb5c9b8786d-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "3efa7d41-33e5-4938-9b5c-8bc9837b065f",
-   "label": "Brinkworth School Hill",
-   "river": "Brinkworth Brook",
-   "lat": 51.5546,
-   "lon": -1.982723,
-   "edge_m": 9526,
-   "area": "margin",
-   "hydro_ref": "3efa7d41-33e5-4938-9b5c-8bc9837b065f",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "3efa7d41-33e5-4938-9b5c-8bc9837b065f-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-09-29T08:30:00Z",
-   "active": false
-  },
-  {
    "key": "69876d93-402d-4610-8b3b-b096db1809df",
    "label": "Broad Hinton",
    "river": "",
@@ -1063,6 +769,7 @@
    "lon": -1.852101,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "69876d93-402d-4610-8b3b-b096db1809df",
    "fm_ref": null,
    "fm_measures": [],
@@ -1077,59 +784,14 @@
    "active": false
   },
   {
-   "key": "22fbb33e-d8e3-4e04-bdcd-24561722e0b0",
-   "label": "Brookside Blewbury",
-   "river": "",
-   "lat": 51.568647,
-   "lon": -1.23952,
-   "edge_m": 8359,
-   "area": "margin",
-   "hydro_ref": "22fbb33e-d8e3-4e04-bdcd-24561722e0b0",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "22fbb33e-d8e3-4e04-bdcd-24561722e0b0-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "22fbb33e-d8e3-4e04-bdcd-24561722e0b0-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T06:00:00Z",
-   "active": true
-  },
-  {
-   "key": "0d881256-f94d-498d-b221-6c8a2a6d0d05",
-   "label": "Brown Copse Crossroads",
-   "river": "",
-   "lat": 51.228037,
-   "lon": -1.239131,
-   "edge_m": 7493,
-   "area": "margin",
-   "hydro_ref": "0d881256-f94d-498d-b221-6c8a2a6d0d05",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "0d881256-f94d-498d-b221-6c8a2a6d0d05-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T10:12:19Z",
-   "active": false
-  },
-  {
    "key": "05aa242f-2f89-497f-9ea3-60e7028ec36e",
    "label": "Bucklebury",
    "river": "River Pang",
    "lat": 51.435679,
    "lon": -1.201592,
-   "edge_m": 2293,
+   "edge_m": 0,
    "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "05aa242f-2f89-497f-9ea3-60e7028ec36e",
    "fm_ref": "2150TH",
    "fm_measures": [
@@ -1156,8 +818,9 @@
    "river": "",
    "lat": 51.435857,
    "lon": -1.201301,
-   "edge_m": 2316,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "05aa242f-2f89-497f-9ea3-60e7028ec36e_SU57_222",
    "fm_ref": "2249aTH",
    "fm_measures": [
@@ -1183,8 +846,9 @@
    "river": "River Pang",
    "lat": 51.434763,
    "lon": -1.209736,
-   "edge_m": 2151,
+   "edge_m": 0,
    "area": "pang",
+   "sub": "Pang",
    "hydro_ref": null,
    "fm_ref": "2149aTH",
    "fm_measures": [
@@ -1196,27 +860,6 @@
    "active": false
   },
   {
-   "key": "48ee65b8-a8aa-44b0-ad12-58c0eb412001",
-   "label": "Bulls Bushes",
-   "river": "",
-   "lat": 51.230617,
-   "lon": -1.181656,
-   "edge_m": 6213,
-   "area": "margin",
-   "hydro_ref": "48ee65b8-a8aa-44b0-ad12-58c0eb412001",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "48ee65b8-a8aa-44b0-ad12-58c0eb412001-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T09:29:47Z",
-   "active": false
-  },
-  {
    "key": "8f88c682-2ba0-4825-aab0-a2a2eaa0a1a9",
    "label": "Burderop Down",
    "river": "",
@@ -1224,6 +867,7 @@
    "lon": -1.762226,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "8f88c682-2ba0-4825-aab0-a2a2eaa0a1a9",
    "fm_ref": null,
    "fm_measures": [],
@@ -1245,6 +889,7 @@
    "lon": -1.072789,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Burghfield Brook",
    "hydro_ref": "472a870d-46b9-447b-9914-88ec776ad75f",
    "fm_ref": null,
    "fm_measures": [],
@@ -1263,83 +908,14 @@
    "active": true
   },
   {
-   "key": "fbb19349-00d7-4044-afa7-e3af53b92927",
-   "label": "Calne",
-   "river": "River Marden",
-   "lat": 51.438378,
-   "lon": -2.003555,
-   "edge_m": 4750,
-   "area": "margin",
-   "hydro_ref": "fbb19349-00d7-4044-afa7-e3af53b92927",
-   "fm_ref": "531112",
-   "fm_measures": [
-    "531112-level-stage-i-15_min-m",
-    "531112-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "fbb19349-00d7-4044-afa7-e3af53b92927-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "8ab2d044-c6cd-4366-b307-1613a775d0f0",
-   "label": "Calne Prince Charley Drive",
-   "river": "Abberd Brook",
-   "lat": 51.439511,
-   "lon": -1.99488,
-   "edge_m": 4138,
-   "area": "margin",
-   "hydro_ref": "8ab2d044-c6cd-4366-b307-1613a775d0f0",
-   "fm_ref": "E6460",
-   "fm_measures": [
-    "E6460-level-stage-i-15_min-m"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T18:00:00Z",
-   "active": true
-  },
-  {
-   "key": "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a",
-   "label": "Calstone",
-   "river": "River Marden",
-   "lat": 51.416828,
-   "lon": -1.960873,
-   "edge_m": 1383,
-   "area": "margin",
-   "hydro_ref": "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a",
-   "fm_ref": "530810",
-   "fm_measures": [
-    "530810-level-stage-i-15_min-m"
-   ],
-   "match": "name+distance",
-   "measures": [
-    {
-     "id": "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "7ac8d47f-02a6-4bdd-a0db-e4604930b47c",
    "label": "Calvesleys Farm",
    "river": "",
    "lat": 51.474262,
    "lon": -1.191056,
-   "edge_m": 5105,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "7ac8d47f-02a6-4bdd-a0db-e4604930b47c",
    "fm_ref": null,
    "fm_measures": [],
@@ -1358,29 +934,6 @@
    "active": true
   },
   {
-   "key": "39ada906-424b-4e70-a076-978760827cf6",
-   "label": "Cannings",
-   "river": "",
-   "lat": 51.358466,
-   "lon": -1.928293,
-   "edge_m": 2894,
-   "area": "margin",
-   "hydro_ref": "39ada906-424b-4e70-a076-978760827cf6",
-   "fm_ref": "43105",
-   "fm_measures": [
-    "43105-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "39ada906-424b-4e70-a076-978760827cf6-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "157381db-63b0-4588-99d7-46ed50209cae",
    "label": "Chapel Farm",
    "river": "",
@@ -1388,6 +941,7 @@
    "lon": -1.360078,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "157381db-63b0-4588-99d7-46ed50209cae",
    "fm_ref": null,
    "fm_measures": [],
@@ -1413,6 +967,7 @@
    "lon": -1.339826,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "cc20a36e-6f5f-4300-9151-e866b02787a1",
    "fm_ref": "SU47_28",
    "fm_measures": [
@@ -1433,29 +988,6 @@
    "active": true
   },
   {
-   "key": "ce194f03-7c72-45b9-9c41-03b988166f35",
-   "label": "Charney Bassett",
-   "river": "River Ock",
-   "lat": 51.6463,
-   "lon": -1.451327,
-   "edge_m": 9700,
-   "area": "margin",
-   "hydro_ref": "ce194f03-7c72-45b9-9c41-03b988166f35",
-   "fm_ref": "1757TH",
-   "fm_measures": [
-    "1757TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "ce194f03-7c72-45b9-9c41-03b988166f35-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "e3e29994-311f-4cbc-8d5f-e35d2937e334",
    "label": "Chieveley",
    "river": "",
@@ -1463,6 +995,7 @@
    "lon": -1.325547,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "e3e29994-311f-4cbc-8d5f-e35d2937e334",
    "fm_ref": "268851TP",
    "fm_measures": [
@@ -1479,149 +1012,14 @@
    "active": true
   },
   {
-   "key": "e7985d6a-f1f5-42c4-b44b-569efb90d974",
-   "label": "Chilton Village Well",
-   "river": "",
-   "lat": 51.569259,
-   "lon": -1.294193,
-   "edge_m": 5775,
-   "area": "margin",
-   "hydro_ref": "e7985d6a-f1f5-42c4-b44b-569efb90d974",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "e7985d6a-f1f5-42c4-b44b-569efb90d974-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "e7985d6a-f1f5-42c4-b44b-569efb90d974-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "78523822-7178-4b51-b9fe-cb283453a215",
-   "label": "Chineham",
-   "river": "Petty's Brook",
-   "lat": 51.297024,
-   "lon": -1.056267,
-   "edge_m": 3615,
-   "area": "margin",
-   "hydro_ref": "78523822-7178-4b51-b9fe-cb283453a215",
-   "fm_ref": "2406TH",
-   "fm_measures": [
-    "2406TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "78523822-7178-4b51-b9fe-cb283453a215-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "9868a20c-895d-4225-90ff-b1b0406e2e7e",
-   "label": "Chute Standen",
-   "river": "",
-   "lat": 51.281648,
-   "lon": -1.558067,
-   "edge_m": 3982,
-   "area": "margin",
-   "hydro_ref": "9868a20c-895d-4225-90ff-b1b0406e2e7e",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "9868a20c-895d-4225-90ff-b1b0406e2e7e-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T12:38:47Z",
-   "active": false
-  },
-  {
-   "key": "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af",
-   "label": "Clanville Gate",
-   "river": "",
-   "lat": 51.239478,
-   "lon": -1.539835,
-   "edge_m": 8779,
-   "area": "margin",
-   "hydro_ref": "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-07T09:30:00Z",
-   "active": true
-  },
-  {
-   "key": "d6c2f7f0-bb0e-4111-a07a-940c2d586bb2",
-   "label": "Clap Gate Cottage",
-   "river": "",
-   "lat": 51.267583,
-   "lon": -1.339817,
-   "edge_m": 4849,
-   "area": "margin",
-   "hydro_ref": "d6c2f7f0-bb0e-4111-a07a-940c2d586bb2",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "d6c2f7f0-bb0e-4111-a07a-940c2d586bb2-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-14T08:10:48Z",
-   "active": false
-  },
-  {
-   "key": "2683a9b2-0df3-4981-8695-d6269c717380",
-   "label": "Combe",
-   "river": "",
-   "lat": 51.345558,
-   "lon": -1.466482,
-   "edge_m": 814,
-   "area": "margin",
-   "hydro_ref": "2683a9b2-0df3-4981-8695-d6269c717380",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "2683a9b2-0df3-4981-8695-d6269c717380-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-08-25T09:23:00Z",
-   "active": false
-  },
-  {
    "key": "44a71547-b894-459b-a72a-36142087cdbe",
    "label": "Compton Shepherds Hill",
    "river": "",
    "lat": 51.51117,
    "lon": -1.2431,
-   "edge_m": 4494,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "44a71547-b894-459b-a72a-36142087cdbe",
    "fm_ref": null,
    "fm_measures": [],
@@ -1640,73 +1038,6 @@
    "active": true
   },
   {
-   "key": "272a0d00-ca64-4f5c-8370-558bc16c8f1e",
-   "label": "Conholt House",
-   "river": "",
-   "lat": 51.294679,
-   "lon": -1.539771,
-   "edge_m": 3651,
-   "area": "margin",
-   "hydro_ref": "272a0d00-ca64-4f5c-8370-558bc16c8f1e",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "272a0d00-ca64-4f5c-8370-558bc16c8f1e-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T11:51:20Z",
-   "active": false
-  },
-  {
-   "key": "45e71238-a812-4fee-9510-9bfe4880a750",
-   "label": "COW DOWN ROADSIDE",
-   "river": "",
-   "lat": 51.298005,
-   "lon": -1.628119,
-   "edge_m": 2811,
-   "area": "margin",
-   "hydro_ref": "45e71238-a812-4fee-9510-9bfe4880a750",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "45e71238-a812-4fee-9510-9bfe4880a750-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T20:00:00Z",
-   "active": true
-  },
-  {
-   "key": "55c24adc-8f28-49ad-aa28-814e8310eac9",
-   "label": "Cowfold",
-   "river": "",
-   "lat": 51.307516,
-   "lon": -0.957493,
-   "edge_m": 7598,
-   "area": "margin",
-   "hydro_ref": "55c24adc-8f28-49ad-aa28-814e8310eac9",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "55c24adc-8f28-49ad-aa28-814e8310eac9-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "55c24adc-8f28-49ad-aa28-814e8310eac9-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T10:00:00Z",
-   "active": true
-  },
-  {
    "key": "4d32702f-4cb7-4cc6-94ce-76d0f03ea02b",
    "label": "Crofton Farm Burbage",
    "river": "",
@@ -1714,6 +1045,7 @@
    "lon": -1.624036,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Dun",
    "hydro_ref": "4d32702f-4cb7-4cc6-94ce-76d0f03ea02b",
    "fm_ref": null,
    "fm_measures": [],
@@ -1728,111 +1060,6 @@
    "active": false
   },
   {
-   "key": "da83d576-a748-4fc1-878f-14c8a87906d1",
-   "label": "Crowsley Lodge",
-   "river": "",
-   "lat": 51.51151,
-   "lon": -0.953853,
-   "edge_m": 5799,
-   "area": "margin",
-   "hydro_ref": "da83d576-a748-4fc1-878f-14c8a87906d1",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "da83d576-a748-4fc1-878f-14c8a87906d1-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-17T11:37:18Z",
-   "active": true
-  },
-  {
-   "key": "1779TH",
-   "label": "Dandridge Mill RL",
-   "river": "",
-   "lat": 51.629903,
-   "lon": -1.405828,
-   "edge_m": 7983,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "1779TH",
-   "fm_measures": [
-    "1779TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "98e8104c-6dea-493d-a0d7-67cb43e7e442",
-   "label": "Dauntsey",
-   "river": "Dauntsey Brook",
-   "lat": 51.536367,
-   "lon": -2.004918,
-   "edge_m": 8694,
-   "area": "margin",
-   "hydro_ref": "98e8104c-6dea-493d-a0d7-67cb43e7e442",
-   "fm_ref": "53140",
-   "fm_measures": [
-    "53140-level-stage-i-15_min-m",
-    "53140-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "98e8104c-6dea-493d-a0d7-67cb43e7e442-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "e8e26bb3-d369-49d2-8278-cec3a97f8a80",
-   "label": "Dowlands Tangley",
-   "river": "",
-   "lat": 51.280609,
-   "lon": -1.522434,
-   "edge_m": 5605,
-   "area": "margin",
-   "hydro_ref": "e8e26bb3-d369-49d2-8278-cec3a97f8a80",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "e8e26bb3-d369-49d2-8278-cec3a97f8a80-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-22T09:42:27Z",
-   "active": false
-  },
-  {
-   "key": "6c5e1ccb-4e5d-4d57-b120-dd799eae76d4",
-   "label": "Down Farm",
-   "river": "",
-   "lat": 51.245005,
-   "lon": -1.348048,
-   "edge_m": 7393,
-   "area": "margin",
-   "hydro_ref": "6c5e1ccb-4e5d-4d57-b120-dd799eae76d4",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "6c5e1ccb-4e5d-4d57-b120-dd799eae76d4-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T12:22:42Z",
-   "active": false
-  },
-  {
    "key": "d6d47cb8-eb1c-40ef-b167-ae84ce7bcef4",
    "label": "Draycot Foliat",
    "river": "Groundwater Level",
@@ -1840,6 +1067,7 @@
    "lon": -1.738794,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "d6d47cb8-eb1c-40ef-b167-ae84ce7bcef4",
    "fm_ref": "SU17_110",
    "fm_measures": [
@@ -1867,6 +1095,7 @@
    "lon": -1.835182,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "4d818a6b-329a-4651-9534-6c7271bc63be",
    "fm_ref": null,
    "fm_measures": [],
@@ -1881,34 +1110,14 @@
    "active": true
   },
   {
-   "key": "9f6d666c-3ee7-4880-933f-400047689cb6",
-   "label": "Dummer Village",
-   "river": "",
-   "lat": 51.210672,
-   "lon": -1.158818,
-   "edge_m": 8568,
-   "area": "margin",
-   "hydro_ref": "9f6d666c-3ee7-4880-933f-400047689cb6",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "9f6d666c-3ee7-4880-933f-400047689cb6-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T09:03:08Z",
-   "active": false
-  },
-  {
    "key": "973cca71-0fe9-48aa-b7eb-9497510f6383",
    "label": "East Wick Farm",
    "river": "",
    "lat": 51.376947,
    "lon": -1.731774,
    "edge_m": 274,
-   "area": "margin",
+   "area": "kennet",
+   "sub": "Froxfield Stream",
    "hydro_ref": "973cca71-0fe9-48aa-b7eb-9497510f6383",
    "fm_ref": null,
    "fm_measures": [],
@@ -1930,6 +1139,7 @@
    "lon": -1.511619,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2144d105-b5f2-476d-ba52-994d0fdc0429",
    "fm_ref": "2254TH",
    "fm_measures": [
@@ -1947,48 +1157,6 @@
    "active": true
   },
   {
-   "key": "0331TH",
-   "label": "Eastbury Road RL",
-   "river": "",
-   "lat": 51.603052,
-   "lon": -1.808386,
-   "edge_m": 9858,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "0331TH",
-   "fm_measures": [
-    "0331TH-level-stage-i-15_min-mASD",
-    "0331TH-wind-stage-i-15_min-mASD"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "f49e0ef0-79b8-4dc6-8a41-2fe55deedf7a",
-   "label": "Easterton",
-   "river": "",
-   "lat": 51.290433,
-   "lon": -1.964092,
-   "edge_m": 9518,
-   "area": "margin",
-   "hydro_ref": "f49e0ef0-79b8-4dc6-8a41-2fe55deedf7a",
-   "fm_ref": "53113",
-   "fm_measures": [
-    "53113-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "f49e0ef0-79b8-4dc6-8a41-2fe55deedf7a-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "0d7808d3-4a5b-4dfd-b71d-07dfa12e70a2",
    "label": "Eastridge Farm",
    "river": "",
@@ -1996,6 +1164,7 @@
    "lon": -1.57056,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Marlborough to Hungerford)",
    "hydro_ref": "0d7808d3-4a5b-4dfd-b71d-07dfa12e70a2",
    "fm_ref": null,
    "fm_measures": [],
@@ -2014,76 +1183,14 @@
    "active": true
   },
   {
-   "key": "e2342844-b8fe-4bd6-bfe7-15204b05f629",
-   "label": "Eastrop Park",
-   "river": "",
-   "lat": 51.266742,
-   "lon": -1.070217,
-   "edge_m": 6729,
-   "area": "margin",
-   "hydro_ref": "e2342844-b8fe-4bd6-bfe7-15204b05f629",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "e2342844-b8fe-4bd6-bfe7-15204b05f629-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-19T07:28:53Z",
-   "active": false
-  },
-  {
-   "key": "9c60e973-79d5-4c3d-a58d-360af74ef171",
-   "label": "Egbury",
-   "river": "",
-   "lat": 51.270454,
-   "lon": -1.371311,
-   "edge_m": 4671,
-   "area": "margin",
-   "hydro_ref": "9c60e973-79d5-4c3d-a58d-360af74ef171",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "9c60e973-79d5-4c3d-a58d-360af74ef171-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-16T07:48:32Z",
-   "active": false
-  },
-  {
-   "key": "642fc3c1-4769-4e5f-9ebd-030a2a509064",
-   "label": "Elm Tree House",
-   "river": "",
-   "lat": 51.599013,
-   "lon": -1.654095,
-   "edge_m": 5220,
-   "area": "margin",
-   "hydro_ref": "642fc3c1-4769-4e5f-9ebd-030a2a509064",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "642fc3c1-4769-4e5f-9ebd-030a2a509064-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-17T13:40:56Z",
-   "active": true
-  },
-  {
    "key": "7702839a-3d10-4f48-8c2b-eb99c5b48cd1",
    "label": "Everington House",
    "river": "",
    "lat": 51.465997,
    "lon": -1.230862,
-   "edge_m": 2239,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "7702839a-3d10-4f48-8c2b-eb99c5b48cd1",
    "fm_ref": null,
    "fm_measures": [],
@@ -2102,99 +1209,6 @@
    "active": true
   },
   {
-   "key": "33e36d23-a59a-43aa-99eb-bf7ddd943814",
-   "label": "Everleigh",
-   "river": "Groundwater Level",
-   "lat": 51.288489,
-   "lon": -1.721176,
-   "edge_m": 7394,
-   "area": "margin",
-   "hydro_ref": "33e36d23-a59a-43aa-99eb-bf7ddd943814",
-   "fm_ref": "43188",
-   "fm_measures": [
-    "43188-level-groundwater-i-15_min-mAOD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "33e36d23-a59a-43aa-99eb-bf7ddd943814-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T21:00:00Z",
-   "active": true
-  },
-  {
-   "key": "20a47985-9fff-414a-b3de-1785356b35fa",
-   "label": "Everleigh",
-   "river": "",
-   "lat": 51.276789,
-   "lon": -1.713147,
-   "edge_m": 8276,
-   "area": "margin",
-   "hydro_ref": "20a47985-9fff-414a-b3de-1785356b35fa",
-   "fm_ref": "E71440",
-   "fm_measures": [
-    "E71440-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "20a47985-9fff-414a-b3de-1785356b35fa-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "803901e5-bd85-4ce8-a772-d1c288ffb310",
-   "label": "Eversley",
-   "river": "River Blackwater",
-   "lat": 51.35635,
-   "lon": -0.889747,
-   "edge_m": 7040,
-   "area": "margin",
-   "hydro_ref": "803901e5-bd85-4ce8-a772-d1c288ffb310",
-   "fm_ref": "2435TH",
-   "fm_measures": [
-    "2435TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "803901e5-bd85-4ce8-a772-d1c288ffb310-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "6e554090-17c1-42cd-b2ea-4fc19943a8f6",
-   "label": "Eversley Mill",
-   "river": "River Blackwater",
-   "lat": 51.359343,
-   "lon": -0.906838,
-   "edge_m": 5889,
-   "area": "margin",
-   "hydro_ref": "6e554090-17c1-42cd-b2ea-4fc19943a8f6",
-   "fm_ref": "2436TH",
-   "fm_measures": [
-    "2436TH-level-downstage-i-15_min-mAOD",
-    "2436TH-level-stage-i-15_min-mAOD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "6e554090-17c1-42cd-b2ea-4fc19943a8f6-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd",
    "label": "FAARN COMBE A",
    "river": "",
@@ -2202,6 +1216,7 @@
    "lon": -1.55378,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd",
    "fm_ref": null,
    "fm_measures": [],
@@ -2227,6 +1242,7 @@
    "lon": -1.55378,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "994cbc14-0a4a-4ef6-b0fe-6a4462204bfd_SU37_59B",
    "fm_ref": null,
    "fm_measures": [],
@@ -2245,31 +1261,6 @@
    "active": true
   },
   {
-   "key": "ee2bcc0d-6621-4527-a4b7-e97dab63cec0",
-   "label": "Fair Cross",
-   "river": "",
-   "lat": 51.364129,
-   "lon": -0.999659,
-   "edge_m": 979,
-   "area": "margin",
-   "hydro_ref": "ee2bcc0d-6621-4527-a4b7-e97dab63cec0",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "ee2bcc0d-6621-4527-a4b7-e97dab63cec0-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "ee2bcc0d-6621-4527-a4b7-e97dab63cec0-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T10:00:00Z",
-   "active": true
-  },
-  {
    "key": "f9cc3bda-049f-4893-a30c-a7ea3f41336a",
    "label": "Field Barn Farm",
    "river": "",
@@ -2277,6 +1268,7 @@
    "lon": -1.256099,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Kingsclere Brook (Source to Enborne)",
    "hydro_ref": "f9cc3bda-049f-4893-a30c-a7ea3f41336a",
    "fm_ref": null,
    "fm_measures": [],
@@ -2298,6 +1290,7 @@
    "lon": -1.564726,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76B",
    "fm_ref": null,
    "fm_measures": [],
@@ -2323,6 +1316,7 @@
    "lon": -1.564726,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76A",
    "fm_ref": null,
    "fm_measures": [],
@@ -2348,6 +1342,7 @@
    "lon": -1.707952,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "5f857a03-134f-4f25-a9b2-85ba2cc926da",
    "fm_ref": null,
    "fm_measures": [],
@@ -2369,6 +1364,7 @@
    "lon": -1.251037,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Enborne (Burghclere Brook to Kingsclere Brook)",
    "hydro_ref": "0b753bfa-9c92-4b12-b2ed-a31fd96a249f",
    "fm_ref": null,
    "fm_measures": [],
@@ -2392,8 +1388,9 @@
    "river": "River Pang",
    "lat": 51.453657,
    "lon": -1.227659,
-   "edge_m": 1916,
+   "edge_m": 0,
    "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "f40d1dc8-2f89-441f-963c-2b15f4cfd7ff",
    "fm_ref": "2140TH",
    "fm_measures": [
@@ -2420,8 +1417,9 @@
    "river": "",
    "lat": 51.453837,
    "lon": -1.227613,
-   "edge_m": 1932,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "692dc73f-29f0-4cbf-8c0b-55853efe93c9",
    "fm_ref": null,
    "fm_measures": [],
@@ -2440,48 +1438,6 @@
    "active": true
   },
   {
-   "key": "8eb18f42-a85a-48fc-80cf-5f6c8d303f0c",
-   "label": "Frost Hill Overton",
-   "river": "",
-   "lat": 51.269376,
-   "lon": -1.263533,
-   "edge_m": 3532,
-   "area": "margin",
-   "hydro_ref": "8eb18f42-a85a-48fc-80cf-5f6c8d303f0c",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "8eb18f42-a85a-48fc-80cf-5f6c8d303f0c-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T10:34:04Z",
-   "active": false
-  },
-  {
-   "key": "f9952663-a36e-4426-beed-1b97f81587b4",
-   "label": "Gallowstree Common",
-   "river": "",
-   "lat": 51.516813,
-   "lon": -1.005326,
-   "edge_m": 7006,
-   "area": "margin",
-   "hydro_ref": "f9952663-a36e-4426-beed-1b97f81587b4",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "f9952663-a36e-4426-beed-1b97f81587b4-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-17T08:55:15Z",
-   "active": true
-  },
-  {
    "key": "02102cfb-47e4-4d3d-b0d0-564573bd8ac2",
    "label": "Gibbet Cottages",
    "river": "",
@@ -2489,6 +1445,7 @@
    "lon": -1.345874,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "02102cfb-47e4-4d3d-b0d0-564573bd8ac2",
    "fm_ref": null,
    "fm_measures": [],
@@ -2507,34 +1464,14 @@
    "active": true
   },
   {
-   "key": "c2c04f2a-8d2f-41d5-8bc0-7b53ac1095f9",
-   "label": "Glebe Cottage Ashe",
-   "river": "",
-   "lat": 51.24604,
-   "lon": -1.235137,
-   "edge_m": 5556,
-   "area": "margin",
-   "hydro_ref": "c2c04f2a-8d2f-41d5-8bc0-7b53ac1095f9",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "c2c04f2a-8d2f-41d5-8bc0-7b53ac1095f9-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T10:00:46Z",
-   "active": false
-  },
-  {
    "key": "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70A",
    "label": "Gore Hill A Upper Greensands",
    "river": "",
    "lat": 51.537498,
    "lon": -1.290792,
-   "edge_m": 3427,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70A",
    "fm_ref": null,
    "fm_measures": [],
@@ -2558,8 +1495,9 @@
    "river": "",
    "lat": 51.537498,
    "lon": -1.290792,
-   "edge_m": 3427,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "0b236c14-1186-4b3d-8768-6d0b613f64b3_SU48_70B",
    "fm_ref": null,
    "fm_measures": [],
@@ -2585,6 +1523,7 @@
    "lon": -1.467308,
    "edge_m": 41,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "9e2be152-496d-4262-86a3-03c4c8e7f08e",
    "fm_ref": null,
    "fm_measures": [],
@@ -2610,6 +1549,7 @@
    "lon": -1.740086,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "5c381d65-34b6-467e-9190-9c7da542583c",
    "fm_ref": null,
    "fm_measures": [],
@@ -2631,6 +1571,7 @@
    "lon": -1.452353,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "1b8694a4-e246-49bd-91ca-267cc7b0372c",
    "fm_ref": null,
    "fm_measures": [],
@@ -2656,6 +1597,7 @@
    "lon": -1.496963,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "420e9f6b-3cdf-4a67-b98e-599f82aadc20",
    "fm_ref": null,
    "fm_measures": [],
@@ -2674,55 +1616,14 @@
    "active": true
   },
   {
-   "key": "8a35c5b2-8d53-4089-9687-4d8e7fa8e47b",
-   "label": "Greys Court",
-   "river": "",
-   "lat": 51.544891,
-   "lon": -0.95626,
-   "edge_m": 9494,
-   "area": "margin",
-   "hydro_ref": "8a35c5b2-8d53-4089-9687-4d8e7fa8e47b",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "8a35c5b2-8d53-4089-9687-4d8e7fa8e47b-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-17T12:01:46Z",
-   "active": true
-  },
-  {
-   "key": "9624d0e2-f40b-4a5a-87cd-ddd755569eed",
-   "label": "Grumble Bottom",
-   "river": "",
-   "lat": 51.554287,
-   "lon": -1.210797,
-   "edge_m": 8934,
-   "area": "margin",
-   "hydro_ref": "9624d0e2-f40b-4a5a-87cd-ddd755569eed",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "9624d0e2-f40b-4a5a-87cd-ddd755569eed-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "5fd5b320-9ea3-4207-8a35-c7a4fa6017f1",
    "label": "Hampstead Norreys",
    "river": "",
    "lat": 51.483404,
    "lon": -1.239038,
-   "edge_m": 3152,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "5fd5b320-9ea3-4207-8a35-c7a4fa6017f1",
    "fm_ref": null,
    "fm_measures": [],
@@ -2737,67 +1638,6 @@
    "active": false
   },
   {
-   "key": "507197e1-c605-46e5-9ea8-f8f053faa744",
-   "label": "Hancocks Canal",
-   "river": "",
-   "lat": 51.534861,
-   "lon": -1.882834,
-   "edge_m": 3707,
-   "area": "margin",
-   "hydro_ref": "507197e1-c605-46e5-9ea8-f8f053faa744",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "507197e1-c605-46e5-9ea8-f8f053faa744-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "21ce55c0-15f7-4f9d-a70a-c8a948a1724c",
-   "label": "Hancocks East",
-   "river": "",
-   "lat": 51.535766,
-   "lon": -1.879501,
-   "edge_m": 3683,
-   "area": "margin",
-   "hydro_ref": "21ce55c0-15f7-4f9d-a70a-c8a948a1724c",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "531187",
-   "label": "Hancocks Water Reservoir",
-   "river": "Brinkworth Brook",
-   "lat": 51.535097,
-   "lon": -1.885111,
-   "edge_m": 3813,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "531187",
-   "fm_measures": [
-    "531187-level-1-i-15_min-m",
-    "531187-level-1-i-15_min-mASD"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "0d2f9041-1995-4008-a19c-44c3145d3cc9",
    "label": "Hartley Court Farm",
    "river": "",
@@ -2805,6 +1645,7 @@
    "lon": -0.989937,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Foudry Brook (West End Brook to M4)",
    "hydro_ref": "0d2f9041-1995-4008-a19c-44c3145d3cc9",
    "fm_ref": null,
    "fm_measures": [],
@@ -2828,8 +1669,9 @@
    "river": "",
    "lat": 51.497301,
    "lon": -1.179628,
-   "edge_m": 7082,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "0696ec26-9693-4b72-8b85-f6be8ff5496f",
    "fm_ref": null,
    "fm_measures": [],
@@ -2844,79 +1686,6 @@
    "active": false
   },
   {
-   "key": "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6",
-   "label": "Hatford",
-   "river": "",
-   "lat": 51.660608,
-   "lon": -1.526404,
-   "edge_m": 9461,
-   "area": "margin",
-   "hydro_ref": "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T06:00:00Z",
-   "active": true
-  },
-  {
-   "key": "322e38e4-70d2-4902-b95a-132af5bf828a",
-   "label": "Hatherden Cottage",
-   "river": "",
-   "lat": 51.251659,
-   "lon": -1.508205,
-   "edge_m": 8645,
-   "area": "margin",
-   "hydro_ref": "322e38e4-70d2-4902-b95a-132af5bf828a",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "322e38e4-70d2-4902-b95a-132af5bf828a-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "322e38e4-70d2-4902-b95a-132af5bf828a-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T06:00:20Z",
-   "active": true
-  },
-  {
-   "key": "3a6a2408-b6fa-458c-9b28-e572d0d56da0",
-   "label": "Hazelberry Plantation",
-   "river": "Groundwater Level",
-   "lat": 51.278098,
-   "lon": -1.667476,
-   "edge_m": 6262,
-   "area": "margin",
-   "hydro_ref": "3a6a2408-b6fa-458c-9b28-e572d0d56da0",
-   "fm_ref": "43166",
-   "fm_measures": [
-    "43166-level-groundwater-i-15_min-mAOD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "3a6a2408-b6fa-458c-9b28-e572d0d56da0-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T21:00:00Z",
-   "active": true
-  },
-  {
    "key": "baf57fc6-fadf-43f2-aa63-da90006d189d",
    "label": "Heath End",
    "river": "",
@@ -2924,6 +1693,7 @@
    "lon": -1.165388,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Enborne",
    "hydro_ref": "baf57fc6-fadf-43f2-aa63-da90006d189d",
    "fm_ref": null,
    "fm_measures": [],
@@ -2949,6 +1719,7 @@
    "lon": -1.433037,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "010fc7fc-c50e-4259-b5d9-5047fa2050c2",
    "fm_ref": null,
    "fm_measures": [],
@@ -2974,6 +1745,7 @@
    "lon": -1.746297,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "05e3245e-3ba8-4187-9034-74388d650980",
    "fm_ref": null,
    "fm_measures": [],
@@ -2999,6 +1771,7 @@
    "lon": -1.395483,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "abf3ec06-5976-4c93-9e88-acbec6cff11d",
    "fm_ref": null,
    "fm_measures": [],
@@ -3017,52 +1790,6 @@
    "active": true
   },
   {
-   "key": "eff335b3-3df1-4402-8a40-4107e63fb457",
-   "label": "High View Kimpton",
-   "river": "",
-   "lat": 51.227074,
-   "lon": -1.59465,
-   "edge_m": 9649,
-   "area": "margin",
-   "hydro_ref": "eff335b3-3df1-4402-8a40-4107e63fb457",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "eff335b3-3df1-4402-8a40-4107e63fb457-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "eff335b3-3df1-4402-8a40-4107e63fb457-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-07T06:00:00Z",
-   "active": true
-  },
-  {
-   "key": "a1c95984-f173-42a1-b4ba-4c18291f00e3",
-   "label": "Highclere Stud",
-   "river": "",
-   "lat": 51.313091,
-   "lon": -1.357544,
-   "edge_m": 348,
-   "area": "margin",
-   "hydro_ref": "a1c95984-f173-42a1-b4ba-4c18291f00e3",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "a1c95984-f173-42a1-b4ba-4c18291f00e3-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T11:47:22Z",
-   "active": false
-  },
-  {
    "key": "b1946b16-9390-4bb1-a7e1-69197f59858d",
    "label": "Highwood Farm",
    "river": "",
@@ -3070,6 +1797,7 @@
    "lon": -1.309748,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "b1946b16-9390-4bb1-a7e1-69197f59858d",
    "fm_ref": null,
    "fm_measures": [],
@@ -3084,29 +1812,6 @@
    "active": false
   },
   {
-   "key": "f3df6563-04f2-4c83-869b-c353a4385d48",
-   "label": "Highworth Bridge",
-   "river": "South Marston Brook",
-   "lat": 51.591169,
-   "lon": -1.723948,
-   "edge_m": 7294,
-   "area": "margin",
-   "hydro_ref": "f3df6563-04f2-4c83-869b-c353a4385d48",
-   "fm_ref": "0301TH",
-   "fm_measures": [
-    "0301TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "f3df6563-04f2-4c83-869b-c353a4385d48-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "f0409b75-76c6-4f55-a271-8ec794e12521",
    "label": "Hill Barn Cottages",
    "river": "",
@@ -3114,6 +1819,7 @@
    "lon": -1.954029,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "f0409b75-76c6-4f55-a271-8ec794e12521",
    "fm_ref": null,
    "fm_measures": [],
@@ -3133,8 +1839,9 @@
    "river": "",
    "lat": 51.532573,
    "lon": -1.29874,
-   "edge_m": 2658,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "8dae1520-215f-43b1-8e3d-ca8b6c4fa73f",
    "fm_ref": null,
    "fm_measures": [],
@@ -3158,8 +1865,9 @@
    "river": "Groundwater Level",
    "lat": 51.535878,
    "lon": -1.305523,
-   "edge_m": 2646,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "a32ee2db-7d02-40de-a161-2ba03f7d51bc",
    "fm_ref": "SU48_72B",
    "fm_measures": [
@@ -3186,8 +1894,9 @@
    "river": "",
    "lat": 51.535699,
    "lon": -1.30567,
-   "edge_m": 2627,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "a32ee2db-7d02-40de-a161-2ba03f7d51bc_SU48_72A",
    "fm_ref": null,
    "fm_measures": [],
@@ -3202,34 +1911,6 @@
    "active": false
   },
   {
-   "key": "05dbfadb-e777-46dd-888e-61e1cc4bc504",
-   "label": "Holdshott Farm Eversley",
-   "river": "River Whitewater",
-   "lat": 51.335807,
-   "lon": -0.940716,
-   "edge_m": 5591,
-   "area": "margin",
-   "hydro_ref": "05dbfadb-e777-46dd-888e-61e1cc4bc504",
-   "fm_ref": "2448TH",
-   "fm_measures": [
-    "2448TH-flow-water-i-15_min-m3_s",
-    "2448TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "05dbfadb-e777-46dd-888e-61e1cc4bc504-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "05dbfadb-e777-46dd-888e-61e1cc4bc504-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "8a1ed07c-7302-443c-9919-c60cae8d09da",
    "label": "Horseclose Copse",
    "river": "",
@@ -3237,6 +1918,7 @@
    "lon": -1.504298,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": "8a1ed07c-7302-443c-9919-c60cae8d09da",
    "fm_ref": null,
    "fm_measures": [],
@@ -3262,6 +1944,7 @@
    "lon": -1.62528,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Froxfield Stream",
    "hydro_ref": "21906da6-84b9-4bf2-8575-75aebb6864f0",
    "fm_ref": null,
    "fm_measures": [],
@@ -3283,6 +1966,7 @@
    "lon": -1.539372,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Kennet and Avon Canal and Dun above Hungerford",
    "hydro_ref": "78df8fd0-4075-4296-8187-b25f3c53de52",
    "fm_ref": "2239TH",
    "fm_measures": [
@@ -3310,6 +1994,7 @@
    "lon": -1.526019,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Shalbourne (source to Kennet at Hungerford)",
    "hydro_ref": "2431f2a4-596f-4943-915f-c91fb099a269",
    "fm_ref": "2241TH",
    "fm_measures": [
@@ -3327,27 +2012,6 @@
    "active": true
   },
   {
-   "key": "eb7df14d-adfe-4d6c-8971-916795f153ec",
-   "label": "Hurstbourne Tarrant",
-   "river": "",
-   "lat": 51.279862,
-   "lon": -1.45434,
-   "edge_m": 5768,
-   "area": "margin",
-   "hydro_ref": "eb7df14d-adfe-4d6c-8971-916795f153ec",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "eb7df14d-adfe-4d6c-8971-916795f153ec-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-16T07:20:22Z",
-   "active": false
-  },
-  {
    "key": "2a7a8ddc-3091-441d-8d01-5b9044e24304",
    "label": "Inholmes",
    "river": "",
@@ -3355,6 +2019,7 @@
    "lon": -1.524177,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": "2a7a8ddc-3091-441d-8d01-5b9044e24304",
    "fm_ref": null,
    "fm_measures": [],
@@ -3376,6 +2041,7 @@
    "lon": -1.590273,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Dun",
    "hydro_ref": "c6ff8db0-81e2-46a7-8c61-84bbb3537284",
    "fm_ref": null,
    "fm_measures": [],
@@ -3390,34 +2056,14 @@
    "active": false
   },
   {
-   "key": "d7995cca-703e-43f3-bfb8-77b90487d233",
-   "label": "Jollys Farm Lower",
-   "river": "",
-   "lat": 51.272226,
-   "lon": -1.563376,
-   "edge_m": 4823,
-   "area": "margin",
-   "hydro_ref": "d7995cca-703e-43f3-bfb8-77b90487d233",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "d7995cca-703e-43f3-bfb8-77b90487d233-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-14T09:51:55Z",
-   "active": false
-  },
-  {
    "key": "a8f4a973-e4e9-48ac-bb04-dadf78363a24_SU48_77A",
    "label": "Kates Gore, Chalk",
    "river": "",
    "lat": 51.55273,
    "lon": -1.296757,
-   "edge_m": 4284,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "a8f4a973-e4e9-48ac-bb04-dadf78363a24_SU48_77A",
    "fm_ref": null,
    "fm_measures": [],
@@ -3441,8 +2087,9 @@
    "river": "",
    "lat": 51.55273,
    "lon": -1.296757,
-   "edge_m": 4284,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "a8f4a973-e4e9-48ac-bb04-dadf78363a24SU48_77B",
    "fm_ref": null,
    "fm_measures": [],
@@ -3461,29 +2108,6 @@
    "active": true
   },
   {
-   "key": "aecd9574-6f95-4e1d-8779-214cf253ce00",
-   "label": "Kestrel Drive",
-   "river": "Dorcan Brook",
-   "lat": 51.563195,
-   "lon": -1.723064,
-   "edge_m": 4653,
-   "area": "margin",
-   "hydro_ref": "aecd9574-6f95-4e1d-8779-214cf253ce00",
-   "fm_ref": "0712TH",
-   "fm_measures": [
-    "0712TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "aecd9574-6f95-4e1d-8779-214cf253ce00-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "03fd33ac-d0b4-4038-8613-a84af1b0b29a",
    "label": "Kew Gardens",
    "river": "",
@@ -3491,6 +2115,7 @@
    "lon": -1.539185,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Shalbourne (source to Kennet at Hungerford)",
    "hydro_ref": "03fd33ac-d0b4-4038-8613-a84af1b0b29a",
    "fm_ref": null,
    "fm_measures": [],
@@ -3505,27 +2130,6 @@
    "active": false
   },
   {
-   "key": "96cf0f06-9476-4085-8b8e-398d825e7315",
-   "label": "Kiln Farm",
-   "river": "",
-   "lat": 51.291141,
-   "lon": -1.097116,
-   "edge_m": 4200,
-   "area": "margin",
-   "hydro_ref": "96cf0f06-9476-4085-8b8e-398d825e7315",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "96cf0f06-9476-4085-8b8e-398d825e7315-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-18T11:23:38Z",
-   "active": true
-  },
-  {
    "key": "ea097ddb-5756-4881-b43c-f11972b137b9",
    "label": "Kingsclere",
    "river": "",
@@ -3533,6 +2137,7 @@
    "lon": -1.240326,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Kingsclere Brook (Source to Enborne)",
    "hydro_ref": "ea097ddb-5756-4881-b43c-f11972b137b9",
    "fm_ref": "269627TP",
    "fm_measures": [
@@ -3556,6 +2161,7 @@
    "lon": -1.239471,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Kingsclere Brook (Source to Enborne)",
    "hydro_ref": "b7835c15-4605-43fa-b8a6-7cb657156e9a",
    "fm_ref": null,
    "fm_measures": [],
@@ -3581,6 +2187,7 @@
    "lon": -1.248061,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Kingsclere Brook (Source to Enborne)",
    "hydro_ref": "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74",
    "fm_ref": "2275TH",
    "fm_measures": [
@@ -3609,6 +2216,7 @@
    "lon": -1.535669,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "372ee96a-80be-490f-865c-7be68c7c32ba",
    "fm_ref": null,
    "fm_measures": [],
@@ -3634,6 +2242,7 @@
    "lon": -1.578349,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Marlborough to Hungerford)",
    "hydro_ref": "7bcdc0f5-6970-4c9f-a9d7-c5ea25a6f629",
    "fm_ref": "2230TH",
    "fm_measures": [
@@ -3658,6 +2267,7 @@
    "lon": -1.577633,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Marlborough to Hungerford)",
    "hydro_ref": "c032a21d-f6bb-4a51-aa38-8364b654b1ae",
    "fm_ref": "2232TH",
    "fm_measures": [
@@ -3680,8 +2290,9 @@
    "river": "",
    "lat": 51.543802,
    "lon": -1.346716,
-   "edge_m": 1237,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "d1ebecd9-1b92-43da-9b8e-997cd54d02a5_SU48_68B",
    "fm_ref": null,
    "fm_measures": [],
@@ -3705,8 +2316,9 @@
    "river": "",
    "lat": 51.543847,
    "lon": -1.346643,
-   "edge_m": 1244,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "d1ebecd9-1b92-43da-9b8e-997cd54d02a5_SU48_68A",
    "fm_ref": null,
    "fm_measures": [],
@@ -3725,27 +2337,6 @@
    "active": true
   },
   {
-   "key": "f4e592cd-6951-43c1-9870-230d39150ca7",
-   "label": "Ladross",
-   "river": "",
-   "lat": 51.257819,
-   "lon": -1.307283,
-   "edge_m": 5399,
-   "area": "margin",
-   "hydro_ref": "f4e592cd-6951-43c1-9870-230d39150ca7",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "f4e592cd-6951-43c1-9870-230d39150ca7-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T10:47:27Z",
-   "active": false
-  },
-  {
    "key": "a8b72f89-0d37-4024-9739-956e8f204a0f",
    "label": "Lambourn",
    "river": "River Lambourn",
@@ -3753,6 +2344,7 @@
    "lon": -1.528943,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "a8b72f89-0d37-4024-9739-956e8f204a0f",
    "fm_ref": "2251TH",
    "fm_measures": [
@@ -3769,102 +2361,6 @@
    "active": true
   },
   {
-   "key": "94374942-acad-4197-87d8-ab4315077b08",
-   "label": "Letcombe",
-   "river": "Letcombe Brook",
-   "lat": 51.565555,
-   "lon": -1.46058,
-   "edge_m": 1223,
-   "area": "margin",
-   "hydro_ref": "94374942-acad-4197-87d8-ab4315077b08",
-   "fm_ref": "1761TH",
-   "fm_measures": [
-    "1761TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "94374942-acad-4197-87d8-ab4315077b08-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "94374942-acad-4197-87d8-ab4315077b08-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T14:00:00Z",
-   "active": true
-  },
-  {
-   "key": "b9ebd401-9769-4b25-9f99-a39fe2f53072",
-   "label": "Letcombe Regis",
-   "river": "Letcombe Brook",
-   "lat": 51.571536,
-   "lon": -1.449197,
-   "edge_m": 1521,
-   "area": "margin",
-   "hydro_ref": "b9ebd401-9769-4b25-9f99-a39fe2f53072",
-   "fm_ref": "1771TH",
-   "fm_measures": [
-    "1771TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "b9ebd401-9769-4b25-9f99-a39fe2f53072-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T08:00:00Z",
-   "active": true
-  },
-  {
-   "key": "53f98cb6-3db5-4cd9-8429-afffb13c8434",
-   "label": "Little Dale Upton",
-   "river": "",
-   "lat": 51.294351,
-   "lon": -1.478635,
-   "edge_m": 5915,
-   "area": "margin",
-   "hydro_ref": "53f98cb6-3db5-4cd9-8429-afffb13c8434",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "53f98cb6-3db5-4cd9-8429-afffb13c8434-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "53f98cb6-3db5-4cd9-8429-afffb13c8434-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-07T06:00:00Z",
-   "active": true
-  },
-  {
-   "key": "3b0b053e-d5f1-4650-8f64-26aad22dfa9e",
-   "label": "Little London",
-   "river": "",
-   "lat": 51.329657,
-   "lon": -1.106982,
-   "edge_m": 487,
-   "area": "margin",
-   "hydro_ref": "3b0b053e-d5f1-4650-8f64-26aad22dfa9e",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "3b0b053e-d5f1-4650-8f64-26aad22dfa9e-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T05:00:00Z",
-   "active": true
-  },
-  {
    "key": "1197ac40-8c21-42e0-8b62-b5e61703433c",
    "label": "Littlecote Park Farm",
    "river": "",
@@ -3872,6 +2368,7 @@
    "lon": -1.569062,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Froxfield Stream",
    "hydro_ref": "1197ac40-8c21-42e0-8b62-b5e61703433c",
    "fm_ref": null,
    "fm_measures": [],
@@ -3893,6 +2390,7 @@
    "lon": -1.529238,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46A",
    "fm_ref": null,
    "fm_measures": [],
@@ -3918,6 +2416,7 @@
    "lon": -1.529238,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "a30dc0a4-b237-441b-965a-c20f25ba132c_SU38_46B",
    "fm_ref": "SU38_46B",
    "fm_measures": [
@@ -3938,61 +2437,14 @@
    "active": true
   },
   {
-   "key": "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262",
-   "label": "Longbridge Mill",
-   "river": "River Loddon",
-   "lat": 51.31869,
-   "lon": -1.020651,
-   "edge_m": 3537,
-   "area": "margin",
-   "hydro_ref": "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262",
-   "fm_ref": "2409TH",
-   "fm_measures": [
-    "2409TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "4a16916e-7fe7-412b-b99b-3f88027f27e7",
-   "label": "Lower Basildon",
-   "river": "",
-   "lat": 51.504438,
-   "lon": -1.122156,
-   "edge_m": 7313,
-   "area": "margin",
-   "hydro_ref": "4a16916e-7fe7-412b-b99b-3f88027f27e7",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "4a16916e-7fe7-412b-b99b-3f88027f27e7-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "4a16916e-7fe7-412b-b99b-3f88027f27e7-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "b5826888-4016-4bbf-b193-c45eadf4eeee",
    "label": "Lower Chance Farm",
    "river": "",
    "lat": 51.541007,
    "lon": -1.252035,
-   "edge_m": 5732,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "b5826888-4016-4bbf-b193-c45eadf4eeee",
    "fm_ref": null,
    "fm_measures": [],
@@ -4011,50 +2463,6 @@
    "active": true
   },
   {
-   "key": "50a98e38-dfba-45e5-8ee6-bce769199d66",
-   "label": "Lower Stratton",
-   "river": "River Cole",
-   "lat": 51.569992,
-   "lon": -1.734854,
-   "edge_m": 5753,
-   "area": "margin",
-   "hydro_ref": "50a98e38-dfba-45e5-8ee6-bce769199d66",
-   "fm_ref": "0710TH",
-   "fm_measures": [
-    "0710TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "50a98e38-dfba-45e5-8ee6-bce769199d66-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "037d2257-d9f6-46aa-96a4-7bcb4cc811dd",
-   "label": "Ludgershall",
-   "river": "",
-   "lat": 51.25715,
-   "lon": -1.623705,
-   "edge_m": 6886,
-   "area": "margin",
-   "hydro_ref": "037d2257-d9f6-46aa-96a4-7bcb4cc811dd",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "037d2257-d9f6-46aa-96a4-7bcb4cc811dd-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-14T10:03:34Z",
-   "active": false
-  },
-  {
    "key": "66e426cb-6007-4b63-88ad-e8aedd933366",
    "label": "Maddle Farm",
    "river": "",
@@ -4062,6 +2470,7 @@
    "lon": -1.561381,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "66e426cb-6007-4b63-88ad-e8aedd933366",
    "fm_ref": "268103TP",
    "fm_measures": [
@@ -4085,6 +2494,7 @@
    "lon": -1.564561,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "939da03b-8c11-45ee-9c31-c988bf031588_SU38_74B",
    "fm_ref": null,
    "fm_measures": [],
@@ -4110,6 +2520,7 @@
    "lon": -1.564561,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "939da03b-8c11-45ee-9c31-c988bf031588_SU38_74A",
    "fm_ref": null,
    "fm_measures": [],
@@ -4133,8 +2544,9 @@
    "river": "",
    "lat": 51.538249,
    "lon": -1.314311,
-   "edge_m": 2295,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "22ba9506-7909-40a1-8bf3-805b06a0e0eb",
    "fm_ref": null,
    "fm_measures": [],
@@ -4156,6 +2568,7 @@
    "lon": -1.725481,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "7e4ca8fc-7ec9-4479-88a6-e2a7d56428aa",
    "fm_ref": "266474TP",
    "fm_measures": [
@@ -4179,6 +2592,7 @@
    "lon": -1.732406,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "f04ca4c9-40b2-431c-a944-863443457ac0",
    "fm_ref": "2210TH",
    "fm_measures": [
@@ -4205,8 +2619,9 @@
    "river": "",
    "lat": 51.443713,
    "lon": -1.233251,
-   "edge_m": 1083,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "98e79ed7-ff97-4fdc-b51e-fede9c58d3bd",
    "fm_ref": null,
    "fm_measures": [],
@@ -4232,6 +2647,7 @@
    "lon": -1.388352,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": "d3e05235-64a2-4722-87cb-c600d7b745a6",
    "fm_ref": null,
    "fm_measures": [],
@@ -4255,8 +2671,9 @@
    "river": "",
    "lat": 51.512065,
    "lon": -1.263663,
-   "edge_m": 3260,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "d5c23833-2fa2-487c-a7ed-4a13137f5764",
    "fm_ref": null,
    "fm_measures": [],
@@ -4275,53 +2692,6 @@
    "active": true
   },
   {
-   "key": "2540d058-0424-480e-89fc-7247844e1801",
-   "label": "Melksham Clackers",
-   "river": "Clackers Brook",
-   "lat": 51.369706,
-   "lon": -2.116173,
-   "edge_m": 8396,
-   "area": "margin",
-   "hydro_ref": "2540d058-0424-480e-89fc-7247844e1801",
-   "fm_ref": "531188",
-   "fm_measures": [
-    "531188-level-stage-i-15_min-m",
-    "531188-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "2540d058-0424-480e-89fc-7247844e1801-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "fda551e9-8f26-4d11-ae47-fcd8ef5cfaf5",
-   "label": "Melksham Gate",
-   "river": "",
-   "lat": 51.377055,
-   "lon": -2.13803,
-   "edge_m": 9783,
-   "area": "margin",
-   "hydro_ref": "fda551e9-8f26-4d11-ae47-fcd8ef5cfaf5",
-   "fm_ref": "53145",
-   "fm_measures": [
-    "53145-level-stage-i-15_min-mAOD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "fda551e9-8f26-4d11-ae47-fcd8ef5cfaf5-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-11-16T07:00:00Z",
-   "active": true
-  },
-  {
    "key": "94aba516-9d33-4429-af8c-d28542708f5a_SU38_72B",
    "label": "Mile End, Chalk",
    "river": "",
@@ -4329,6 +2699,7 @@
    "lon": -1.523046,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "94aba516-9d33-4429-af8c-d28542708f5a_SU38_72B",
    "fm_ref": null,
    "fm_measures": [],
@@ -4354,6 +2725,7 @@
    "lon": -1.523046,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "94aba516-9d33-4429-af8c-d28542708f5a",
    "fm_ref": null,
    "fm_measures": [],
@@ -4379,6 +2751,7 @@
    "lon": -1.004792,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Foudry Brook (West End Brook to M4)",
    "hydro_ref": "81bd7641-67c4-4e87-8a6a-81d5c53bebe8",
    "fm_ref": null,
    "fm_measures": [],
@@ -4398,8 +2771,9 @@
    "river": "",
    "lat": 51.525854,
    "lon": -1.290756,
-   "edge_m": 2571,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "9b6e69d3-004b-4359-bc10-67f6d51b0562",
    "fm_ref": null,
    "fm_measures": [],
@@ -4414,27 +2788,6 @@
    "active": true
   },
   {
-   "key": "512d9b9e-3287-4d76-92d9-f3ab2dcbd1b7",
-   "label": "Netherton Valley",
-   "river": "",
-   "lat": 51.309202,
-   "lon": -1.460017,
-   "edge_m": 3832,
-   "area": "margin",
-   "hydro_ref": "512d9b9e-3287-4d76-92d9-f3ab2dcbd1b7",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "512d9b9e-3287-4d76-92d9-f3ab2dcbd1b7-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-22T09:10:54Z",
-   "active": false
-  },
-  {
    "key": "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a",
    "label": "Newbury",
    "river": "",
@@ -4442,6 +2795,7 @@
    "lon": -1.280274,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a",
    "fm_ref": null,
    "fm_measures": [],
@@ -4467,6 +2821,7 @@
    "lon": -1.323874,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": null,
    "fm_ref": "2250TH",
    "fm_measures": [
@@ -4486,6 +2841,7 @@
    "lon": -1.523039,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "603ec6e7-83fe-403c-a534-b06118e4ecc5_SU37_62A",
    "fm_ref": null,
    "fm_measures": [],
@@ -4511,6 +2867,7 @@
    "lon": -1.523039,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "603ec6e7-83fe-403c-a534-b06118e4ecc5_SU37_62B",
    "fm_ref": null,
    "fm_measures": [],
@@ -4536,6 +2893,7 @@
    "lon": -1.424712,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "38a4015b-0b17-42f4-b595-af7d2144e96e",
    "fm_ref": null,
    "fm_measures": [],
@@ -4561,6 +2919,7 @@
    "lon": -1.424548,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67A",
    "fm_ref": null,
    "fm_measures": [],
@@ -4586,6 +2945,7 @@
    "lon": -1.424548,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "38a4015b-0b17-42f4-b595-af7d2144e96e_SU48_67B",
    "fm_ref": null,
    "fm_measures": [],
@@ -4604,31 +2964,6 @@
    "active": true
   },
   {
-   "key": "c89d57ed-e3aa-4931-820f-0ee58142ae44",
-   "label": "North Newnton",
-   "river": "Woodborough Stream",
-   "lat": 51.31718,
-   "lon": -1.815991,
-   "edge_m": 6071,
-   "area": "margin",
-   "hydro_ref": "c89d57ed-e3aa-4931-820f-0ee58142ae44",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "c89d57ed-e3aa-4931-820f-0ee58142ae44-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "c89d57ed-e3aa-4931-820f-0ee58142ae44-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T22:00:00Z",
-   "active": true
-  },
-  {
    "key": "f8e974b6-e0b7-4729-8249-09f173395a42",
    "label": "Northfield Farm",
    "river": "Groundwater Level",
@@ -4636,6 +2971,7 @@
    "lon": -1.436751,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "f8e974b6-e0b7-4729-8249-09f173395a42",
    "fm_ref": "SU37_63",
    "fm_measures": [
@@ -4664,6 +3000,7 @@
    "lon": -1.386098,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "4933085b-e103-4f00-ae45-d95f8f20bc87",
    "fm_ref": null,
    "fm_measures": [],
@@ -4682,31 +3019,6 @@
    "active": true
   },
   {
-   "key": "d5942260-0c0e-403e-a1eb-b27746c13b05",
-   "label": "Oakley",
-   "river": "",
-   "lat": 51.254924,
-   "lon": -1.184521,
-   "edge_m": 3530,
-   "area": "margin",
-   "hydro_ref": "d5942260-0c0e-403e-a1eb-b27746c13b05",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "d5942260-0c0e-403e-a1eb-b27746c13b05-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "d5942260-0c0e-403e-a1eb-b27746c13b05-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-07T09:00:00Z",
-   "active": true
-  },
-  {
    "key": "c46dd2a3-5189-4c1f-b7ad-6f471ff3e6eb",
    "label": "Ogbourne",
    "river": "",
@@ -4714,6 +3026,7 @@
    "lon": -1.721421,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "c46dd2a3-5189-4c1f-b7ad-6f471ff3e6eb",
    "fm_ref": null,
    "fm_measures": [],
@@ -4739,6 +3052,7 @@
    "lon": -1.427986,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": "5c905251-f1e8-4326-b38b-3957ce860cd9",
    "fm_ref": null,
    "fm_measures": [],
@@ -4757,27 +3071,6 @@
    "active": true
   },
   {
-   "key": "26e31337-6c25-495e-a741-884a6ebbe876",
-   "label": "Old Rectory Monk Sherborne",
-   "river": "",
-   "lat": 51.308012,
-   "lon": -1.128204,
-   "edge_m": 2552,
-   "area": "margin",
-   "hydro_ref": "26e31337-6c25-495e-a741-884a6ebbe876",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "26e31337-6c25-495e-a741-884a6ebbe876-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T12:30:00Z",
-   "active": false
-  },
-  {
    "key": "4e421dee-2794-410a-87ae-ad9c37e0f18d",
    "label": "Old School House",
    "river": "",
@@ -4785,6 +3078,7 @@
    "lon": -1.6325,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Dun",
    "hydro_ref": "4e421dee-2794-410a-87ae-ad9c37e0f18d",
    "fm_ref": null,
    "fm_measures": [],
@@ -4799,80 +3093,14 @@
    "active": false
   },
   {
-   "key": "4614dc20-f840-4eb1-bea3-4f18c6f27f94",
-   "label": "Orchard Dene Cottage",
-   "river": "",
-   "lat": 51.570389,
-   "lon": -1.230834,
-   "edge_m": 8916,
-   "area": "margin",
-   "hydro_ref": "4614dc20-f840-4eb1-bea3-4f18c6f27f94",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "4614dc20-f840-4eb1-bea3-4f18c6f27f94-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-19T13:23:21Z",
-   "active": true
-  },
-  {
-   "key": "5e8b9475-5fbe-4cd0-ba9e-5ca2c8f4c782",
-   "label": "Overton Road",
-   "river": "",
-   "lat": 51.219005,
-   "lon": -1.261044,
-   "edge_m": 8844,
-   "area": "margin",
-   "hydro_ref": "5e8b9475-5fbe-4cd0-ba9e-5ca2c8f4c782",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "5e8b9475-5fbe-4cd0-ba9e-5ca2c8f4c782-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T10:45:28Z",
-   "active": false
-  },
-  {
-   "key": "235ba806-c525-433a-b72c-1945d924b24e",
-   "label": "Pack Lane Kempshott",
-   "river": "",
-   "lat": 51.251229,
-   "lon": -1.134436,
-   "edge_m": 4669,
-   "area": "margin",
-   "hydro_ref": "235ba806-c525-433a-b72c-1945d924b24e",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "235ba806-c525-433a-b72c-1945d924b24e-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "235ba806-c525-433a-b72c-1945d924b24e-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T21:00:00Z",
-   "active": true
-  },
-  {
    "key": "d65f7681-89ab-4aff-9c42-59da80eb5120",
    "label": "Pangbourne",
    "river": "River Pang",
    "lat": 51.484617,
    "lon": -1.087613,
-   "edge_m": 4173,
+   "edge_m": 0,
    "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "d65f7681-89ab-4aff-9c42-59da80eb5120",
    "fm_ref": "2190TH",
    "fm_measures": [
@@ -4901,6 +3129,7 @@
    "lon": -1.418756,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "fa731663-9fdd-4835-8d3a-82f6b14b3780",
    "fm_ref": null,
    "fm_measures": [],
@@ -4922,6 +3151,7 @@
    "lon": -1.337136,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "76ce5f36-7840-488a-a7ee-1cebf5f6f157",
    "fm_ref": null,
    "fm_measures": [],
@@ -4940,30 +3170,6 @@
    "active": true
   },
   {
-   "key": "08ed9ff4-21b8-48be-b330-17e423fc40c8",
-   "label": "Pewsey",
-   "river": "River Avon",
-   "lat": 51.339928,
-   "lon": -1.765109,
-   "edge_m": 3832,
-   "area": "margin",
-   "hydro_ref": "08ed9ff4-21b8-48be-b330-17e423fc40c8",
-   "fm_ref": "E18197",
-   "fm_measures": [
-    "E18197-level-stage-i-15_min-m",
-    "E18197-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "08ed9ff4-21b8-48be-b330-17e423fc40c8-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "3175b87a-fb61-46c7-a5e9-26665b3e5a8e",
    "label": "Pit King Farm",
    "river": "",
@@ -4971,6 +3177,7 @@
    "lon": -1.348523,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "3175b87a-fb61-46c7-a5e9-26665b3e5a8e",
    "fm_ref": null,
    "fm_measures": [],
@@ -4985,27 +3192,6 @@
    "active": false
   },
   {
-   "key": "8e40aec5-ee85-4aa8-b7a6-3adb991d0a19",
-   "label": "Polhampton Lodge Cottage",
-   "river": "",
-   "lat": 51.291415,
-   "lon": -1.264902,
-   "edge_m": 1421,
-   "area": "margin",
-   "hydro_ref": "8e40aec5-ee85-4aa8-b7a6-3adb991d0a19",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "8e40aec5-ee85-4aa8-b7a6-3adb991d0a19-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T10:26:56Z",
-   "active": false
-  },
-  {
    "key": "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61A",
    "label": "Poors Furze A Upper Greensands",
    "river": "",
@@ -5013,6 +3199,7 @@
    "lon": -1.484636,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61A",
    "fm_ref": null,
    "fm_measures": [],
@@ -5038,6 +3225,7 @@
    "lon": -1.484724,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "678e468b-1f03-4a3d-a8fc-94e933176cea_SU37_61B",
    "fm_ref": null,
    "fm_measures": [],
@@ -5063,6 +3251,7 @@
    "lon": -1.724289,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "54a2c462-fc61-49fb-affb-9d80607588c5",
    "fm_ref": "2219TH",
    "fm_measures": [
@@ -5091,6 +3280,7 @@
    "lon": -1.627911,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "e62a8c48-6bc6-43a5-8d37-afbd56eaf4b0",
    "fm_ref": null,
    "fm_measures": [],
@@ -5105,29 +3295,6 @@
    "active": false
   },
   {
-   "key": "b5cd6c18-30ac-40fb-bec9-ec56e61f92a7",
-   "label": "Pyotts Bridge",
-   "river": "River Loddon",
-   "lat": 51.278458,
-   "lon": -1.045536,
-   "edge_m": 5799,
-   "area": "margin",
-   "hydro_ref": "b5cd6c18-30ac-40fb-bec9-ec56e61f92a7",
-   "fm_ref": "2401TH",
-   "fm_measures": [
-    "2401TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "b5cd6c18-30ac-40fb-bec9-ec56e61f92a7-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "f6bf3048-69cd-4be9-9a11-d7ee3193e611",
    "label": "Rabley Wood",
    "river": "",
@@ -5135,6 +3302,7 @@
    "lon": -1.70929,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Marlborough to Hungerford)",
    "hydro_ref": "f6bf3048-69cd-4be9-9a11-d7ee3193e611",
    "fm_ref": null,
    "fm_measures": [],
@@ -5160,6 +3328,7 @@
    "lon": -1.473254,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": "edb6a162-cf97-4086-8c7f-e19d42749717",
    "fm_ref": null,
    "fm_measures": [],
@@ -5181,64 +3350,11 @@
    "lon": -0.937391,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Kennet (Sheffield Bottom to Reading)",
    "hydro_ref": null,
    "fm_ref": "270400TP",
    "fm_measures": [
     "270400TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "E11480",
-   "label": "Rainfall station",
-   "river": "",
-   "lat": 51.253545,
-   "lon": -1.255547,
-   "edge_m": 5097,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "E11480",
-   "fm_measures": [
-    "E11480-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "249744TP",
-   "label": "Rainfall station",
-   "river": "",
-   "lat": 51.568666,
-   "lon": -1.811661,
-   "edge_m": 6075,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "249744TP",
-   "fm_measures": [
-    "249744TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "E14080",
-   "label": "Rainfall station",
-   "river": "",
-   "lat": 51.252655,
-   "lon": -1.256994,
-   "edge_m": 5213,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "E14080",
-   "fm_measures": [
-    "E14080-rainfall-tipping_bucket_raingauge-t-15_min-mm"
    ],
    "match": "live only",
    "measures": [],
@@ -5253,6 +3369,7 @@
    "lon": -1.724504,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": null,
    "fm_ref": "266474TP_TEMPNo",
    "fm_measures": [
@@ -5271,6 +3388,7 @@
    "lon": -1.724504,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": null,
    "fm_ref": "266523",
    "fm_measures": [
@@ -5289,6 +3407,7 @@
    "lon": -1.048842,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Kennet (Sheffield Bottom to Reading)",
    "hydro_ref": null,
    "fm_ref": "2292BTH",
    "fm_measures": [
@@ -5311,6 +3430,7 @@
    "lon": -0.937874,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Kennet (Sheffield Bottom to Reading)",
    "hydro_ref": "0a37c7cf-0c60-4024-a5ef-b9c6c7c14600",
    "fm_ref": "270397",
    "fm_measures": [
@@ -5327,34 +3447,14 @@
    "active": true
   },
   {
-   "key": "541c5b1e-d3b0-4008-83c7-0e371be98d6c",
-   "label": "Ridgeway",
-   "river": "",
-   "lat": 51.273055,
-   "lon": -1.297292,
-   "edge_m": 3683,
-   "area": "margin",
-   "hydro_ref": "541c5b1e-d3b0-4008-83c7-0e371be98d6c",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "541c5b1e-d3b0-4008-83c7-0e371be98d6c-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73A",
    "label": "Ridgeway Down A",
    "river": "",
    "lat": 51.558259,
    "lon": -1.384807,
-   "edge_m": 1282,
-   "area": "margin",
+   "edge_m": 159,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73A",
    "fm_ref": null,
    "fm_measures": [],
@@ -5378,8 +3478,9 @@
    "river": "",
    "lat": 51.558259,
    "lon": -1.384807,
-   "edge_m": 1282,
-   "area": "margin",
+   "edge_m": 159,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "bd3763f5-6347-4c81-b213-2a1eb011d2fe_SU48_73B",
    "fm_ref": null,
    "fm_measures": [],
@@ -5398,31 +3499,6 @@
    "active": true
   },
   {
-   "key": "ded80222-0101-40fd-96d7-6ed8b8ac612e",
-   "label": "Riseley Mill",
-   "river": "",
-   "lat": 51.356935,
-   "lon": -0.943303,
-   "edge_m": 3908,
-   "area": "margin",
-   "hydro_ref": "ded80222-0101-40fd-96d7-6ed8b8ac612e",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "ded80222-0101-40fd-96d7-6ed8b8ac612e-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "ded80222-0101-40fd-96d7-6ed8b8ac612e-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T05:00:00Z",
-   "active": true
-  },
-  {
    "key": "ebe50755-be7d-4b06-aa5d-9e518f5b715e",
    "label": "Rockley",
    "river": "",
@@ -5430,6 +3506,7 @@
    "lon": -1.76348,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "ebe50755-be7d-4b06-aa5d-9e518f5b715e",
    "fm_ref": null,
    "fm_measures": [],
@@ -5448,103 +3525,14 @@
    "active": true
   },
   {
-   "key": "a079c9b2-2e79-45d5-ac50-e10faee8b6ea",
-   "label": "Rodbourne",
-   "river": "River Ray",
-   "lat": 51.572047,
-   "lon": -1.817491,
-   "edge_m": 6375,
-   "area": "margin",
-   "hydro_ref": "a079c9b2-2e79-45d5-ac50-e10faee8b6ea",
-   "fm_ref": "0319TH",
-   "fm_measures": [
-    "0319TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "a079c9b2-2e79-45d5-ac50-e10faee8b6ea-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "59c0dc08-984c-44d5-aa8a-7ffc10494a2d",
-   "label": "Royal Wootton Bassett",
-   "river": "",
-   "lat": 51.530414,
-   "lon": -1.896266,
-   "edge_m": 3909,
-   "area": "margin",
-   "hydro_ref": "59c0dc08-984c-44d5-aa8a-7ffc10494a2d",
-   "fm_ref": "53103",
-   "fm_measures": [
-    "53103-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "59c0dc08-984c-44d5-aa8a-7ffc10494a2d-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "3ca7e57e-7450-47c8-81e5-1c9ec3438050",
-   "label": "Rushey Platt",
-   "river": "River Ray",
-   "lat": 51.553592,
-   "lon": -1.803142,
-   "edge_m": 4506,
-   "area": "margin",
-   "hydro_ref": "3ca7e57e-7450-47c8-81e5-1c9ec3438050",
-   "fm_ref": "0311TH",
-   "fm_measures": [
-    "0311TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "3ca7e57e-7450-47c8-81e5-1c9ec3438050-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "3fecc548-0328-4f27-8de1-8610f98a275b",
-   "label": "Rushmore Down",
-   "river": "",
-   "lat": 51.28983,
-   "lon": -1.491507,
-   "edge_m": 6613,
-   "area": "margin",
-   "hydro_ref": "3fecc548-0328-4f27-8de1-8610f98a275b",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "3fecc548-0328-4f27-8de1-8610f98a275b-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-14T08:02:05Z",
-   "active": false
-  },
-  {
    "key": "7dec22ef-c5ba-4d2a-bfa9-db83bd987ce4_SU58_88A",
    "label": "Salt Box A Chalk",
    "river": "",
    "lat": 51.551636,
    "lon": -1.265044,
-   "edge_m": 5779,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "7dec22ef-c5ba-4d2a-bfa9-db83bd987ce4_SU58_88A",
    "fm_ref": null,
    "fm_measures": [],
@@ -5568,8 +3556,9 @@
    "river": "",
    "lat": 51.551636,
    "lon": -1.265044,
-   "edge_m": 5779,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "7dec22ef-c5ba-4d2a-bfa9-db83bd987ce4_SU58_88B",
    "fm_ref": null,
    "fm_measures": [],
@@ -5595,6 +3584,7 @@
    "lon": -1.530183,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Shalbourne (source to Kennet at Hungerford)",
    "hydro_ref": "0b2d7e86-8de9-4f00-9b44-ca496a026750",
    "fm_ref": "267661TP",
    "fm_measures": [
@@ -5618,6 +3608,7 @@
    "lon": -1.321048,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "a7709ed1-2912-4369-b70e-b9e78568408e",
    "fm_ref": "2270_w1TH",
    "fm_measures": [
@@ -5641,124 +3632,6 @@
    "active": true
   },
   {
-   "key": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w2TH",
-   "label": "Sheepbridge",
-   "river": "River Loddon",
-   "lat": 51.381826,
-   "lon": -0.966655,
-   "edge_m": 1242,
-   "area": "margin",
-   "hydro_ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w2TH",
-   "fm_ref": "2420_w2TH",
-   "fm_measures": [
-    "2420_w2TH-flow--i-15_min-m3_s",
-    "2420_w2TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w2TH-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH",
-   "label": "Sheepbridge",
-   "river": "River Loddon",
-   "lat": 51.381826,
-   "lon": -0.966655,
-   "edge_m": 1242,
-   "area": "margin",
-   "hydro_ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH",
-   "fm_ref": "2421TH",
-   "fm_measures": [
-    "2421TH-level-downstage-i-15_min-mASD",
-    "2421TH-level-height-i-15_min-mASD",
-    "2421TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "name+distance",
-   "measures": [
-    {
-     "id": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-11-15T09:30:00Z",
-   "active": true
-  },
-  {
-   "key": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH",
-   "label": "Sheepbridge Weir",
-   "river": "River Loddon",
-   "lat": 51.381826,
-   "lon": -0.966655,
-   "edge_m": 1242,
-   "area": "margin",
-   "hydro_ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH",
-   "fm_ref": "2420_w1TH",
-   "fm_measures": [
-    "2420_w1TH-flow--i-15_min-m3_s",
-    "2420_w1TH-level-stage-i-15_min----",
-    "2420_w1TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH",
-   "label": "Sheepbridge Weir 1",
-   "river": "River Loddon",
-   "lat": 51.381826,
-   "lon": -0.96664,
-   "edge_m": 1243,
-   "area": "margin",
-   "hydro_ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH",
-   "fm_ref": "2420_TH",
-   "fm_measures": [
-    "2420_TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "distance",
-   "measures": [
-    {
-     "id": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-11-15T09:30:00Z",
-   "active": true
-  },
-  {
-   "key": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH",
-   "label": "Sheepbridge Weir 2",
-   "river": "River Loddon",
-   "lat": 51.382353,
-   "lon": -0.966284,
-   "edge_m": 1217,
-   "area": "margin",
-   "hydro_ref": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-11-15T09:30:00Z",
-   "active": true
-  },
-  {
    "key": "97bc11a9-6dc2-48b5-9308-a897fac1b583",
    "label": "Sheepwash",
    "river": "",
@@ -5766,6 +3639,7 @@
    "lon": -1.322746,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Enborne (downstream A34 to Burghclere Brook)",
    "hydro_ref": "97bc11a9-6dc2-48b5-9308-a897fac1b583",
    "fm_ref": null,
    "fm_measures": [],
@@ -5787,6 +3661,7 @@
    "lon": -1.475342,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Middle Kennet (Hungerford to Newbury)",
    "hydro_ref": "a25a516b-596b-4b82-9b32-ee25a4104248",
    "fm_ref": null,
    "fm_measures": [],
@@ -5805,49 +3680,6 @@
    "active": false
   },
   {
-   "key": "491e368b-0d38-4e11-adc0-0079b7ed8125",
-   "label": "Sindlesham Mill",
-   "river": "River Loddon",
-   "lat": 51.42639,
-   "lon": -0.898551,
-   "edge_m": 2676,
-   "area": "margin",
-   "hydro_ref": "491e368b-0d38-4e11-adc0-0079b7ed8125",
-   "fm_ref": "2481TH",
-   "fm_measures": [
-    "2481TH-level-downstage-i-15_min-mASD",
-    "2481TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "491e368b-0d38-4e11-adc0-0079b7ed8125-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "2482TH",
-   "label": "Sindlesham Mill FD",
-   "river": "",
-   "lat": 51.426566,
-   "lon": -0.898115,
-   "edge_m": 2696,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "2482TH",
-   "fm_measures": [
-    "2482TH-level-downstage-i-15_min-mAOD",
-    "2482TH-level-stage-i-15_min-mAOD"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "30cc4d89-92fb-42c0-b35e-9e1de66b75f4",
    "label": "Soke Road",
    "river": "",
@@ -5855,6 +3687,7 @@
    "lon": -1.114831,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "West End Brook (tributary of Foudry Brook)",
    "hydro_ref": "30cc4d89-92fb-42c0-b35e-9e1de66b75f4",
    "fm_ref": null,
    "fm_measures": [],
@@ -5880,6 +3713,7 @@
    "lon": -1.431063,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_85A",
    "fm_ref": null,
    "fm_measures": [],
@@ -5905,6 +3739,7 @@
    "lon": -1.431063,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_85B",
    "fm_ref": null,
    "fm_measures": [],
@@ -5930,6 +3765,7 @@
    "lon": -1.449595,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2123e3d3-f508-4be6-a93b-0c672a97d6b0_SU38_38A",
    "fm_ref": null,
    "fm_measures": [],
@@ -5955,6 +3791,7 @@
    "lon": -1.449595,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2123e3d3-f508-4be6-a93b-0c672a97d6b0SU38_38B",
    "fm_ref": null,
    "fm_measures": [],
@@ -5973,138 +3810,6 @@
    "active": true
   },
   {
-   "key": "a402178b-2de9-4436-b51b-d2fb92296357_90125211",
-   "label": "Southgrove Corner Chalk",
-   "river": "",
-   "lat": 51.328313,
-   "lon": -1.678868,
-   "edge_m": 2104,
-   "area": "margin",
-   "hydro_ref": "a402178b-2de9-4436-b51b-d2fb92296357_90125211",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "a402178b-2de9-4436-b51b-d2fb92296357_90125211-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-20T14:36:30Z",
-   "active": false
-  },
-  {
-   "key": "a402178b-2de9-4436-b51b-d2fb92296357_91225210",
-   "label": "Southgrove Corner Greensand",
-   "river": "",
-   "lat": 51.328349,
-   "lon": -1.678853,
-   "edge_m": 2100,
-   "area": "margin",
-   "hydro_ref": "a402178b-2de9-4436-b51b-d2fb92296357_91225210",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "a402178b-2de9-4436-b51b-d2fb92296357_91225210-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-20T14:37:50Z",
-   "active": false
-  },
-  {
-   "key": "c44a8470-c64a-41ad-a67e-4917913049a9",
-   "label": "Southwood Farm",
-   "river": "",
-   "lat": 51.22592,
-   "lon": -1.159643,
-   "edge_m": 6906,
-   "area": "margin",
-   "hydro_ref": "c44a8470-c64a-41ad-a67e-4917913049a9",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "c44a8470-c64a-41ad-a67e-4917913049a9-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T09:45:11Z",
-   "active": false
-  },
-  {
-   "key": "a0d13219-d90f-4071-bda7-b43bda9d81e7",
-   "label": "Springfield Road",
-   "river": "",
-   "lat": 51.587082,
-   "lon": -1.412131,
-   "edge_m": 3232,
-   "area": "margin",
-   "hydro_ref": "a0d13219-d90f-4071-bda7-b43bda9d81e7",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "a0d13219-d90f-4071-bda7-b43bda9d81e7-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-18T11:24:16Z",
-   "active": true
-  },
-  {
-   "key": "feb98f04-93df-44ec-b0b3-9b81fb23f7e7",
-   "label": "St Mary Bourne",
-   "river": "Bourne Rivulet",
-   "lat": 51.251651,
-   "lon": -1.396858,
-   "edge_m": 6784,
-   "area": "margin",
-   "hydro_ref": "feb98f04-93df-44ec-b0b3-9b81fb23f7e7",
-   "fm_ref": "E13880",
-   "fm_measures": [
-    "E13880-level-stage-i-15_min-mAOD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "feb98f04-93df-44ec-b0b3-9b81fb23f7e7-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-11-27T09:30:00Z",
-   "active": true
-  },
-  {
-   "key": "00beb144-6eff-4ad8-8a7c-fe7049602a6d",
-   "label": "St Mary Bourne",
-   "river": "",
-   "lat": 51.243244,
-   "lon": -1.391753,
-   "edge_m": 7664,
-   "area": "margin",
-   "hydro_ref": "00beb144-6eff-4ad8-8a7c-fe7049602a6d",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "00beb144-6eff-4ad8-8a7c-fe7049602a6d-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "00beb144-6eff-4ad8-8a7c-fe7049602a6d-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-07T06:00:00Z",
-   "active": true
-  },
-  {
    "key": "d3146eff-f5f7-4bc5-b6d4-488b39e837f4",
    "label": "Stancombe Farm",
    "river": "",
@@ -6112,6 +3817,7 @@
    "lon": -1.492082,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "d3146eff-f5f7-4bc5-b6d4-488b39e837f4",
    "fm_ref": null,
    "fm_measures": [],
@@ -6130,104 +3836,6 @@
    "active": true
   },
   {
-   "key": "da800212-08da-488a-9bf3-afcad2aec991_260221TP",
-   "label": "Stanford",
-   "river": "",
-   "lat": 51.633999,
-   "lon": -1.505817,
-   "edge_m": 6784,
-   "area": "margin",
-   "hydro_ref": "da800212-08da-488a-9bf3-afcad2aec991_260221TP",
-   "fm_ref": "260221TP",
-   "fm_measures": [
-    "260221TP-rainfall-tipping_bucket_raingauge-t-15_min-mm"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "da800212-08da-488a-9bf3-afcad2aec991_260221TP-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "7df8181b-8b61-44f8-a78b-f652c8cda15a",
-   "label": "Stanford Vale",
-   "river": "River Ock",
-   "lat": 51.631705,
-   "lon": -1.505539,
-   "edge_m": 6547,
-   "area": "margin",
-   "hydro_ref": "7df8181b-8b61-44f8-a78b-f652c8cda15a",
-   "fm_ref": "1745TH",
-   "fm_measures": [
-    "1745TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "7df8181b-8b61-44f8-a78b-f652c8cda15a-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "09aaf1dd-28ea-4230-9670-7709ee7aa970",
-   "label": "Stanley",
-   "river": "River Marden",
-   "lat": 51.455677,
-   "lon": -2.06563,
-   "edge_m": 8825,
-   "area": "margin",
-   "hydro_ref": "09aaf1dd-28ea-4230-9670-7709ee7aa970",
-   "fm_ref": "53132",
-   "fm_measures": [
-    "53132-level-stage-i-15_min-m",
-    "53132-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "09aaf1dd-28ea-4230-9670-7709ee7aa970-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "09aaf1dd-28ea-4230-9670-7709ee7aa970-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "f138aa07-8c41-4254-89b0-0f2f0950ded3",
-   "label": "Steventon",
-   "river": "Ginge Brook",
-   "lat": 51.621222,
-   "lon": -1.323577,
-   "edge_m": 9425,
-   "area": "margin",
-   "hydro_ref": "f138aa07-8c41-4254-89b0-0f2f0950ded3",
-   "fm_ref": "1796TH",
-   "fm_measures": [
-    "1796TH-level-stage-i-15_min-mAOD",
-    "1796TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "f138aa07-8c41-4254-89b0-0f2f0950ded3-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "09b855df-25fa-40e0-b7c6-edd824490a63",
    "label": "Stock Lane",
    "river": "",
@@ -6235,6 +3843,7 @@
    "lon": -1.657788,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Aldbourne",
    "hydro_ref": "09b855df-25fa-40e0-b7c6-edd824490a63",
    "fm_ref": null,
    "fm_measures": [],
@@ -6249,34 +3858,14 @@
    "active": true
   },
   {
-   "key": "051f8a62-7bbf-4589-bf15-89652f15bfd1",
-   "label": "Stokehill Farm",
-   "river": "",
-   "lat": 51.26,
-   "lon": -1.437377,
-   "edge_m": 6916,
-   "area": "margin",
-   "hydro_ref": "051f8a62-7bbf-4589-bf15-89652f15bfd1",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "051f8a62-7bbf-4589-bf15-89652f15bfd1-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-16T07:32:48Z",
-   "active": false
-  },
-  {
    "key": "3b604eeb-b8d4-4ceb-bb09-659806a4085c",
    "label": "Stratfield Saye",
    "river": "",
    "lat": 51.347976,
    "lon": -1.041293,
    "edge_m": 257,
-   "area": "margin",
+   "area": "kennet",
+   "sub": "Silchester Brook",
    "hydro_ref": "3b604eeb-b8d4-4ceb-bb09-659806a4085c",
    "fm_ref": null,
    "fm_measures": [],
@@ -6300,8 +3889,9 @@
    "river": "Sulham Brook",
    "lat": 51.462011,
    "lon": -1.077124,
-   "edge_m": 1707,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Sulham Brook",
    "hydro_ref": "39be536f-3a1e-4e0f-ae87-afb319334700",
    "fm_ref": "2195TH",
    "fm_measures": [
@@ -6319,171 +3909,14 @@
    "active": true
   },
   {
-   "key": "2f71728b-64fa-48f3-b31b-4a07e4b0dfcb",
-   "label": "Summerdown Farm",
-   "river": "",
-   "lat": 51.297305,
-   "lon": -1.687288,
-   "edge_m": 5425,
-   "area": "margin",
-   "hydro_ref": "2f71728b-64fa-48f3-b31b-4a07e4b0dfcb",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "2f71728b-64fa-48f3-b31b-4a07e4b0dfcb-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-20T14:17:17Z",
-   "active": false
-  },
-  {
-   "key": "4b92059c-195c-43bc-b22d-804281059921",
-   "label": "Swallowfield",
-   "river": "",
-   "lat": 51.375387,
-   "lon": -0.960478,
-   "edge_m": 1858,
-   "area": "margin",
-   "hydro_ref": "4b92059c-195c-43bc-b22d-804281059921",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "4b92059c-195c-43bc-b22d-804281059921-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "4b92059c-195c-43bc-b22d-804281059921-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T06:00:00Z",
-   "active": true
-  },
-  {
-   "key": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH",
-   "label": "Swallowfield",
-   "river": "River Blackwater",
-   "lat": 51.377373,
-   "lon": -0.951237,
-   "edge_m": 2265,
-   "area": "margin",
-   "hydro_ref": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH",
-   "fm_ref": "2469_w1TH",
-   "fm_measures": [
-    "2469_w1TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH",
-   "label": "Swallowfield",
-   "river": "Blackwater River",
-   "lat": 51.377417,
-   "lon": -0.95115,
-   "edge_m": 2266,
-   "area": "margin",
-   "hydro_ref": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-11-15T09:45:00Z",
-   "active": true
-  },
-  {
-   "key": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH",
-   "label": "Swallowfield Side Channel",
-   "river": "River Blackwater",
-   "lat": 51.37474,
-   "lon": -0.948424,
-   "edge_m": 2613,
-   "area": "margin",
-   "hydro_ref": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH",
-   "fm_ref": "2469_w2TH",
-   "fm_measures": [
-    "2469_w2TH-level-crest_tapping-i-15_min-mASD",
-    "2469_w2TH-level-downstage-i-15_min----",
-    "2469_w2TH-level-downstage-i-15_min-mASD",
-    "2469_w2TH-level-radar-i-15_min-mASD",
-    "2469_w2TH-level-stage-i-15_min----",
-    "2469_w2TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "ecc40362-51bd-44e5-9dd9-c117d26fdec5",
-   "label": "Swindon",
-   "river": "",
-   "lat": 51.572513,
-   "lon": -1.816753,
-   "edge_m": 6433,
-   "area": "margin",
-   "hydro_ref": "ecc40362-51bd-44e5-9dd9-c117d26fdec5",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "ecc40362-51bd-44e5-9dd9-c117d26fdec5-rainfall-t-900-mm-qualified",
-     "kind": "rain"
-    }
-   ],
-   "last": "2026-11-18T10:00:00Z",
-   "active": true
-  },
-  {
-   "key": "2605TH",
-   "label": "Taplow Control Structure",
-   "river": "",
-   "lat": 51.403494,
-   "lon": -0.836851,
-   "edge_m": 7640,
-   "area": "margin",
-   "hydro_ref": null,
-   "fm_ref": "2605TH",
-   "fm_measures": [
-    "2605TH-level-downstage-i-15_min-mAOD",
-    "2605TH-level-stage-i-15_min-mAOD"
-   ],
-   "match": "live only",
-   "measures": [],
-   "last": null,
-   "active": false
-  },
-  {
    "key": "722018ba-3640-48ae-bc63-e44aa5b2b99f",
    "label": "The Barracks",
    "river": "",
    "lat": 51.53107,
    "lon": -1.329238,
-   "edge_m": 1000,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "722018ba-3640-48ae-bc63-e44aa5b2b99f",
    "fm_ref": null,
    "fm_measures": [],
@@ -6502,29 +3935,6 @@
    "active": true
   },
   {
-   "key": "5044bcfc-400e-4583-8e30-7f138e5df99d",
-   "label": "The Brambles Bridge",
-   "river": "Queens Brook",
-   "lat": 51.377331,
-   "lon": -0.826364,
-   "edge_m": 9327,
-   "area": "margin",
-   "hydro_ref": "5044bcfc-400e-4583-8e30-7f138e5df99d",
-   "fm_ref": "2434TH",
-   "fm_measures": [
-    "2434TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "5044bcfc-400e-4583-8e30-7f138e5df99d-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T10:00:00Z",
-   "active": true
-  },
-  {
    "key": "99375eb8-3d1c-4fc1-8869-57e1e77da92d",
    "label": "The Firs",
    "river": "",
@@ -6532,6 +3942,7 @@
    "lon": -1.895055,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "99375eb8-3d1c-4fc1-8869-57e1e77da92d",
    "fm_ref": null,
    "fm_measures": [],
@@ -6553,6 +3964,7 @@
    "lon": -1.066939,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Kennet (Sheffield Bottom to Reading)",
    "hydro_ref": "0d1806ff-4d8e-4617-a76d-41b22546401c",
    "fm_ref": "2290TH",
    "fm_measures": [
@@ -6579,6 +3991,7 @@
    "lon": -1.918069,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "7e936570-54cc-4a55-9a28-6d4e9c62b296",
    "fm_ref": null,
    "fm_measures": [],
@@ -6602,8 +4015,9 @@
    "river": "River Pang",
    "lat": 51.46837,
    "lon": -1.085417,
-   "edge_m": 2612,
+   "edge_m": 0,
    "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "5f011b48-4b3c-47eb-bcd7-e4425cdc3985",
    "fm_ref": "2180TH",
    "fm_measures": [
@@ -6621,30 +4035,6 @@
    "active": true
   },
   {
-   "key": "b6f43535-37dc-4013-9a90-9022418ee382",
-   "label": "Tidworth Manor Bridge",
-   "river": "River Bourne",
-   "lat": 51.242206,
-   "lon": -1.66232,
-   "edge_m": 9372,
-   "area": "margin",
-   "hydro_ref": "b6f43535-37dc-4013-9a90-9022418ee382",
-   "fm_ref": "43157",
-   "fm_measures": [
-    "43157-level-stage-i-15_min-m",
-    "43157-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "b6f43535-37dc-4013-9a90-9022418ee382-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "1184cc5d-5b6d-4171-8e75-2cc7c994475a",
    "label": "Totterdown",
    "river": "",
@@ -6652,6 +4042,7 @@
    "lon": -1.793548,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "1184cc5d-5b6d-4171-8e75-2cc7c994475a",
    "fm_ref": null,
    "fm_measures": [],
@@ -6666,73 +4057,6 @@
    "active": false
   },
   {
-   "key": "8f464f47-e9d3-4cf7-a216-d8b067d4f615",
-   "label": "Twyford",
-   "river": "River Loddon",
-   "lat": 51.48475,
-   "lon": -0.880785,
-   "edge_m": 5163,
-   "area": "margin",
-   "hydro_ref": "8f464f47-e9d3-4cf7-a216-d8b067d4f615",
-   "fm_ref": "2490TH",
-   "fm_measures": [
-    "2490TH-flow--Mean-15_min-m3_s",
-    "2490TH-level-stage-i-15_min-m",
-    "2490TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "name+distance",
-   "measures": [
-    {
-     "id": "8f464f47-e9d3-4cf7-a216-d8b067d4f615-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w1TH",
-   "label": "Twyford Main",
-   "river": "River Loddon",
-   "lat": 51.482853,
-   "lon": -0.879881,
-   "edge_m": 5071,
-   "area": "margin",
-   "hydro_ref": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w1TH",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w1TH-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-11-15T09:30:00Z",
-   "active": true
-  },
-  {
-   "key": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w2TH",
-   "label": "Twyford Side",
-   "river": "River Loddon",
-   "lat": 51.483786,
-   "lon": -0.877741,
-   "edge_m": 5250,
-   "area": "margin",
-   "hydro_ref": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w2TH",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w2TH-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-11-15T09:30:00Z",
-   "active": true
-  },
-  {
    "key": "56eb0d2b-741f-4809-a549-238842eb6dbd",
    "label": "Uffcott",
    "river": "",
@@ -6740,6 +4064,7 @@
    "lon": -1.82555,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "56eb0d2b-741f-4809-a549-238842eb6dbd",
    "fm_ref": null,
    "fm_measures": [],
@@ -6758,125 +4083,6 @@
    "active": true
   },
   {
-   "key": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115406",
-   "label": "Upavaon Shallow",
-   "river": "",
-   "lat": 51.293964,
-   "lon": -1.805615,
-   "edge_m": 8721,
-   "area": "margin",
-   "hydro_ref": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115406",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115406-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-20T13:55:46Z",
-   "active": false
-  },
-  {
-   "key": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115405",
-   "label": "Upavon Deep",
-   "river": "",
-   "lat": 51.293964,
-   "lon": -1.805328,
-   "edge_m": 8725,
-   "area": "margin",
-   "hydro_ref": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115405",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115405-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-20T13:54:48Z",
-   "active": false
-  },
-  {
-   "key": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110",
-   "label": "Upavon East",
-   "river": "Hampshire Avon",
-   "lat": 51.302496,
-   "lon": -1.809868,
-   "edge_m": 7741,
-   "area": "margin",
-   "hydro_ref": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110",
-   "fm_ref": "43114",
-   "fm_measures": [
-    "43114-level-stage-i-15_min-m",
-    "43114-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T22:00:00Z",
-   "active": true
-  },
-  {
-   "key": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120",
-   "label": "Upavon West",
-   "river": "Hampshire Avon",
-   "lat": 51.302406,
-   "lon": -1.809839,
-   "edge_m": 7751,
-   "area": "margin",
-   "hydro_ref": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120",
-   "fm_ref": "43115",
-   "fm_measures": [
-    "43115-level-stage-i-15_min-m",
-    "43115-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120-level-i-900-m-qualified",
-     "kind": "level"
-    },
-    {
-     "id": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120-flow-i-900-m3s-qualified",
-     "kind": "flow"
-    }
-   ],
-   "last": "2026-12-14T22:00:00Z",
-   "active": true
-  },
-  {
-   "key": "e64670ff-e1ee-4d04-b4f4-9875ec34af21",
-   "label": "Upper Enham",
-   "river": "",
-   "lat": 51.247599,
-   "lon": -1.474035,
-   "edge_m": 9452,
-   "area": "margin",
-   "hydro_ref": "e64670ff-e1ee-4d04-b4f4-9875ec34af21",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "e64670ff-e1ee-4d04-b4f4-9875ec34af21-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T13:21:40Z",
-   "active": false
-  },
-  {
    "key": "e75ef433-d73b-4a10-b501-01d380549c9c_SU38_73B",
    "label": "Upper Lambourn, Chalk",
    "river": "",
@@ -6884,6 +4090,7 @@
    "lon": -1.551803,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "e75ef433-d73b-4a10-b501-01d380549c9c_SU38_73B",
    "fm_ref": null,
    "fm_measures": [],
@@ -6909,6 +4116,7 @@
    "lon": -1.550336,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "e75ef433-d73b-4a10-b501-01d380549c9c",
    "fm_ref": null,
    "fm_measures": [],
@@ -6927,38 +4135,14 @@
    "active": true
   },
   {
-   "key": "2f52aab6-4848-4ee9-a072-ec929e0a9ef2",
-   "label": "Vernham Dean",
-   "river": "",
-   "lat": 51.307117,
-   "lon": -1.511543,
-   "edge_m": 4546,
-   "area": "margin",
-   "hydro_ref": "2f52aab6-4848-4ee9-a072-ec929e0a9ef2",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "2f52aab6-4848-4ee9-a072-ec929e0a9ef2-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    },
-    {
-     "id": "2f52aab6-4848-4ee9-a072-ec929e0a9ef2-gw-logged-i-subdaily-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-12-14T21:02:05Z",
-   "active": true
-  },
-  {
    "key": "0961f944-6805-402f-9901-3b83d97c484a",
    "label": "Wanborough Plain A Upper Greensands",
    "river": "",
    "lat": 51.523941,
    "lon": -1.688248,
-   "edge_m": 232,
-   "area": "margin",
+   "edge_m": 233,
+   "area": "kennet",
+   "sub": "Aldbourne",
    "hydro_ref": "0961f944-6805-402f-9901-3b83d97c484a",
    "fm_ref": null,
    "fm_measures": [],
@@ -6978,8 +4162,9 @@
    "river": "",
    "lat": 51.523941,
    "lon": -1.688248,
-   "edge_m": 232,
-   "area": "margin",
+   "edge_m": 233,
+   "area": "kennet",
+   "sub": "Aldbourne",
    "hydro_ref": "f5878de6-68b5-4ba1-bbe2-df49b589e5a9",
    "fm_ref": null,
    "fm_measures": [],
@@ -6994,29 +4179,6 @@
    "active": false
   },
   {
-   "key": "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb",
-   "label": "Wantage",
-   "river": "Letcombe Brook",
-   "lat": 51.588848,
-   "lon": -1.431205,
-   "edge_m": 3365,
-   "area": "margin",
-   "hydro_ref": "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb",
-   "fm_ref": "1756TH",
-   "fm_measures": [
-    "1756TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75B",
    "label": "Warren Down, Chalk",
    "river": "",
@@ -7024,6 +4186,7 @@
    "lon": -1.449567,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75B",
    "fm_ref": null,
    "fm_measures": [],
@@ -7049,6 +4212,7 @@
    "lon": -1.449567,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "92865786-7c5c-49eb-b1da-447dcc57598e_SU38_75A",
    "fm_ref": null,
    "fm_measures": [],
@@ -7074,6 +4238,7 @@
    "lon": -1.348902,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Enborne (downstream A34 to Burghclere Brook)",
    "hydro_ref": "506c5443-4d61-45be-a59c-35039ef99771",
    "fm_ref": null,
    "fm_measures": [],
@@ -7099,6 +4264,7 @@
    "lon": -1.62907,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Aldbourne",
    "hydro_ref": "ead414df-153e-495c-938a-96a85655809a",
    "fm_ref": "SU27_119",
    "fm_measures": [
@@ -7126,6 +4292,7 @@
    "lon": -1.409783,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "274563e1-9a34-42b0-8722-4518c40dee10",
    "fm_ref": null,
    "fm_measures": [],
@@ -7140,34 +4307,14 @@
    "active": true
   },
   {
-   "key": "20673cda-5b8d-4798-82e4-f5a969888437",
-   "label": "West End Cottage",
-   "river": "",
-   "lat": 51.377612,
-   "lon": -1.952387,
-   "edge_m": 743,
-   "area": "margin",
-   "hydro_ref": "20673cda-5b8d-4798-82e4-f5a969888437",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "20673cda-5b8d-4798-82e4-f5a969888437-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-23T11:44:05Z",
-   "active": false
-  },
-  {
    "key": "6d7fdbb7-fd33-44fe-a747-f89768f7b64b",
    "label": "West Ilsley",
    "river": "",
    "lat": 51.543387,
    "lon": -1.343232,
-   "edge_m": 1354,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "6d7fdbb7-fd33-44fe-a747-f89768f7b64b",
    "fm_ref": "265038TP",
    "fm_measures": [
@@ -7184,137 +4331,6 @@
    "active": true
   },
   {
-   "key": "cd9c5af1-9d16-4ff5-997e-923ed9ad0dd1",
-   "label": "Westmill Bridge",
-   "river": "River Cole",
-   "lat": 51.616448,
-   "lon": -1.666745,
-   "edge_m": 7110,
-   "area": "margin",
-   "hydro_ref": "cd9c5af1-9d16-4ff5-997e-923ed9ad0dd1",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "cd9c5af1-9d16-4ff5-997e-923ed9ad0dd1-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": null,
-   "active": false
-  },
-  {
-   "key": "8d8ccc17-cc87-4c2d-997e-17c19fcde713",
-   "label": "Whistley Green",
-   "river": "",
-   "lat": 51.456786,
-   "lon": -0.861261,
-   "edge_m": 4844,
-   "area": "margin",
-   "hydro_ref": "8d8ccc17-cc87-4c2d-997e-17c19fcde713",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "8d8ccc17-cc87-4c2d-997e-17c19fcde713-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-02T08:55:42Z",
-   "active": false
-  },
-  {
-   "key": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801001",
-   "label": "Whitchurch Main",
-   "river": "River Test",
-   "lat": 51.228208,
-   "lon": -1.338332,
-   "edge_m": 9017,
-   "area": "margin",
-   "hydro_ref": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801001",
-   "fm_ref": "3422SO",
-   "fm_measures": [
-    "3422SO-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801001-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801007",
-   "label": "Whitchurch Side",
-   "river": "River Test",
-   "lat": 51.229205,
-   "lon": -1.338175,
-   "edge_m": 8907,
-   "area": "margin",
-   "hydro_ref": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801007",
-   "fm_ref": "3423SO",
-   "fm_measures": [
-    "3423SO-level-stage-i-15_min----",
-    "3423SO-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801007-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
-   "key": "02f97ee3-a843-4db3-a34d-62988f679994",
-   "label": "White Floods Stoke",
-   "river": "",
-   "lat": 51.257267,
-   "lon": -1.399579,
-   "edge_m": 6205,
-   "area": "margin",
-   "hydro_ref": "02f97ee3-a843-4db3-a34d-62988f679994",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "02f97ee3-a843-4db3-a34d-62988f679994-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-29T12:48:04Z",
-   "active": false
-  },
-  {
-   "key": "a235d3cc-eec8-4916-9fcb-4fae85e7eee3",
-   "label": "White Lane Oakley",
-   "river": "",
-   "lat": 51.27305,
-   "lon": -1.20642,
-   "edge_m": 2038,
-   "area": "margin",
-   "hydro_ref": "a235d3cc-eec8-4916-9fcb-4fae85e7eee3",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "a235d3cc-eec8-4916-9fcb-4fae85e7eee3-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-15T09:46:14Z",
-   "active": false
-  },
-  {
    "key": "2ea5ade7-2ef4-405e-ae2f-a025e1262648",
    "label": "Whitehouse",
    "river": "",
@@ -7322,6 +4338,7 @@
    "lon": -1.298207,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lambourn (Source to Newbury)",
    "hydro_ref": "2ea5ade7-2ef4-405e-ae2f-a025e1262648",
    "fm_ref": null,
    "fm_measures": [],
@@ -7343,6 +4360,7 @@
    "lon": -1.880961,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "11801449-adbb-4550-bf9e-e2d0315fd63b",
    "fm_ref": null,
    "fm_measures": [],
@@ -7364,6 +4382,7 @@
    "lon": -1.811566,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Og",
    "hydro_ref": "8b0dcf92-5644-41c9-a743-b72f0e0192f6",
    "fm_ref": null,
    "fm_measures": [],
@@ -7378,69 +4397,6 @@
    "active": true
   },
   {
-   "key": "29646287-721a-4c7f-9328-46ac1272cc64",
-   "label": "Wildhern",
-   "river": "",
-   "lat": 51.259362,
-   "lon": -1.494709,
-   "edge_m": 8623,
-   "area": "margin",
-   "hydro_ref": "29646287-721a-4c7f-9328-46ac1272cc64",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "29646287-721a-4c7f-9328-46ac1272cc64-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-14T07:51:05Z",
-   "active": false
-  },
-  {
-   "key": "22c72434-640c-4514-9865-19aadacd620c",
-   "label": "Willowbrook Farm",
-   "river": "",
-   "lat": 51.633496,
-   "lon": -1.363995,
-   "edge_m": 9123,
-   "area": "margin",
-   "hydro_ref": "22c72434-640c-4514-9865-19aadacd620c",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "22c72434-640c-4514-9865-19aadacd620c-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-16T12:32:38Z",
-   "active": true
-  },
-  {
-   "key": "b8f08dd5-c101-4894-9c3e-adc278283f1a",
-   "label": "Winslade Farm",
-   "river": "",
-   "lat": 51.23007,
-   "lon": -1.060931,
-   "edge_m": 9663,
-   "area": "margin",
-   "hydro_ref": "b8f08dd5-c101-4894-9c3e-adc278283f1a",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "b8f08dd5-c101-4894-9c3e-adc278283f1a-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-11-20T15:40:44Z",
-   "active": true
-  },
-  {
    "key": "f41c4cdd-38ff-4d85-94c5-1b9bef5a828b",
    "label": "Winterborne Monkton",
    "river": "River Kennet",
@@ -7448,6 +4404,7 @@
    "lon": -1.859908,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "f41c4cdd-38ff-4d85-94c5-1b9bef5a828b",
    "fm_ref": "2204TH",
    "fm_measures": [
@@ -7471,6 +4428,7 @@
    "lon": -1.874363,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "c0875c73-beb0-415b-920d-7b27d4619c5e",
    "fm_ref": null,
    "fm_measures": [],
@@ -7496,6 +4454,7 @@
    "lon": -1.342815,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "66862060-81b4-43ec-a3ad-b3983a652112",
    "fm_ref": null,
    "fm_measures": [],
@@ -7521,6 +4480,7 @@
    "lon": -1.361276,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Winterbourne",
    "hydro_ref": "8c058400-89d5-4372-bd8e-d5309e9f7edb",
    "fm_ref": null,
    "fm_measures": [],
@@ -7539,30 +4499,6 @@
    "active": true
   },
   {
-   "key": "708dc4e0-8f46-43fd-bfc8-ca5e79953632",
-   "label": "Wokingham",
-   "river": "Emm Brook",
-   "lat": 51.404308,
-   "lon": -0.837262,
-   "edge_m": 7573,
-   "area": "margin",
-   "hydro_ref": "708dc4e0-8f46-43fd-bfc8-ca5e79953632",
-   "fm_ref": "2486TH",
-   "fm_measures": [
-    "2486TH-level-stage-i-15_min----",
-    "2486TH-level-stage-i-15_min-mASD"
-   ],
-   "match": "stationReference",
-   "measures": [
-    {
-     "id": "708dc4e0-8f46-43fd-bfc8-ca5e79953632-level-i-900-m-qualified",
-     "kind": "level"
-    }
-   ],
-   "last": "2026-12-14T21:30:00Z",
-   "active": true
-  },
-  {
    "key": "56cff09e-0435-4347-b8d2-5dfaa8ccb861",
    "label": "Wolverton Townsend",
    "river": "",
@@ -7570,6 +4506,7 @@
    "lon": -1.192587,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Baughurst Brook",
    "hydro_ref": "56cff09e-0435-4347-b8d2-5dfaa8ccb861",
    "fm_ref": null,
    "fm_measures": [],
@@ -7593,8 +4530,9 @@
    "river": "",
    "lat": 51.503654,
    "lon": -1.241899,
-   "edge_m": 4247,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "622e4238-a419-11ea-bb37-0242ac130002",
    "fm_ref": null,
    "fm_measures": [],
@@ -7620,6 +4558,7 @@
    "lon": -1.68277,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Aldbourne",
    "hydro_ref": "558e381b-6e46-4ed5-9304-9c65e0ec89f6",
    "fm_ref": null,
    "fm_measures": [],
@@ -7638,27 +4577,6 @@
    "active": true
   },
   {
-   "key": "76d4070a-b731-42a5-88d0-b27924995f1e",
-   "label": "Woodside Vernham Dean",
-   "river": "",
-   "lat": 51.306249,
-   "lon": -1.525755,
-   "edge_m": 3657,
-   "area": "margin",
-   "hydro_ref": "76d4070a-b731-42a5-88d0-b27924995f1e",
-   "fm_ref": null,
-   "fm_measures": [],
-   "match": "none",
-   "measures": [
-    {
-     "id": "76d4070a-b731-42a5-88d0-b27924995f1e-gw-dipped-i-mAOD-qualified",
-     "kind": "gw"
-    }
-   ],
-   "last": "2026-10-14T09:37:43Z",
-   "active": false
-  },
-  {
    "key": "2a660ce4-5609-4e6f-bdad-b1899ef9413a",
    "label": "Woolhampton",
    "river": "",
@@ -7666,6 +4584,7 @@
    "lon": -1.175902,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Lower Enborne",
    "hydro_ref": "2a660ce4-5609-4e6f-bdad-b1899ef9413a",
    "fm_ref": null,
    "fm_measures": [],
@@ -7691,6 +4610,7 @@
    "lon": -1.906561,
    "edge_m": 0,
    "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
    "hydro_ref": "127f1d91-079f-4b7a-9999-3b6e46d404b6",
    "fm_ref": null,
    "fm_measures": [],
@@ -7714,8 +4634,9 @@
    "river": "",
    "lat": 51.465184,
    "lon": -1.196773,
-   "edge_m": 4367,
-   "area": "margin",
+   "edge_m": 0,
+   "area": "pang",
+   "sub": "Pang",
    "hydro_ref": "9774b339-85f1-4288-a02d-bfeb498386c5",
    "fm_ref": "265415TP",
    "fm_measures": [

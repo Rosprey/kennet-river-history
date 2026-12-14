@@ -1,35 +1,7 @@
 {
  "measures": {
-  "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262-level-i-900-m-qualified": {
-   "station": "02d5a00b-0e8b-4cc7-bcbf-197b7bc61262",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "05aa242f-2f89-497f-9ea3-60e7028ec36e-level-i-900-m-qualified": {
    "station": "05aa242f-2f89-497f-9ea3-60e7028ec36e",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "05dbfadb-e777-46dd-888e-61e1cc4bc504-level-i-900-m-qualified": {
-   "station": "05dbfadb-e777-46dd-888e-61e1cc4bc504",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "08ed9ff4-21b8-48be-b330-17e423fc40c8-level-i-900-m-qualified": {
-   "station": "08ed9ff4-21b8-48be-b330-17e423fc40c8",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "09aaf1dd-28ea-4230-9670-7709ee7aa970-level-i-900-m-qualified": {
-   "station": "09aaf1dd-28ea-4230-9670-7709ee7aa970",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -52,27 +24,6 @@
    "kind": "level",
    "covered_from": "2025-12-14"
   },
-  "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb-level-i-900-m-qualified": {
-   "station": "0fabf8ab-bd4a-4d6f-a87e-b285d24d4cfb",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "1f60373d-2b3c-4c41-b4be-0950dd97e068_w1TH-level-i-900-m-qualified": {
-   "station": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w1TH",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "1f60373d-2b3c-4c41-b4be-0950dd97e068_w2TH-level-i-900-m-qualified": {
-   "station": "1f60373d-2b3c-4c41-b4be-0950dd97e068_w2TH",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "2144d105-b5f2-476d-ba52-994d0fdc0429-level-i-900-m-qualified": {
    "station": "2144d105-b5f2-476d-ba52-994d0fdc0429",
    "kind": "level",
@@ -80,34 +31,8 @@
    "last": "2026-12-14T21:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "21ce55c0-15f7-4f9d-a70a-c8a948a1724c-level-i-900-m-qualified": {
-   "station": "21ce55c0-15f7-4f9d-a70a-c8a948a1724c",
-   "kind": "level",
-   "covered_from": "2025-12-14"
-  },
   "2431f2a4-596f-4943-915f-c91fb099a269-level-i-900-m-qualified": {
    "station": "2431f2a4-596f-4943-915f-c91fb099a269",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "2540d058-0424-480e-89fc-7247844e1801-level-i-900-m-qualified": {
-   "station": "2540d058-0424-480e-89fc-7247844e1801",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH-level-i-900-m-qualified": {
-   "station": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w1TH",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH-level-i-900-m-qualified": {
-   "station": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469_w2TH",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -120,53 +45,6 @@
    "last": "2026-12-14T19:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "3ca7e57e-7450-47c8-81e5-1c9ec3438050-level-i-900-m-qualified": {
-   "station": "3ca7e57e-7450-47c8-81e5-1c9ec3438050",
-   "kind": "level",
-   "first": "2025-12-18T10:45:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "3efa7d41-33e5-4938-9b5c-8bc9837b065f-level-i-900-m-qualified": {
-   "station": "3efa7d41-33e5-4938-9b5c-8bc9837b065f",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-09-29T08:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "41e8d62c-acc8-43a2-96ab-d9c90422df69-level-i-900-m-qualified": {
-   "station": "41e8d62c-acc8-43a2-96ab-d9c90422df69",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "491e368b-0d38-4e11-adc0-0079b7ed8125-level-i-900-m-qualified": {
-   "station": "491e368b-0d38-4e11-adc0-0079b7ed8125",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "5044bcfc-400e-4583-8e30-7f138e5df99d-level-i-900-m-qualified": {
-   "station": "5044bcfc-400e-4583-8e30-7f138e5df99d",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "507197e1-c605-46e5-9ea8-f8f053faa744-level-i-900-m-qualified": {
-   "station": "507197e1-c605-46e5-9ea8-f8f053faa744",
-   "kind": "level",
-   "covered_from": "2025-12-14"
-  },
-  "50a98e38-dfba-45e5-8ee6-bce769199d66-level-i-900-m-qualified": {
-   "station": "50a98e38-dfba-45e5-8ee6-bce769199d66",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "54a2c462-fc61-49fb-affb-9d80607588c5-level-i-900-m-qualified": {
    "station": "54a2c462-fc61-49fb-affb-9d80607588c5",
    "kind": "level",
@@ -176,39 +54,6 @@
   },
   "5f011b48-4b3c-47eb-bcd7-e4425cdc3985-level-i-900-m-qualified": {
    "station": "5f011b48-4b3c-47eb-bcd7-e4425cdc3985",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "6e554090-17c1-42cd-b2ea-4fc19943a8f6-level-i-900-m-qualified": {
-   "station": "6e554090-17c1-42cd-b2ea-4fc19943a8f6",
-   "kind": "level",
-   "covered_from": "2025-12-14"
-  },
-  "708dc4e0-8f46-43fd-bfc8-ca5e79953632-level-i-900-m-qualified": {
-   "station": "708dc4e0-8f46-43fd-bfc8-ca5e79953632",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH-level-i-900-m-qualified": {
-   "station": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w1TH",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w2TH-level-i-900-m-qualified": {
-   "station": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420_w2TH",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "78523822-7178-4b51-b9fe-cb283453a215-level-i-900-m-qualified": {
-   "station": "78523822-7178-4b51-b9fe-cb283453a215",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -226,55 +71,8 @@
    "kind": "level",
    "covered_from": "2025-12-14"
   },
-  "7df8181b-8b61-44f8-a78b-f652c8cda15a-level-i-900-m-qualified": {
-   "station": "7df8181b-8b61-44f8-a78b-f652c8cda15a",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "803901e5-bd85-4ce8-a772-d1c288ffb310-level-i-900-m-qualified": {
-   "station": "803901e5-bd85-4ce8-a772-d1c288ffb310",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "8ab2d044-c6cd-4366-b307-1613a775d0f0-level-i-900-m-qualified": {
-   "station": "8ab2d044-c6cd-4366-b307-1613a775d0f0",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T18:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "8f464f47-e9d3-4cf7-a216-d8b067d4f615-level-i-900-m-qualified": {
-   "station": "8f464f47-e9d3-4cf7-a216-d8b067d4f615",
-   "kind": "level",
-   "covered_from": "2025-12-14"
-  },
-  "94374942-acad-4197-87d8-ab4315077b08-level-i-900-m-qualified": {
-   "station": "94374942-acad-4197-87d8-ab4315077b08",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T14:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "98e8104c-6dea-493d-a0d7-67cb43e7e442-level-i-900-m-qualified": {
-   "station": "98e8104c-6dea-493d-a0d7-67cb43e7e442",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "9dba2515-ea94-42c1-bf25-4a9530d2ce70-level-i-900-m-qualified": {
    "station": "9dba2515-ea94-42c1-bf25-4a9530d2ce70",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "a079c9b2-2e79-45d5-ac50-e10faee8b6ea-level-i-900-m-qualified": {
-   "station": "a079c9b2-2e79-45d5-ac50-e10faee8b6ea",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -301,97 +99,8 @@
    "last": "2026-12-14T20:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "a9d74547-58ba-498f-9fe0-6d95901507ed-level-i-900-m-qualified": {
-   "station": "a9d74547-58ba-498f-9fe0-6d95901507ed",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "aecd9574-6f95-4e1d-8779-214cf253ce00-level-i-900-m-qualified": {
-   "station": "aecd9574-6f95-4e1d-8779-214cf253ce00",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110-level-i-900-m-qualified": {
-   "station": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120-level-i-900-m-qualified": {
-   "station": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b5cd6c18-30ac-40fb-bec9-ec56e61f92a7-level-i-900-m-qualified": {
-   "station": "b5cd6c18-30ac-40fb-bec9-ec56e61f92a7",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b6f43535-37dc-4013-9a90-9022418ee382-level-i-900-m-qualified": {
-   "station": "b6f43535-37dc-4013-9a90-9022418ee382",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b9ebd401-9769-4b25-9f99-a39fe2f53072-level-i-900-m-qualified": {
-   "station": "b9ebd401-9769-4b25-9f99-a39fe2f53072",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T08:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "c032a21d-f6bb-4a51-aa38-8364b654b1ae-level-i-900-m-qualified": {
    "station": "c032a21d-f6bb-4a51-aa38-8364b654b1ae",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801001-level-i-900-m-qualified": {
-   "station": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801001",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801007-level-i-900-m-qualified": {
-   "station": "c2f220ad-35c9-42f1-b66d-76198cb086fc_151801007",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "c89d57ed-e3aa-4931-820f-0ee58142ae44-level-i-900-m-qualified": {
-   "station": "c89d57ed-e3aa-4931-820f-0ee58142ae44",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-16T07:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "cb0ea938-908b-44f2-8044-2cd4977f60b6-level-i-900-m-qualified": {
-   "station": "cb0ea938-908b-44f2-8044-2cd4977f60b6",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "cd9c5af1-9d16-4ff5-997e-923ed9ad0dd1-level-i-900-m-qualified": {
-   "station": "cd9c5af1-9d16-4ff5-997e-923ed9ad0dd1",
-   "kind": "level",
-   "covered_from": "2025-12-14"
-  },
-  "ce194f03-7c72-45b9-9c41-03b988166f35-level-i-900-m-qualified": {
-   "station": "ce194f03-7c72-45b9-9c41-03b988166f35",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -411,29 +120,8 @@
    "last": "2026-12-14T21:30:00Z",
    "covered_from": "2025-12-14"
   },
-  "e5a1d1e3-e5ea-4cc0-aeec-dcb5c9b8786d-level-i-900-m-qualified": {
-   "station": "e5a1d1e3-e5ea-4cc0-aeec-dcb5c9b8786d",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "f04ca4c9-40b2-431c-a944-863443457ac0-level-i-900-m-qualified": {
    "station": "f04ca4c9-40b2-431c-a944-863443457ac0",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "f138aa07-8c41-4254-89b0-0f2f0950ded3-level-i-900-m-qualified": {
-   "station": "f138aa07-8c41-4254-89b0-0f2f0950ded3",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "f3df6563-04f2-4c83-869b-c353a4385d48-level-i-900-m-qualified": {
-   "station": "f3df6563-04f2-4c83-869b-c353a4385d48",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -453,32 +141,11 @@
    "last": "2026-12-14T21:30:00Z",
    "covered_from": "2025-12-14"
   },
-  "fbb19349-00d7-4044-afa7-e3af53b92927-level-i-900-m-qualified": {
-   "station": "fbb19349-00d7-4044-afa7-e3af53b92927",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "fc8999c2-d9ad-4a1a-887b-2f9c10f11689-level-i-900-m-qualified": {
    "station": "fc8999c2-d9ad-4a1a-887b-2f9c10f11689",
    "kind": "level",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "fda551e9-8f26-4d11-ae47-fcd8ef5cfaf5-level-i-900-m-qualified": {
-   "station": "fda551e9-8f26-4d11-ae47-fcd8ef5cfaf5",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-16T07:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "feb98f04-93df-44ec-b0b3-9b81fb23f7e7-level-i-900-m-qualified": {
-   "station": "feb98f04-93df-44ec-b0b3-9b81fb23f7e7",
-   "kind": "level",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-27T09:30:00Z",
    "covered_from": "2025-12-14"
   },
   "05aa242f-2f89-497f-9ea3-60e7028ec36e-flow-i-900-m3s-qualified": {
@@ -488,37 +155,11 @@
    "last": "2026-11-15T09:45:00Z",
    "covered_from": "2025-12-14"
   },
-  "05dbfadb-e777-46dd-888e-61e1cc4bc504-flow-i-900-m3s-qualified": {
-   "station": "05dbfadb-e777-46dd-888e-61e1cc4bc504",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:45:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "09aaf1dd-28ea-4230-9670-7709ee7aa970-flow-i-900-m3s-qualified": {
-   "station": "09aaf1dd-28ea-4230-9670-7709ee7aa970",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-16T07:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "274563e1-9a34-42b0-8722-4518c40dee10-flow-i-900-m3s-qualified": {
    "station": "274563e1-9a34-42b0-8722-4518c40dee10",
    "kind": "flow",
    "first": "2025-12-17T14:00:00Z",
    "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH-flow-i-900-m3s-qualified": {
-   "station": "2c273c6f-080c-46f5-b764-e6f8161ce2c5_2469TH",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:45:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "41e8d62c-acc8-43a2-96ab-d9c90422df69-flow-i-900-m3s-qualified": {
-   "station": "41e8d62c-acc8-43a2-96ab-d9c90422df69",
-   "kind": "flow",
    "covered_from": "2025-12-14"
   },
   "54a2c462-fc61-49fb-affb-9d80607588c5-flow-i-900-m3s-qualified": {
@@ -528,39 +169,11 @@
    "last": "2026-11-15T09:45:00Z",
    "covered_from": "2025-12-14"
   },
-  "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH-flow-i-900-m3s-qualified": {
-   "station": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_2420TH",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH-flow-i-900-m3s-qualified": {
-   "station": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w1TH",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH-flow-i-900-m3s-qualified": {
-   "station": "71d40ef2-a19b-4bc5-99f7-28f3ddd0a637_w2TH",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "78df8fd0-4075-4296-8187-b25f3c53de52-flow-i-900-m3s-qualified": {
    "station": "78df8fd0-4075-4296-8187-b25f3c53de52",
    "kind": "flow",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-11-15T09:45:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "94374942-acad-4197-87d8-ab4315077b08-flow-i-900-m3s-qualified": {
-   "station": "94374942-acad-4197-87d8-ab4315077b08",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T06:00:00Z",
    "covered_from": "2025-12-14"
   },
   "a3eacfbb-f70b-44f4-bca2-f508ac6d1c74-flow-i-900-m3s-qualified": {
@@ -575,34 +188,6 @@
    "last": "2026-11-15T09:30:00Z",
    "covered_from": "2025-12-14"
   },
-  "a9d74547-58ba-498f-9fe0-6d95901507ed-flow-i-900-m3s-qualified": {
-   "station": "a9d74547-58ba-498f-9fe0-6d95901507ed",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-15T09:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110-flow-i-900-m3s-qualified": {
-   "station": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432110",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T22:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120-flow-i-900-m3s-qualified": {
-   "station": "b0d98d93-45de-40c1-a1cf-cd32484c3542_432120",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T22:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "c89d57ed-e3aa-4931-820f-0ee58142ae44-flow-i-900-m3s-qualified": {
-   "station": "c89d57ed-e3aa-4931-820f-0ee58142ae44",
-   "kind": "flow",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T22:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "d65f7681-89ab-4aff-9c42-59da80eb5120-flow-i-900-m3s-qualified": {
    "station": "d65f7681-89ab-4aff-9c42-59da80eb5120",
    "kind": "flow",
@@ -615,11 +200,6 @@
    "kind": "flow",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-11-15T09:45:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a-flow-i-900-m3s-qualified": {
-   "station": "e425b61d-9bb5-4dc0-a4d7-0d31560f8a9a",
-   "kind": "flow",
    "covered_from": "2025-12-14"
   },
   "f04ca4c9-40b2-431c-a944-863443457ac0-flow-i-900-m3s-qualified": {
@@ -657,36 +237,8 @@
    "last": "2026-12-14T21:30:00Z",
    "covered_from": "2025-12-14"
   },
-  "20a47985-9fff-414a-b3de-1785356b35fa-rainfall-t-900-mm-qualified": {
-   "station": "20a47985-9fff-414a-b3de-1785356b35fa",
-   "kind": "rain",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "39ada906-424b-4e70-a076-978760827cf6-rainfall-t-900-mm-qualified": {
-   "station": "39ada906-424b-4e70-a076-978760827cf6",
-   "kind": "rain",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "59c0dc08-984c-44d5-aa8a-7ffc10494a2d-rainfall-t-900-mm-qualified": {
-   "station": "59c0dc08-984c-44d5-aa8a-7ffc10494a2d",
-   "kind": "rain",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
   "66e426cb-6007-4b63-88ad-e8aedd933366-rainfall-t-900-mm-qualified": {
    "station": "66e426cb-6007-4b63-88ad-e8aedd933366",
-   "kind": "rain",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "68bce64a-5efe-4018-87fb-88b37423a83e-rainfall-t-900-mm-qualified": {
-   "station": "68bce64a-5efe-4018-87fb-88b37423a83e",
    "kind": "rain",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
@@ -711,11 +263,6 @@
    "last": "2026-12-14T21:30:00Z",
    "covered_from": "2025-12-14"
   },
-  "da800212-08da-488a-9bf3-afcad2aec991_260221TP-rainfall-t-900-mm-qualified": {
-   "station": "da800212-08da-488a-9bf3-afcad2aec991_260221TP",
-   "kind": "rain",
-   "covered_from": "2025-12-14"
-  },
   "e3e29994-311f-4cbc-8d5f-e35d2937e334-rainfall-t-900-mm-qualified": {
    "station": "e3e29994-311f-4cbc-8d5f-e35d2937e334",
    "kind": "rain",
@@ -728,34 +275,6 @@
    "kind": "rain",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "ecc40362-51bd-44e5-9dd9-c117d26fdec5-rainfall-t-900-mm-qualified": {
-   "station": "ecc40362-51bd-44e5-9dd9-c117d26fdec5",
-   "kind": "rain",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-11-18T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "f49e0ef0-79b8-4dc6-8a41-2fe55deedf7a-rainfall-t-900-mm-qualified": {
-   "station": "f49e0ef0-79b8-4dc6-8a41-2fe55deedf7a",
-   "kind": "rain",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "00beb144-6eff-4ad8-8a7c-fe7049602a6d-gw-dipped-i-mAOD-qualified": {
-   "station": "00beb144-6eff-4ad8-8a7c-fe7049602a6d",
-   "kind": "gw",
-   "first": "2026-04-23T12:45:00Z",
-   "last": "2026-04-23T12:45:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "00beb144-6eff-4ad8-8a7c-fe7049602a6d-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "00beb144-6eff-4ad8-8a7c-fe7049602a6d",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-07T06:00:00Z",
    "covered_from": "2025-12-14"
   },
   "010fc7fc-c50e-4259-b5d9-5047fa2050c2-gw-dipped-i-mAOD-qualified": {
@@ -786,46 +305,11 @@
    "last": "2026-12-14T10:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115405-gw-dipped-i-mAOD-qualified": {
-   "station": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115405",
-   "kind": "gw",
-   "first": "2025-12-18T10:45:28Z",
-   "last": "2026-10-20T13:54:48Z",
-   "covered_from": "2025-12-14"
-  },
-  "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115406-gw-dipped-i-mAOD-qualified": {
-   "station": "0239b742-9636-4092-8ecd-485dbb4bc7d3_90115406",
-   "kind": "gw",
-   "first": "2025-12-18T10:45:18Z",
-   "last": "2026-10-20T13:55:46Z",
-   "covered_from": "2025-12-14"
-  },
-  "02f97ee3-a843-4db3-a34d-62988f679994-gw-dipped-i-mAOD-qualified": {
-   "station": "02f97ee3-a843-4db3-a34d-62988f679994",
-   "kind": "gw",
-   "first": "2026-04-08T10:09:45Z",
-   "last": "2026-10-29T12:48:04Z",
-   "covered_from": "2025-12-14"
-  },
-  "037d2257-d9f6-46aa-96a4-7bcb4cc811dd-gw-dipped-i-mAOD-qualified": {
-   "station": "037d2257-d9f6-46aa-96a4-7bcb4cc811dd",
-   "kind": "gw",
-   "first": "2025-12-16T12:03:09Z",
-   "last": "2026-10-14T10:03:34Z",
-   "covered_from": "2025-12-14"
-  },
   "03fd33ac-d0b4-4038-8613-a84af1b0b29a-gw-dipped-i-mAOD-qualified": {
    "station": "03fd33ac-d0b4-4038-8613-a84af1b0b29a",
    "kind": "gw",
    "first": "2025-12-23T10:31:25Z",
    "last": "2026-11-12T13:01:28Z",
-   "covered_from": "2025-12-14"
-  },
-  "051f8a62-7bbf-4589-bf15-89652f15bfd1-gw-dipped-i-mAOD-qualified": {
-   "station": "051f8a62-7bbf-4589-bf15-89652f15bfd1",
-   "kind": "gw",
-   "first": "2025-12-16T09:37:53Z",
-   "last": "2026-10-16T07:32:48Z",
    "covered_from": "2025-12-14"
   },
   "05aa242f-2f89-497f-9ea3-60e7028ec36e_SU57_222-gw-dipped-i-mAOD-qualified": {
@@ -875,13 +359,6 @@
    "kind": "gw",
    "first": "2025-12-30T10:13:20Z",
    "last": "2026-11-30T09:08:21Z",
-   "covered_from": "2025-12-14"
-  },
-  "09ced2a9-19d5-4045-9718-6cb62d13c4d4-gw-dipped-i-mAOD-qualified": {
-   "station": "09ced2a9-19d5-4045-9718-6cb62d13c4d4",
-   "kind": "gw",
-   "first": "2025-12-19T14:35:13Z",
-   "last": "2026-11-17T10:43:40Z",
    "covered_from": "2025-12-14"
   },
   "0ad9d50d-d153-4f3d-bfb5-b9eec6f05a97-gw-dipped-i-mAOD-qualified": {
@@ -966,13 +443,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T08:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "0d881256-f94d-498d-b221-6c8a2a6d0d05-gw-dipped-i-mAOD-qualified": {
-   "station": "0d881256-f94d-498d-b221-6c8a2a6d0d05",
-   "kind": "gw",
-   "first": "2025-12-17T13:02:12Z",
-   "last": "2026-10-15T10:12:19Z",
    "covered_from": "2025-12-14"
   },
   "11801449-adbb-4550-bf9e-e2d0315fd63b-gw-dipped-i-mAOD-qualified": {
@@ -1080,13 +550,6 @@
    "last": "2026-12-14T10:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "20673cda-5b8d-4798-82e4-f5a969888437-gw-dipped-i-mAOD-qualified": {
-   "station": "20673cda-5b8d-4798-82e4-f5a969888437",
-   "kind": "gw",
-   "first": "2025-12-23T12:22:29Z",
-   "last": "2026-10-23T11:44:05Z",
-   "covered_from": "2025-12-14"
-  },
   "2123e3d3-f508-4be6-a93b-0c672a97d6b0SU38_38B-gw-dipped-i-mAOD-qualified": {
    "station": "2123e3d3-f508-4be6-a93b-0c672a97d6b0SU38_38B",
    "kind": "gw",
@@ -1157,69 +620,6 @@
    "last": "2026-11-12T13:09:00Z",
    "covered_from": "2025-12-14"
   },
-  "22c72434-640c-4514-9865-19aadacd620c-gw-dipped-i-mAOD-qualified": {
-   "station": "22c72434-640c-4514-9865-19aadacd620c",
-   "kind": "gw",
-   "first": "2025-12-24T09:58:13Z",
-   "last": "2026-11-16T12:32:38Z",
-   "covered_from": "2025-12-14"
-  },
-  "22fbb33e-d8e3-4e04-bdcd-24561722e0b0-gw-dipped-i-mAOD-qualified": {
-   "station": "22fbb33e-d8e3-4e04-bdcd-24561722e0b0",
-   "kind": "gw",
-   "first": "2026-01-08T10:08:00Z",
-   "last": "2026-04-08T11:49:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "22fbb33e-d8e3-4e04-bdcd-24561722e0b0-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "22fbb33e-d8e3-4e04-bdcd-24561722e0b0",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T06:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "235ba806-c525-433a-b72c-1945d924b24e-gw-dipped-i-mAOD-qualified": {
-   "station": "235ba806-c525-433a-b72c-1945d924b24e",
-   "kind": "gw",
-   "first": "2026-03-12T12:38:00Z",
-   "last": "2026-09-24T13:08:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "235ba806-c525-433a-b72c-1945d924b24e-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "235ba806-c525-433a-b72c-1945d924b24e",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "2683a9b2-0df3-4981-8695-d6269c717380-gw-dipped-i-mAOD-qualified": {
-   "station": "2683a9b2-0df3-4981-8695-d6269c717380",
-   "kind": "gw",
-   "first": "2025-12-16T10:04:27Z",
-   "last": "2026-08-25T09:23:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "26e31337-6c25-495e-a741-884a6ebbe876-gw-dipped-i-mAOD-qualified": {
-   "station": "26e31337-6c25-495e-a741-884a6ebbe876",
-   "kind": "gw",
-   "first": "2026-04-24T09:42:00Z",
-   "last": "2026-10-29T12:30:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "272a0d00-ca64-4f5c-8370-558bc16c8f1e-gw-dipped-i-mAOD-qualified": {
-   "station": "272a0d00-ca64-4f5c-8370-558bc16c8f1e",
-   "kind": "gw",
-   "first": "2026-04-07T08:09:14Z",
-   "last": "2026-10-29T11:51:20Z",
-   "covered_from": "2025-12-14"
-  },
-  "29646287-721a-4c7f-9328-46ac1272cc64-gw-dipped-i-mAOD-qualified": {
-   "station": "29646287-721a-4c7f-9328-46ac1272cc64",
-   "kind": "gw",
-   "first": "2025-12-16T11:17:09Z",
-   "last": "2026-10-14T07:51:05Z",
-   "covered_from": "2025-12-14"
-  },
   "2a660ce4-5609-4e6f-bdad-b1899ef9413a-gw-dipped-i-mAOD-qualified": {
    "station": "2a660ce4-5609-4e6f-bdad-b1899ef9413a",
    "kind": "gw",
@@ -1276,27 +676,6 @@
    "last": "2026-11-04T10:45:09Z",
    "covered_from": "2025-12-14"
   },
-  "2f52aab6-4848-4ee9-a072-ec929e0a9ef2-gw-dipped-i-mAOD-qualified": {
-   "station": "2f52aab6-4848-4ee9-a072-ec929e0a9ef2",
-   "kind": "gw",
-   "first": "2026-03-16T13:15:00Z",
-   "last": "2026-06-03T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "2f52aab6-4848-4ee9-a072-ec929e0a9ef2-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "2f52aab6-4848-4ee9-a072-ec929e0a9ef2",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:02:05Z",
-   "covered_from": "2025-12-14"
-  },
-  "2f71728b-64fa-48f3-b31b-4a07e4b0dfcb-gw-dipped-i-mAOD-qualified": {
-   "station": "2f71728b-64fa-48f3-b31b-4a07e4b0dfcb",
-   "kind": "gw",
-   "first": "2026-02-27T11:49:06Z",
-   "last": "2026-10-20T14:17:17Z",
-   "covered_from": "2025-12-14"
-  },
   "30cc4d89-92fb-42c0-b35e-9e1de66b75f4-gw-dipped-i-mAOD-qualified": {
    "station": "30cc4d89-92fb-42c0-b35e-9e1de66b75f4",
    "kind": "gw",
@@ -1316,27 +695,6 @@
    "kind": "gw",
    "first": "2026-02-17T11:03:00Z",
    "last": "2026-06-17T11:23:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "322e38e4-70d2-4902-b95a-132af5bf828a-gw-dipped-i-mAOD-qualified": {
-   "station": "322e38e4-70d2-4902-b95a-132af5bf828a",
-   "kind": "gw",
-   "first": "2026-06-03T09:00:00Z",
-   "last": "2026-06-03T09:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "322e38e4-70d2-4902-b95a-132af5bf828a-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "322e38e4-70d2-4902-b95a-132af5bf828a",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T06:00:20Z",
-   "covered_from": "2025-12-14"
-  },
-  "33e36d23-a59a-43aa-99eb-bf7ddd943814-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "33e36d23-a59a-43aa-99eb-bf7ddd943814",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:00:00Z",
    "covered_from": "2025-12-14"
   },
   "372ee96a-80be-490f-865c-7be68c7c32ba-gw-dipped-i-mAOD-qualified": {
@@ -1391,20 +749,6 @@
    "last": "2026-12-14T05:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "3a6a2408-b6fa-458c-9b28-e572d0d56da0-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "3a6a2408-b6fa-458c-9b28-e572d0d56da0",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T21:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "3b0b053e-d5f1-4650-8f64-26aad22dfa9e-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "3b0b053e-d5f1-4650-8f64-26aad22dfa9e",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T05:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "3b604eeb-b8d4-4ceb-bb09-659806a4085c-gw-dipped-i-mAOD-qualified": {
    "station": "3b604eeb-b8d4-4ceb-bb09-659806a4085c",
    "kind": "gw",
@@ -1431,13 +775,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T06:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "3fecc548-0328-4f27-8de1-8610f98a275b-gw-dipped-i-mAOD-qualified": {
-   "station": "3fecc548-0328-4f27-8de1-8610f98a275b",
-   "kind": "gw",
-   "first": "2025-12-16T10:20:14Z",
-   "last": "2026-10-14T08:02:05Z",
    "covered_from": "2025-12-14"
   },
   "4079ae95-b8b1-4f7e-b351-eb4de2df0f36-gw-dipped-i-mAOD-qualified": {
@@ -1496,20 +833,6 @@
    "last": "2026-12-14T04:00:20Z",
    "covered_from": "2025-12-14"
   },
-  "45e71238-a812-4fee-9510-9bfe4880a750-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "45e71238-a812-4fee-9510-9bfe4880a750",
-   "kind": "gw",
-   "first": "2026-12-04T00:00:00Z",
-   "last": "2026-12-14T20:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "4614dc20-f840-4eb1-bea3-4f18c6f27f94-gw-dipped-i-mAOD-qualified": {
-   "station": "4614dc20-f840-4eb1-bea3-4f18c6f27f94",
-   "kind": "gw",
-   "first": "2025-12-22T10:10:22Z",
-   "last": "2026-11-19T13:23:21Z",
-   "covered_from": "2025-12-14"
-  },
   "472a870d-46b9-447b-9914-88ec776ad75f-gw-dipped-i-mAOD-qualified": {
    "station": "472a870d-46b9-447b-9914-88ec776ad75f",
    "kind": "gw",
@@ -1524,20 +847,6 @@
    "last": "2026-12-14T05:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "47950d9b-0e6e-49bd-b91b-314465833a80-gw-dipped-i-mAOD-qualified": {
-   "station": "47950d9b-0e6e-49bd-b91b-314465833a80",
-   "kind": "gw",
-   "first": "2026-04-07T09:02:18Z",
-   "last": "2026-10-29T12:54:52Z",
-   "covered_from": "2025-12-14"
-  },
-  "48ee65b8-a8aa-44b0-ad12-58c0eb412001-gw-dipped-i-mAOD-qualified": {
-   "station": "48ee65b8-a8aa-44b0-ad12-58c0eb412001",
-   "kind": "gw",
-   "first": "2025-12-18T11:24:23Z",
-   "last": "2026-10-15T09:29:47Z",
-   "covered_from": "2025-12-14"
-  },
   "4933085b-e103-4f00-ae45-d95f8f20bc87-gw-dipped-i-mAOD-qualified": {
    "station": "4933085b-e103-4f00-ae45-d95f8f20bc87",
    "kind": "gw",
@@ -1550,30 +859,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T07:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "4a16916e-7fe7-412b-b99b-3f88027f27e7-gw-dipped-i-mAOD-qualified": {
-   "station": "4a16916e-7fe7-412b-b99b-3f88027f27e7",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "4a16916e-7fe7-412b-b99b-3f88027f27e7-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "4a16916e-7fe7-412b-b99b-3f88027f27e7",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "4b92059c-195c-43bc-b22d-804281059921-gw-dipped-i-mAOD-qualified": {
-   "station": "4b92059c-195c-43bc-b22d-804281059921",
-   "kind": "gw",
-   "first": "2026-01-06T11:21:00Z",
-   "last": "2026-10-16T14:08:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "4b92059c-195c-43bc-b22d-804281059921-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "4b92059c-195c-43bc-b22d-804281059921",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T06:00:00Z",
    "covered_from": "2025-12-14"
   },
   "4d32702f-4cb7-4cc6-94ce-76d0f03ea02b-gw-dipped-i-mAOD-qualified": {
@@ -1611,13 +896,6 @@
    "last": "2026-12-14T15:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "512d9b9e-3287-4d76-92d9-f3ab2dcbd1b7-gw-dipped-i-mAOD-qualified": {
-   "station": "512d9b9e-3287-4d76-92d9-f3ab2dcbd1b7",
-   "kind": "gw",
-   "first": "2025-12-16T09:53:18Z",
-   "last": "2026-10-22T09:10:54Z",
-   "covered_from": "2025-12-14"
-  },
   "5296be5a-dc82-40ba-8c58-71e01f485298-gw-dipped-i-mAOD-qualified": {
    "station": "5296be5a-dc82-40ba-8c58-71e01f485298",
    "kind": "gw",
@@ -1632,25 +910,6 @@
    "last": "2026-12-14T10:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "53f98cb6-3db5-4cd9-8429-afffb13c8434-gw-dipped-i-mAOD-qualified": {
-   "station": "53f98cb6-3db5-4cd9-8429-afffb13c8434",
-   "kind": "gw",
-   "first": "2026-06-03T10:00:00Z",
-   "last": "2026-06-03T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "53f98cb6-3db5-4cd9-8429-afffb13c8434-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "53f98cb6-3db5-4cd9-8429-afffb13c8434",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-07T06:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "541c5b1e-d3b0-4008-83c7-0e371be98d6c-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "541c5b1e-d3b0-4008-83c7-0e371be98d6c",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
   "558e381b-6e46-4ed5-9304-9c65e0ec89f6-gw-dipped-i-mAOD-qualified": {
    "station": "558e381b-6e46-4ed5-9304-9c65e0ec89f6",
    "kind": "gw",
@@ -1658,20 +917,6 @@
   },
   "558e381b-6e46-4ed5-9304-9c65e0ec89f6-gw-logged-i-subdaily-mAOD-qualified": {
    "station": "558e381b-6e46-4ed5-9304-9c65e0ec89f6",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "55c24adc-8f28-49ad-aa28-814e8310eac9-gw-dipped-i-mAOD-qualified": {
-   "station": "55c24adc-8f28-49ad-aa28-814e8310eac9",
-   "kind": "gw",
-   "first": "2026-02-24T14:00:00Z",
-   "last": "2026-08-20T14:57:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "55c24adc-8f28-49ad-aa28-814e8310eac9-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "55c24adc-8f28-49ad-aa28-814e8310eac9",
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T10:00:00Z",
@@ -1726,27 +971,6 @@
    "last": "2026-12-14T05:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "5e8b9475-5fbe-4cd0-ba9e-5ca2c8f4c782-gw-dipped-i-mAOD-qualified": {
-   "station": "5e8b9475-5fbe-4cd0-ba9e-5ca2c8f4c782",
-   "kind": "gw",
-   "first": "2025-12-18T12:54:49Z",
-   "last": "2026-10-15T10:45:28Z",
-   "covered_from": "2025-12-14"
-  },
-  "5f84b6a1-b578-4c32-8f87-2bd34de7782b-gw-dipped-i-mAOD-qualified": {
-   "station": "5f84b6a1-b578-4c32-8f87-2bd34de7782b",
-   "kind": "gw",
-   "first": "2026-06-03T11:00:00Z",
-   "last": "2026-06-03T11:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "5f84b6a1-b578-4c32-8f87-2bd34de7782b-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "5f84b6a1-b578-4c32-8f87-2bd34de7782b",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T08:10:26Z",
-   "covered_from": "2025-12-14"
-  },
   "5f857a03-134f-4f25-a9b2-85ba2cc926da-gw-dipped-i-mAOD-qualified": {
    "station": "5f857a03-134f-4f25-a9b2-85ba2cc926da",
    "kind": "gw",
@@ -1787,13 +1011,6 @@
    "last": "2026-11-18T10:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "614b0d21-b4c6-4640-8814-7d200002debb-gw-dipped-i-mAOD-qualified": {
-   "station": "614b0d21-b4c6-4640-8814-7d200002debb",
-   "kind": "gw",
-   "first": "2025-12-30T13:37:58Z",
-   "last": "2026-11-18T11:03:21Z",
-   "covered_from": "2025-12-14"
-  },
   "622e4238-a419-11ea-bb37-0242ac130002-gw-dipped-i-mAOD-qualified": {
    "station": "622e4238-a419-11ea-bb37-0242ac130002",
    "kind": "gw",
@@ -1806,13 +1023,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T05:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "642fc3c1-4769-4e5f-9ebd-030a2a509064-gw-dipped-i-mAOD-qualified": {
-   "station": "642fc3c1-4769-4e5f-9ebd-030a2a509064",
-   "kind": "gw",
-   "first": "2025-12-18T13:49:38Z",
-   "last": "2026-11-17T13:40:56Z",
    "covered_from": "2025-12-14"
   },
   "64e788c1-aa2f-4812-80ea-625857b6f80a-gw-dipped-i-mAOD-qualified": {
@@ -1888,13 +1098,6 @@
    "last": "2026-09-14T09:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "6c5e1ccb-4e5d-4d57-b120-dd799eae76d4-gw-dipped-i-mAOD-qualified": {
-   "station": "6c5e1ccb-4e5d-4d57-b120-dd799eae76d4",
-   "kind": "gw",
-   "first": "2026-04-08T08:16:22Z",
-   "last": "2026-10-29T12:22:42Z",
-   "covered_from": "2025-12-14"
-  },
   "722018ba-3640-48ae-bc63-e44aa5b2b99f-gw-dipped-i-mAOD-qualified": {
    "station": "722018ba-3640-48ae-bc63-e44aa5b2b99f",
    "kind": "gw",
@@ -1949,13 +1152,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "76d4070a-b731-42a5-88d0-b27924995f1e-gw-dipped-i-mAOD-qualified": {
-   "station": "76d4070a-b731-42a5-88d0-b27924995f1e",
-   "kind": "gw",
-   "first": "2025-12-16T10:31:19Z",
-   "last": "2026-10-14T09:37:43Z",
    "covered_from": "2025-12-14"
   },
   "7702839a-3d10-4f48-8c2b-eb99c5b48cd1-gw-dipped-i-mAOD-qualified": {
@@ -2096,13 +1292,6 @@
    "last": "2026-12-14T06:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "8a35c5b2-8d53-4089-9687-4d8e7fa8e47b-gw-dipped-i-mAOD-qualified": {
-   "station": "8a35c5b2-8d53-4089-9687-4d8e7fa8e47b",
-   "kind": "gw",
-   "first": "2026-01-20T13:43:32Z",
-   "last": "2026-11-17T12:01:46Z",
-   "covered_from": "2025-12-14"
-  },
   "8b0dcf92-5644-41c9-a743-b72f0e0192f6-gw-dipped-i-mAOD-qualified": {
    "station": "8b0dcf92-5644-41c9-a743-b72f0e0192f6",
    "kind": "gw",
@@ -2124,13 +1313,6 @@
    "last": "2026-12-14T10:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "8d8ccc17-cc87-4c2d-997e-17c19fcde713-gw-dipped-i-mAOD-qualified": {
-   "station": "8d8ccc17-cc87-4c2d-997e-17c19fcde713",
-   "kind": "gw",
-   "first": "2026-04-17T09:17:20Z",
-   "last": "2026-10-02T08:55:42Z",
-   "covered_from": "2025-12-14"
-  },
   "8dae1520-215f-43b1-8e3d-ca8b6c4fa73f-gw-dipped-i-mAOD-qualified": {
    "station": "8dae1520-215f-43b1-8e3d-ca8b6c4fa73f",
    "kind": "gw",
@@ -2143,20 +1325,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "8e40aec5-ee85-4aa8-b7a6-3adb991d0a19-gw-dipped-i-mAOD-qualified": {
-   "station": "8e40aec5-ee85-4aa8-b7a6-3adb991d0a19",
-   "kind": "gw",
-   "first": "2025-12-18T11:58:23Z",
-   "last": "2026-10-15T10:26:56Z",
-   "covered_from": "2025-12-14"
-  },
-  "8eb18f42-a85a-48fc-80cf-5f6c8d303f0c-gw-dipped-i-mAOD-qualified": {
-   "station": "8eb18f42-a85a-48fc-80cf-5f6c8d303f0c",
-   "kind": "gw",
-   "first": "2026-01-22T12:21:40Z",
-   "last": "2026-10-15T10:34:04Z",
    "covered_from": "2025-12-14"
   },
   "8f88c682-2ba0-4825-aab0-a2a2eaa0a1a9-gw-dipped-i-mAOD-qualified": {
@@ -2260,18 +1428,6 @@
    "last": "2026-12-14T13:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "9624d0e2-f40b-4a5a-87cd-ddd755569eed-gw-dipped-i-mAOD-qualified": {
-   "station": "9624d0e2-f40b-4a5a-87cd-ddd755569eed",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "96cf0f06-9476-4085-8b8e-398d825e7315-gw-dipped-i-mAOD-qualified": {
-   "station": "96cf0f06-9476-4085-8b8e-398d825e7315",
-   "kind": "gw",
-   "first": "2025-12-19T09:37:04Z",
-   "last": "2026-11-18T11:23:38Z",
-   "covered_from": "2025-12-14"
-  },
   "973cca71-0fe9-48aa-b7eb-9497510f6383-gw-dipped-i-mAOD-qualified": {
    "station": "973cca71-0fe9-48aa-b7eb-9497510f6383",
    "kind": "gw",
@@ -2282,13 +1438,6 @@
    "kind": "gw",
    "first": "2025-12-15T10:10:05Z",
    "last": "2026-11-12T11:33:38Z",
-   "covered_from": "2025-12-14"
-  },
-  "9868a20c-895d-4225-90ff-b1b0406e2e7e-gw-dipped-i-mAOD-qualified": {
-   "station": "9868a20c-895d-4225-90ff-b1b0406e2e7e",
-   "kind": "gw",
-   "first": "2026-04-07T08:26:26Z",
-   "last": "2026-10-29T12:38:47Z",
    "covered_from": "2025-12-14"
   },
   "98e79ed7-ff97-4fdc-b51e-fede9c58d3bd-gw-dipped-i-mAOD-qualified": {
@@ -2347,13 +1496,6 @@
    "last": "2026-11-16T12:58:04Z",
    "covered_from": "2025-12-14"
   },
-  "9c60e973-79d5-4c3d-a58d-360af74ef171-gw-dipped-i-mAOD-qualified": {
-   "station": "9c60e973-79d5-4c3d-a58d-360af74ef171",
-   "kind": "gw",
-   "first": "2025-12-16T09:16:42Z",
-   "last": "2026-10-16T07:48:32Z",
-   "covered_from": "2025-12-14"
-  },
   "9e2be152-496d-4262-86a3-03c4c8e7f08e-gw-dipped-i-mAOD-qualified": {
    "station": "9e2be152-496d-4262-86a3-03c4c8e7f08e",
    "kind": "gw",
@@ -2366,34 +1508,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "9f6d666c-3ee7-4880-933f-400047689cb6-gw-dipped-i-mAOD-qualified": {
-   "station": "9f6d666c-3ee7-4880-933f-400047689cb6",
-   "kind": "gw",
-   "first": "2025-12-19T15:42:56Z",
-   "last": "2026-10-15T09:03:08Z",
-   "covered_from": "2025-12-14"
-  },
-  "a0d13219-d90f-4071-bda7-b43bda9d81e7-gw-dipped-i-mAOD-qualified": {
-   "station": "a0d13219-d90f-4071-bda7-b43bda9d81e7",
-   "kind": "gw",
-   "first": "2025-12-24T10:35:40Z",
-   "last": "2026-11-18T11:24:16Z",
-   "covered_from": "2025-12-14"
-  },
-  "a1c95984-f173-42a1-b4ba-4c18291f00e3-gw-dipped-i-mAOD-qualified": {
-   "station": "a1c95984-f173-42a1-b4ba-4c18291f00e3",
-   "kind": "gw",
-   "first": "2026-04-08T09:39:18Z",
-   "last": "2026-10-29T11:47:22Z",
-   "covered_from": "2025-12-14"
-  },
-  "a235d3cc-eec8-4916-9fcb-4fae85e7eee3-gw-dipped-i-mAOD-qualified": {
-   "station": "a235d3cc-eec8-4916-9fcb-4fae85e7eee3",
-   "kind": "gw",
-   "first": "2025-12-18T11:38:16Z",
-   "last": "2026-10-15T09:46:14Z",
    "covered_from": "2025-12-14"
   },
   "a25a516b-596b-4b82-9b32-ee25a4104248-gw-dipped-i-mAOD-qualified": {
@@ -2460,20 +1574,6 @@
    "last": "2026-11-02T10:47:17Z",
    "covered_from": "2025-12-14"
   },
-  "a402178b-2de9-4436-b51b-d2fb92296357_90125211-gw-dipped-i-mAOD-qualified": {
-   "station": "a402178b-2de9-4436-b51b-d2fb92296357_90125211",
-   "kind": "gw",
-   "first": "2025-12-19T11:35:16Z",
-   "last": "2026-10-20T14:36:30Z",
-   "covered_from": "2025-12-14"
-  },
-  "a402178b-2de9-4436-b51b-d2fb92296357_91225210-gw-dipped-i-mAOD-qualified": {
-   "station": "a402178b-2de9-4436-b51b-d2fb92296357_91225210",
-   "kind": "gw",
-   "first": "2025-12-19T11:34:47Z",
-   "last": "2026-10-20T14:37:50Z",
-   "covered_from": "2025-12-14"
-  },
   "a6a97d2a-7e19-4367-badd-774580a72de9-gw-dipped-i-mAOD-qualified": {
    "station": "a6a97d2a-7e19-4367-badd-774580a72de9",
    "kind": "gw",
@@ -2528,25 +1628,11 @@
    "last": "2026-12-14T10:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "ac9bbe66-81db-4de1-9b59-2ec629fe18a7-gw-dipped-i-mAOD-qualified": {
-   "station": "ac9bbe66-81db-4de1-9b59-2ec629fe18a7",
-   "kind": "gw",
-   "first": "2026-04-07T08:38:48Z",
-   "last": "2026-10-29T12:42:43Z",
-   "covered_from": "2025-12-14"
-  },
   "b1946b16-9390-4bb1-a7e1-69197f59858d-gw-dipped-i-mAOD-qualified": {
    "station": "b1946b16-9390-4bb1-a7e1-69197f59858d",
    "kind": "gw",
    "first": "2026-02-03T12:11:00Z",
    "last": "2026-06-17T10:53:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b565a674-0fcc-4427-a315-e34961bfa97a-gw-dipped-i-mAOD-qualified": {
-   "station": "b565a674-0fcc-4427-a315-e34961bfa97a",
-   "kind": "gw",
-   "first": "2025-12-17T12:21:41Z",
-   "last": "2026-10-15T10:00:37Z",
    "covered_from": "2025-12-14"
   },
   "b5826888-4016-4bbf-b193-c45eadf4eeee-gw-dipped-i-mAOD-qualified": {
@@ -2575,13 +1661,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "b8f08dd5-c101-4894-9c3e-adc278283f1a-gw-dipped-i-mAOD-qualified": {
-   "station": "b8f08dd5-c101-4894-9c3e-adc278283f1a",
-   "kind": "gw",
-   "first": "2025-12-19T10:26:36Z",
-   "last": "2026-11-20T15:40:44Z",
    "covered_from": "2025-12-14"
   },
   "baf57fc6-fadf-43f2-aa63-da90006d189d-gw-dipped-i-mAOD-qualified": {
@@ -2643,20 +1722,6 @@
    "last": "2026-11-19T09:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "c2c04f2a-8d2f-41d5-8bc0-7b53ac1095f9-gw-dipped-i-mAOD-qualified": {
-   "station": "c2c04f2a-8d2f-41d5-8bc0-7b53ac1095f9",
-   "kind": "gw",
-   "first": "2026-04-08T07:44:31Z",
-   "last": "2026-10-29T10:00:46Z",
-   "covered_from": "2025-12-14"
-  },
-  "c44a8470-c64a-41ad-a67e-4917913049a9-gw-dipped-i-mAOD-qualified": {
-   "station": "c44a8470-c64a-41ad-a67e-4917913049a9",
-   "kind": "gw",
-   "first": "2026-04-08T07:25:55Z",
-   "last": "2026-10-29T09:45:11Z",
-   "covered_from": "2025-12-14"
-  },
   "c46dd2a3-5189-4c1f-b7ad-6f471ff3e6eb-gw-dipped-i-mAOD-qualified": {
    "station": "c46dd2a3-5189-4c1f-b7ad-6f471ff3e6eb",
    "kind": "gw",
@@ -2685,18 +1750,6 @@
    "last": "2026-11-02T08:41:50Z",
    "covered_from": "2025-12-14"
   },
-  "c9ba1419-fc8d-4916-bb77-ac2fd09434b9-gw-dipped-i-mAOD-qualified": {
-   "station": "c9ba1419-fc8d-4916-bb77-ac2fd09434b9",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "c9ba1419-fc8d-4916-bb77-ac2fd09434b9-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "c9ba1419-fc8d-4916-bb77-ac2fd09434b9",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "cc20a36e-6f5f-4300-9151-e866b02787a1-gw-dipped-i-mAOD-qualified": {
    "station": "cc20a36e-6f5f-4300-9151-e866b02787a1",
    "kind": "gw",
@@ -2709,20 +1762,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T08:00:21Z",
-   "covered_from": "2025-12-14"
-  },
-  "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af-gw-dipped-i-mAOD-qualified": {
-   "station": "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af",
-   "kind": "gw",
-   "first": "2026-06-03T09:00:00Z",
-   "last": "2026-11-23T13:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "cda940bf-d1cb-4fe6-bfa2-a10fc4f958af",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-07T09:30:00Z",
    "covered_from": "2025-12-14"
   },
   "cf1a505b-7924-44ab-9ba6-b792851a5383-gw-dipped-i-mAOD-qualified": {
@@ -2795,20 +1834,6 @@
    "last": "2026-12-14T06:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "d5942260-0c0e-403e-a1eb-b27746c13b05-gw-dipped-i-mAOD-qualified": {
-   "station": "d5942260-0c0e-403e-a1eb-b27746c13b05",
-   "kind": "gw",
-   "first": "2026-04-23T14:45:00Z",
-   "last": "2026-04-23T14:45:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "d5942260-0c0e-403e-a1eb-b27746c13b05-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "d5942260-0c0e-403e-a1eb-b27746c13b05",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-07T09:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "d5c23833-2fa2-487c-a7ed-4a13137f5764-gw-dipped-i-mAOD-qualified": {
    "station": "d5c23833-2fa2-487c-a7ed-4a13137f5764",
    "kind": "gw",
@@ -2821,13 +1846,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T05:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "d6c2f7f0-bb0e-4111-a07a-940c2d586bb2-gw-dipped-i-mAOD-qualified": {
-   "station": "d6c2f7f0-bb0e-4111-a07a-940c2d586bb2",
-   "kind": "gw",
-   "first": "2025-12-16T09:07:00Z",
-   "last": "2026-10-14T08:10:48Z",
    "covered_from": "2025-12-14"
   },
   "d6d47cb8-eb1c-40ef-b167-ae84ce7bcef4-gw-dipped-i-mAOD-qualified": {
@@ -2844,13 +1862,6 @@
    "last": "2026-12-14T08:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "d7995cca-703e-43f3-bfb8-77b90487d233-gw-dipped-i-mAOD-qualified": {
-   "station": "d7995cca-703e-43f3-bfb8-77b90487d233",
-   "kind": "gw",
-   "first": "2025-12-16T11:46:38Z",
-   "last": "2026-10-14T09:51:55Z",
-   "covered_from": "2025-12-14"
-  },
   "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a-gw-dipped-i-mAOD-qualified": {
    "station": "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a",
    "kind": "gw",
@@ -2865,27 +1876,6 @@
    "last": "2026-12-14T21:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "da83d576-a748-4fc1-878f-14c8a87906d1-gw-dipped-i-mAOD-qualified": {
-   "station": "da83d576-a748-4fc1-878f-14c8a87906d1",
-   "kind": "gw",
-   "first": "2025-12-22T12:28:14Z",
-   "last": "2026-11-17T11:37:18Z",
-   "covered_from": "2025-12-14"
-  },
-  "ded80222-0101-40fd-96d7-6ed8b8ac612e-gw-dipped-i-mAOD-qualified": {
-   "station": "ded80222-0101-40fd-96d7-6ed8b8ac612e",
-   "kind": "gw",
-   "first": "2026-01-06T10:54:00Z",
-   "last": "2026-09-23T12:23:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "ded80222-0101-40fd-96d7-6ed8b8ac612e-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "ded80222-0101-40fd-96d7-6ed8b8ac612e",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T05:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "dfbb1080-070d-4f3a-8b0d-831d30b9d925-gw-dipped-i-mAOD-qualified": {
    "station": "dfbb1080-070d-4f3a-8b0d-831d30b9d925",
    "kind": "gw",
@@ -2894,25 +1884,6 @@
   "dfbb1080-070d-4f3a-8b0d-831d30b9d925-gw-logged-i-subdaily-mAOD-qualified": {
    "station": "dfbb1080-070d-4f3a-8b0d-831d30b9d925",
    "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "e2342844-b8fe-4bd6-bfe7-15204b05f629-gw-dipped-i-mAOD-qualified": {
-   "station": "e2342844-b8fe-4bd6-bfe7-15204b05f629",
-   "kind": "gw",
-   "first": "2026-04-22T10:00:49Z",
-   "last": "2026-10-19T07:28:53Z",
-   "covered_from": "2025-12-14"
-  },
-  "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6-gw-dipped-i-mAOD-qualified": {
-   "station": "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "e2e6bcf8-8ff9-47e6-a189-a44e3a0e9ce6",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T06:00:00Z",
    "covered_from": "2025-12-14"
   },
   "e4bf8ef2-9ef8-4a54-be5d-efee89fdbc64_SU38_76A-gw-dipped-i-mAOD-qualified": {
@@ -2950,13 +1921,6 @@
    "last": "2026-10-23T09:00:34Z",
    "covered_from": "2025-12-14"
   },
-  "e64670ff-e1ee-4d04-b4f4-9875ec34af21-gw-dipped-i-mAOD-qualified": {
-   "station": "e64670ff-e1ee-4d04-b4f4-9875ec34af21",
-   "kind": "gw",
-   "first": "2026-04-08T10:46:32Z",
-   "last": "2026-10-29T13:21:40Z",
-   "covered_from": "2025-12-14"
-  },
   "e75ef433-d73b-4a10-b501-01d380549c9c-gw-dipped-i-mAOD-qualified": {
    "station": "e75ef433-d73b-4a10-b501-01d380549c9c",
    "kind": "gw",
@@ -2985,23 +1949,6 @@
    "last": "2026-12-14T04:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "e7985d6a-f1f5-42c4-b44b-569efb90d974-gw-dipped-i-mAOD-qualified": {
-   "station": "e7985d6a-f1f5-42c4-b44b-569efb90d974",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "e7985d6a-f1f5-42c4-b44b-569efb90d974-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "e7985d6a-f1f5-42c4-b44b-569efb90d974",
-   "kind": "gw",
-   "covered_from": "2025-12-14"
-  },
-  "e8e26bb3-d369-49d2-8278-cec3a97f8a80-gw-dipped-i-mAOD-qualified": {
-   "station": "e8e26bb3-d369-49d2-8278-cec3a97f8a80",
-   "kind": "gw",
-   "first": "2025-12-16T11:33:40Z",
-   "last": "2026-10-22T09:42:27Z",
-   "covered_from": "2025-12-14"
-  },
   "ead414df-153e-495c-938a-96a85655809a-gw-dipped-i-mAOD-qualified": {
    "station": "ead414df-153e-495c-938a-96a85655809a",
    "kind": "gw",
@@ -3014,13 +1961,6 @@
    "kind": "gw",
    "first": "2025-12-14T00:00:00Z",
    "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "eb7df14d-adfe-4d6c-8971-916795f153ec-gw-dipped-i-mAOD-qualified": {
-   "station": "eb7df14d-adfe-4d6c-8971-916795f153ec",
-   "kind": "gw",
-   "first": "2025-12-16T10:51:55Z",
-   "last": "2026-10-16T07:20:22Z",
    "covered_from": "2025-12-14"
   },
   "ebe50755-be7d-4b06-aa5d-9e518f5b715e-gw-dipped-i-mAOD-qualified": {
@@ -3044,46 +1984,11 @@
    "last": "2026-11-18T11:42:40Z",
    "covered_from": "2025-12-14"
   },
-  "ee2bcc0d-6621-4527-a4b7-e97dab63cec0-gw-dipped-i-mAOD-qualified": {
-   "station": "ee2bcc0d-6621-4527-a4b7-e97dab63cec0",
-   "kind": "gw",
-   "first": "2026-01-06T13:09:00Z",
-   "last": "2026-08-25T12:53:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "ee2bcc0d-6621-4527-a4b7-e97dab63cec0-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "ee2bcc0d-6621-4527-a4b7-e97dab63cec0",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-14T10:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "eff335b3-3df1-4402-8a40-4107e63fb457-gw-dipped-i-mAOD-qualified": {
-   "station": "eff335b3-3df1-4402-8a40-4107e63fb457",
-   "kind": "gw",
-   "first": "2026-06-03T11:00:00Z",
-   "last": "2026-06-03T11:00:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "eff335b3-3df1-4402-8a40-4107e63fb457-gw-logged-i-subdaily-mAOD-qualified": {
-   "station": "eff335b3-3df1-4402-8a40-4107e63fb457",
-   "kind": "gw",
-   "first": "2025-12-14T00:00:00Z",
-   "last": "2026-12-07T06:00:00Z",
-   "covered_from": "2025-12-14"
-  },
   "f0409b75-76c6-4f55-a271-8ec794e12521-gw-dipped-i-mAOD-qualified": {
    "station": "f0409b75-76c6-4f55-a271-8ec794e12521",
    "kind": "gw",
    "first": "2025-12-30T13:51:27Z",
    "last": "2026-08-18T11:03:00Z",
-   "covered_from": "2025-12-14"
-  },
-  "f4e592cd-6951-43c1-9870-230d39150ca7-gw-dipped-i-mAOD-qualified": {
-   "station": "f4e592cd-6951-43c1-9870-230d39150ca7",
-   "kind": "gw",
-   "first": "2026-04-08T08:43:26Z",
-   "last": "2026-10-29T10:47:27Z",
    "covered_from": "2025-12-14"
   },
   "f5878de6-68b5-4ba1-bbe2-df49b589e5a9-gw-dipped-i-mAOD-qualified": {
@@ -3119,25 +2024,11 @@
    "last": "2026-12-14T05:00:00Z",
    "covered_from": "2025-12-14"
   },
-  "f9952663-a36e-4426-beed-1b97f81587b4-gw-dipped-i-mAOD-qualified": {
-   "station": "f9952663-a36e-4426-beed-1b97f81587b4",
-   "kind": "gw",
-   "first": "2026-01-06T13:14:36Z",
-   "last": "2026-11-17T08:55:15Z",
-   "covered_from": "2025-12-14"
-  },
   "f9cc3bda-049f-4893-a30c-a7ea3f41336a-gw-dipped-i-mAOD-qualified": {
    "station": "f9cc3bda-049f-4893-a30c-a7ea3f41336a",
    "kind": "gw",
    "first": "2025-12-22T10:56:19Z",
    "last": "2026-11-10T10:51:33Z",
-   "covered_from": "2025-12-14"
-  },
-  "fa3cbdd3-7f4c-4ead-9cc7-b48f28076c19-gw-dipped-i-mAOD-qualified": {
-   "station": "fa3cbdd3-7f4c-4ead-9cc7-b48f28076c19",
-   "kind": "gw",
-   "first": "2026-08-01T09:00:00Z",
-   "last": "2026-12-03T09:00:00Z",
    "covered_from": "2025-12-14"
   },
   "fa731663-9fdd-4835-8d3a-82f6b14b3780-gw-dipped-i-mAOD-qualified": {
@@ -3155,5 +2046,5 @@
    "covered_from": "2025-12-14"
   }
  },
- "updated": "2026-12-14T22:52:51+00:00"
+ "updated": "2026-12-14T23:00:28+00:00"
 }

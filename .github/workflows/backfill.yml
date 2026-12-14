@@ -23,7 +23,7 @@ jobs:
       - name: Fetch history
         env:
           DAYS: ${{ inputs.days }}
-        run: python collect.py --backfill-days "$DAYS" --max-minutes 300 --clean-legacy
+        run: python collect.py --backfill-days "$DAYS" --max-minutes 300 --prune
       - name: Save the new files
         if: always()
         run: |

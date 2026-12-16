@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kennet & Pang Catchment Hydro Dashboard</title>
+<title>Kennet &amp; Pang Catchment Hydro Dashboard</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
 :root{--bg:#0a1114;--card:#111b20;--card2:#16232a;--line:#22333b;--ink:#e3edf0;--mut:#8aa1a9;--acc:#3fc1c9;--warn:#f2b84b;--bad:#ff6b5e;--good:#4ad295;--rain:#5aa2ff;--pang:#c79bff}
@@ -46,7 +46,7 @@ details.fl{border-top:1px solid var(--line);padding:7px 0}summary{cursor:pointer
 </style>
 </head>
 <body>
-<header><div><h1>Kennet & Pang Catchment Hydro Dashboard</h1><div class="sub" id="meta">Loading…</div></div><div class="sub" id="live"></div></header>
+<header><div><h1>Kennet &amp; Pang Catchment Hydro Dashboard</h1><div class="sub" id="meta">Loading…</div></div><div class="sub" id="live"></div></header>
 <main>
 <section class="card" id="setup" hidden><b>Connect to your data</b>
   <p class="sub">Enter your GitHub repository (for example <code>yourname/kennet-river-history</code>). It must be public.</p>
@@ -81,7 +81,7 @@ const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:
 const REPO=ls.get('rh_repo')||'',BR=ls.get('rh_branch')||'main',WEB=/^https?:/.test(location.protocol);
 const base=()=>WEB&&!REPO?'':`https://raw.githubusercontent.com/${REPO}/${BR}/`;
 async function txt(p){const r=await fetch(base()+p);if(!r.ok)throw new Error(r.status+' for '+p);return r.text()}
-async function jget(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
+async function jget(u,ms=40000){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)throw new Error(r.status);return await r.json()}finally{clearTimeout(t)}}
 const tail=u=>String(u||'').split('/').pop(),num=v=>{v=Array.isArray(v)?v[0]:v;const n=parseFloat(v);return isFinite(n)?n:null};
 const ago=ms=>{const h=ms/36e5;return h<1?Math.max(1,Math.round(h*60))+' min ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' d ago'};
 const fdt=t=>new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
@@ -197,7 +197,7 @@ function parse(rs){const T=[],V=[];rs.forEach(x=>{if(x.status!=='fulfilled')retu
   const d=[];for(let i=1;i<Math.min(T.length,2000);i++)d.push(T[i]-T[i-1]);d.sort((a,b)=>a-b);return{T:Float64Array.from(T),V:Float64Array.from(V),step:d.length?Math.max(d[d.length>>1],6e4):9e5}}
 const series=id=>Promise.allSettled(MONTHS.map(m=>txt(`data/series/${safe(id)}/${m}.csv`))).then(parse);
 async function liveRows(m){const fm={level:cur.s.fmLevel,flow:cur.s.fmFlow,rain:cur.s.fmRain}[m.kind];if(!fm)return null;
-  try{const j=await jget(`${FM}/id/measures/${fm}/readings?_sorted&since=${new Date(Date.now()-28*D).toISOString().replace(/\.\d+Z$/,'Z')}&_limit=10000`);
+  try{const j=await jget(`${FM}/id/measures/${fm}/readings?_sorted&since=${new Date(Date.now()-28*D).toISOString().replace(/\.\d+Z$/,'Z')}&_limit=10000`,12000);
     const a=(j.items||[]).map(x=>[Date.parse(x.dateTime),num(x.value)]).filter(x=>x[0]===x[0]&&x[1]!=null).sort((p,q)=>p[0]-q[0]);return a.length?a:null}catch(e){return null}}
 function join(t,live,m){const n=t.T.length;if(!live||!n)return{note:''};const last=t.T[n-1],idx=new Map();for(let i=Math.max(0,n-4000);i<n;i++)idx.set(t.T[i],t.V[i]);
   const dif=live.filter(x=>idx.has(x[0])).map(x=>Math.abs(x[1]-idx.get(x[0]))).sort((a,b)=>a-b),rg=Math.max(...t.V.slice(-4000))-Math.min(...t.V.slice(-4000));
@@ -207,9 +207,10 @@ function join(t,live,m){const n=t.T.length;if(!live||!n)return{note:''};const la
   t.T=T;t.V=V;t.liveFrom=n;return{note:`Amber: live readings from the real-time service for the last ${Math.max(1,Math.round((add[add.length-1][0]-last)/D))} day(s), added to the stored record.`}}
 async function load(id){const my=++token,s=cur.s;cur.m=info(s.measures.find(x=>x.id===id));scale();
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===id));$('msg').textContent='Loading…';C=null;RN=null;hover=null;draw();stats();
-  const m=cur.m,[t,r,lv]=await Promise.all([series(id),$('rn').value&&m.kind!=='rain'?series($('rn').value):null,liveRows(m)]);if(my!==token)return;
+  const m=cur.m,live={level:s.fmLevel,flow:s.fmFlow,rain:s.fmRain}[m.kind],[t,r]=await Promise.all([series(id),$('rn').value&&m.kind!=='rain'?series($('rn').value):null]);if(my!==token)return;
   if(!t.T.length){$('msg').textContent='No stored readings for this measure yet.';return}
-  t.liveFrom=t.T.length;const j=m.dip?{note:''}:join(t,lv,m);C=t;RN=r&&r.T.length?r:null;$('msg').textContent=j.note;presets();setView(0)}
+  t.liveFrom=t.T.length;C=t;RN=r&&r.T.length?r:null;$('msg').textContent=live&&!m.dip?'Checking live readings…':'';presets();setView(0);
+  if(live&&!m.dip)liveRows(m).then(lv=>{if(my!==token||C!==t)return;const atEnd=view[1]>=t.T[t.T.length-1]-1,j=join(t,lv,m);$('msg').textContent=j.note;if(atEnd)view[1]=t.T[t.T.length-1];draw();stats()})}
 function presets(){$('presets').innerHTML=[[7,'7 d'],[30,'30 d'],[90,'90 d'],[365,'1 y'],[0,'All']].map(([d,l])=>`<button data-d="${d}">${l}</button>`).join('')}
 $('presets').onclick=e=>{const b=e.target.closest('button');if(b&&C)setView(+b.dataset.d)};$('reset').onclick=()=>{if(C)setView(0)};
 function setView(d){const e=C.T[C.T.length-1];view=[d?Math.max(C.T[0],e-d*D):C.T[0],e];if(view[1]<=view[0])view=[view[0]-36e5,view[1]];draw();stats()}

@@ -2,6 +2,7 @@ name: Daily readings
 on:
   schedule:
     - cron: "17 5 * * *"
+    - cron: "43 17 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Add the latest readings

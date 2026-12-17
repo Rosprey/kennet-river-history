@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:47:45+00:00",
+ "updated": "2026-12-17T21:37:21+00:00",
  "stations": [
   {
    "key": "1d01cce1-8159-4882-a5de-f91298484e12",
@@ -204,7 +204,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -377,7 +377,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -426,7 +426,7 @@
     }
    ],
    "last": "2026-11-16T13:25:15Z",
-   "active": true
+   "active": false
   },
   {
    "key": "5296be5a-dc82-40ba-8c58-71e01f485298",
@@ -476,7 +476,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -728,7 +728,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-16T13:00:00Z",
+   "last": "2026-12-17T13:00:00Z",
    "active": true
   },
   {
@@ -758,7 +758,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -809,7 +809,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -904,7 +904,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-17T05:00:00Z",
+   "last": "2026-12-17T14:00:00Z",
    "active": true
   },
   {
@@ -1008,7 +1008,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -1153,7 +1153,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -1179,7 +1179,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-16T17:00:00Z",
+   "last": "2026-12-17T17:00:00Z",
    "active": true
   },
   {
@@ -1408,7 +1408,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -1983,7 +1983,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2008,7 +2008,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2150,7 +2150,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2205,7 +2205,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2281,7 +2281,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2357,7 +2357,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T08:00:00Z",
+   "last": "2026-12-17T20:00:00Z",
    "active": true
   },
   {
@@ -2459,7 +2459,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2483,7 +2483,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2610,7 +2610,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -2785,7 +2785,7 @@
     }
    ],
    "last": "2026-11-16T12:58:04Z",
-   "active": true
+   "active": false
   },
   {
    "key": "d94b85cc-aa71-4dd3-b6d3-d546941d0e7a",
@@ -2810,7 +2810,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T20:00:00Z",
    "active": true
   },
   {
@@ -3118,7 +3118,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T20:45:00Z",
    "active": true
   },
   {
@@ -3269,7 +3269,7 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -3443,7 +3443,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -3469,7 +3469,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T20:00:00Z",
    "active": true
   },
   {
@@ -3495,7 +3495,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T20:00:00Z",
    "active": true
   },
   {
@@ -3597,7 +3597,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -3628,7 +3628,51 @@
      "kind": "flow"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
+   "active": true
+  },
+  {
+   "key": "a5792aee-e04b-4ebe-9123-285ab444a3c2_SU16_84B",
+   "label": "SHAW HOUSE CK OBH",
+   "river": "",
+   "lat": 51.381524,
+   "lon": -1.821984,
+   "edge_m": 0,
+   "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
+   "hydro_ref": "a5792aee-e04b-4ebe-9123-285ab444a3c2_SU16_84B",
+   "fm_ref": null,
+   "fm_measures": [],
+   "match": "none",
+   "measures": [
+    {
+     "id": "a5792aee-e04b-4ebe-9123-285ab444a3c2_SU16_84B-gw-logged-i-subdaily-mAOD-qualified",
+     "kind": "gw"
+    }
+   ],
+   "last": "2026-12-17T21:00:00Z",
+   "active": true
+  },
+  {
+   "key": "f38ea26f-de15-43f9-9224-7dae2088e10d_SU16_84A",
+   "label": "SHAW HOUSE GS OBH",
+   "river": "",
+   "lat": 51.381794,
+   "lon": -1.82184,
+   "edge_m": 0,
+   "area": "kennet",
+   "sub": "Upper Kennet to Marlborough",
+   "hydro_ref": "f38ea26f-de15-43f9-9224-7dae2088e10d_SU16_84A",
+   "fm_ref": null,
+   "fm_measures": [],
+   "match": "none",
+   "measures": [
+    {
+     "id": "f38ea26f-de15-43f9-9224-7dae2088e10d_SU16_84A-gw-logged-i-subdaily-mAOD-qualified",
+     "kind": "gw"
+    }
+   ],
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -3832,7 +3876,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-17T11:00:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -3905,7 +3949,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T07:00:00Z",
+   "last": "2026-12-17T19:00:00Z",
    "active": true
   },
   {
@@ -4031,7 +4075,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -4253,7 +4297,7 @@
      "kind": "gw"
     }
    ],
-   "last": "2026-12-16T15:00:00Z",
+   "last": "2026-12-17T15:00:00Z",
    "active": true
   },
   {
@@ -4327,7 +4371,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -4417,7 +4461,7 @@
      "kind": "level"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   },
   {
@@ -4649,7 +4693,7 @@
      "kind": "rain"
     }
    ],
-   "last": "2026-12-17T11:15:00Z",
+   "last": "2026-12-17T21:00:00Z",
    "active": true
   }
  ]

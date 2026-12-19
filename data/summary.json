@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T10:54:14+00:00",
+ "updated": "2026-12-19T20:41:14+00:00",
  "gauges_with_history": 182,
- "active_30d": 135,
- "inactive_30d": 47,
+ "active_30d": 134,
+ "inactive_30d": 48,
  "by_area": {
   "kennet": {
    "gauges": 142,
-   "active_30d": 102
+   "active_30d": 101
   },
   "pang": {
    "gauges": 40,

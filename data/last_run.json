@@ -1,11 +1,11 @@
 {
- "started": "2026-12-30T12:52:49+00:00",
+ "started": "2026-12-30T22:58:08+00:00",
  "mode": "update",
  "ok": 301,
  "failed": 0,
- "rows_added": 3977,
+ "rows_added": 1112,
  "errors": [],
  "stopped_early": false,
  "csv_header": "measure,dateTime,date,value,completeness,quality,qcode",
- "minutes": 6.2
+ "minutes": 7.7
 }
